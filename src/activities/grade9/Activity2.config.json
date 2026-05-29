@@ -1,0 +1,34 @@
+{
+  "id": "grade9_activity2",
+  "grade": 9,
+  "activityNumber": 2,
+  "title": "Sensor Data Streams",
+  "objective": "Plot and read real-time data streams from temperature and humidity sensors in a rolling line graph visualizer.",
+  "example": "Reading a temperature data point of 24.5°C and observing the line peak as heat increases.",
+  "programmingConcept": "Time-series Telemetry Streams",
+  "conceptId": "sensor_data_stream_graphing",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Select the temperature sensor toggle to inspect its active stream",
+    "Toggle 'Add Heat Source' to watch the telemetry data stream climb",
+    "Switch to the humidity sensor stream and notice how humidity falls when temperature rises",
+    "Accumulate at least 15 active telemetry readings to finish compilation"
+  ],
+  "successCriteria": [
+    "Compiles at least 15 active sensor data stream records on the rolling graph console"
+  ],
+  "hints": [
+    "Keep the heat source active for a few seconds to verify the temperature curve spikes on the time-series grid.",
+    "The data points shift leftwards in a rolling window of 10 points to simulate real IoT buffers!"
+  ],
+  "relatedActivities": ["grade9_activity3", "grade9_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

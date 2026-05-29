@@ -1,0 +1,36 @@
+{
+  "id": "grade10_activity2",
+  "grade": 10,
+  "activityNumber": 2,
+  "title": "Feedforward Walkthrough",
+  "objective": "Calculate the output of a single neuron node given inputs, weight parameters, and a bias offset.",
+  "example": "Output = (Input1 * Weight1) + (Input2 * Weight2) + Bias.",
+  "programmingConcept": "Neuron Summation Functions & Dot Product Weights",
+  "conceptId": "nn_feedforward_math",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Review the given neuron parameters: Input₁=0.8, Weight₁=0.5; Input₂=0.4, Weight₂=1.0; Bias=-0.2",
+    "Multiply each input by its corresponding connection weight",
+    "Sum the products and add the bias value",
+    "Enter the correct final numeric output value into the summation calculator"
+  ],
+  "successCriteria": [
+    "Successfully inputs the correct summation calculation value (0.6)"
+  ],
+  "hints": [
+    "Calculation: `(0.8 * 0.5) + (0.4 * 1.0) + (-0.2)`",
+    "Multiply first: `0.8 * 0.5 = 0.4`, and `0.4 * 1.0 = 0.4`",
+    "Add them up: `0.4 + 0.4 = 0.8`",
+    "Add bias: `0.8 - 0.2 = 0.6`"
+  ],
+  "relatedActivities": ["grade10_activity1", "grade10_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

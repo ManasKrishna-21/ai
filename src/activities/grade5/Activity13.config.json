@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity13",
+  "grade": 5,
+  "activityNumber": 13,
+  "title": "Pseudocode Writer",
+  "objective": "Understand how programmers write readable, language-independent logic steps using pseudocode syntax.",
+  "example": "Writing a flow: IF temperature > 30 THEN print 'Hot' ELSE print 'Comfortable'.",
+  "programmingConcept": "Algorithms & Control Flow (Pseudocode)",
+  "conceptId": "pseudocode",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn what pseudocode is and how it represents algorithms in plain language",
+    "Identify key control statements: IF, ELSE, WHILE, and PRINT",
+    "Translate a flowchart algorithm into pseudocode by snapping code blocks",
+    "Run the pseudocode compiler to see if it correctly executes a target program",
+    "Debug syntax errors like unclosed conditions or missing keywords"
+  ],
+  "successCriteria": [
+    "Knows that pseudocode is not strict machine code, but structured plain text",
+    "Can identify conditions (IF/THEN) and loops (WHILE) in logic flows",
+    "Can construct a 3-step logic sequence to solve a simple problem"
+  ],
+  "hints": [
+    "Use uppercase keywords (IF, ELSE, PRINT, REPEAT) to make logic easy to read.",
+    "Indent blocks inside loops or conditions to show they are nested.",
+    "Make sure every IF has a matching THEN or ENDIF!"
+  ],
+  "relatedActivities": ["grade5_activity2", "grade5_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

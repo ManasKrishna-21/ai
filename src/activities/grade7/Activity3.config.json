@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity3",
+  "grade": 7,
+  "activityNumber": 3,
+  "title": "Bias in AI",
+  "objective": "Identify sources of algorithmic bias in data selection, and understand the ethical impacts of deploying biased AI models in real-world environments.",
+  "example": "Reviewing an AI hiring system that filters out resumes containing the word 'Women's' due to biased historical training profiles.",
+  "programmingConcept": "Algorithmic Bias & Ethics",
+  "conceptId": "ai_bias_ethics",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the definition of Algorithmic Bias and selection bias in datasets",
+    "Examine three real-world case study cards representing AI bias incidents",
+    "For each scenario, select the primary cause of bias: Historical Bias, Selection Bias, or Feedback Bias",
+    "Submit choices and review the corrective actions for each scenario to learn how to mitigate bias"
+  ],
+  "successCriteria": [
+    "Correctly identifies the bias type for all three real-world scenarios",
+    "Explores the ethical mitigations for bias in dataset collection"
+  ],
+  "hints": [
+    "Historical Bias occurs when past human prejudices are encoded in data.",
+    "Selection Bias occurs when the training dataset is not representative of the real population.",
+    "Feedback Bias occurs when the model's own predictions reinforce the bias loop."
+  ],
+  "relatedActivities": ["grade7_activity2", "grade7_activity17"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

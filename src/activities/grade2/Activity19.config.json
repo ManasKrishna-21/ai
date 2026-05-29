@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity19",
+  "grade": 2,
+  "activityNumber": 19,
+  "title": "Find the Bug (Grid)",
+  "objective": "Identify and replace a logical error in a sequence of commands.",
+  "example": "The robot is supposed to turn Right, but the code says turn Left. That's a bug!",
+  "programmingConcept": "Debugging",
+  "conceptId": "debugging",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Watch the robot execute the current buggy code.",
+    "Identify exactly which step caused the robot to go wrong.",
+    "Click the buggy step in the code to replace it.",
+    "Run the code again to see if the robot reaches the star!"
+  ],
+  "successCriteria": [
+    "Successfully locates and replaces an incorrect directional command in a sequence."
+  ],
+  "hints": [
+    "Watch carefully. Where does the robot leave the correct path?",
+    "Count the steps. Is the bug on Step 2 or Step 3?"
+  ],
+  "relatedActivities": ["grade2_activity3", "grade2_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "grade9_activity16",
+  "grade": 9,
+  "activityNumber": 16,
+  "title": "Grayscale Conversion",
+  "objective": "Use python code to convert a color pixel representation tuple (R, G, B) into a single-channel grayscale value using the standard luminance formula.",
+  "example": "Luminance Y = 0.299*R + 0.587*G + 0.114*B.",
+  "programmingConcept": "Image Luminance Algorithms & Grayscale Compression",
+  "conceptId": "python_grayscale_luminance",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Load the Pyodide Python workspace Console",
+    "Inspect the template python code containing color values (R=180, G=100, B=50)",
+    "Write the luminance formula using coefficients: 0.299 for Red, 0.587 for Green, 0.114 for Blue",
+    "Calculate the grayscale integer result",
+    "Print the final grayscale value to standard output"
+  ],
+  "successCriteria": [
+    "Successfully prints the calculated grayscale intensity value (which is 118 or 118.22) to console output logs"
+  ],
+  "hints": [
+    "Write the code: `gray = int(0.299 * r + 0.587 * g + 0.114 * b)`",
+    "Print the resulting variable: `print(gray)`"
+  ],
+  "relatedActivities": ["grade9_activity14", "grade9_activity17"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

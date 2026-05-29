@@ -1,0 +1,34 @@
+{
+  "id": "grade8_activity2",
+  "grade": 8,
+  "activityNumber": 2,
+  "title": "Image Pixels & RGB Grids",
+  "objective": "Understand the RGB (Red, Green, Blue) additive color model and inspect subpixel combinations to form target colors.",
+  "example": "Combining full Red (255) and full Green (255) with zero Blue (0) to create Yellow.",
+  "programmingConcept": "Additive Colors & Subpixels",
+  "conceptId": "rgb_grids",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe the target color swatch (Yellow, Purple, Cyan, White)",
+    "Adjust the Red, Green, and Blue sliders (from 0 to 255) to mix colors",
+    "Identify which channels produce the target matches",
+    "Unlock all 4 target levels to complete the color mixing course"
+  ],
+  "successCriteria": [
+    "Successfully matches all four target colors by setting appropriate RGB values (tolerance of ±15)"
+  ],
+  "hints": [
+    "Yellow is formed by mixing Red and Green. Try Red = 255, Green = 255, Blue = 0.",
+    "White is a full mix of all three light components: Red = 255, Green = 255, Blue = 255."
+  ],
+  "relatedActivities": ["grade8_activity1", "grade8_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,388 @@
+/* ============================================================================
+   WeGuide AI — Login Glassmorphism Styles
+   ============================================================================ */
+
+.loginContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100vw;
+  background: radial-gradient(circle at center, #024b94 0%, #011c43 70%, #000c22 100%);
+  position: relative;
+  overflow: hidden;
+  font-family: var(--font-body, 'Inter', sans-serif);
+  box-sizing: border-box;
+}
+
+/* ---------- Abstract 3D/Floating Background Shapes ---------- */
+.backgroundShapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.shape {
+  position: absolute;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+  opacity: 0.65;
+  animation: float 8s ease-in-out infinite alternate;
+}
+
+.shape1 {
+  top: 10%;
+  left: 35%;
+  width: 120px;
+  height: 120px;
+  animation-duration: 9s;
+}
+
+.shape2 {
+  bottom: 15%;
+  left: 30%;
+  width: 160px;
+  height: 160px;
+  animation-duration: 12s;
+  animation-delay: -3s;
+}
+
+.shape3 {
+  top: 25%;
+  right: 15%;
+  width: 200px;
+  height: 250px;
+  animation-duration: 15s;
+  animation-delay: -5s;
+}
+
+.shape4 {
+  bottom: 8%;
+  right: 5%;
+  width: 250px;
+  height: 150px;
+  animation-duration: 11s;
+  animation-delay: -2s;
+}
+
+.shape5 {
+  top: 30%;
+  left: 28%;
+  width: 100px;
+  height: 80px;
+  animation-duration: 7s;
+  animation-delay: -1s;
+}
+
+.shape6 {
+  bottom: 25%;
+  right: 32%;
+  width: 90px;
+  height: 60px;
+  animation-duration: 10s;
+  animation-delay: -4s;
+}
+
+.shape7 {
+  bottom: 12%;
+  left: 8%;
+  width: 180px;
+  height: 180px;
+  animation-duration: 14s;
+  animation-delay: -6s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(-15px) rotate(10deg);
+  }
+}
+
+/* ---------- Glassmorphism Login Card ---------- */
+.loginCard {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 28px;
+  padding: 3rem 2.5rem;
+  width: 100%;
+  max-width: 440px;
+  z-index: 10;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5),
+              inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease;
+  box-sizing: border-box;
+}
+
+.logoContainer {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoImg {
+  height: 48px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
+}
+
+.loginTitle {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  align-self: flex-start;
+}
+
+.loginForm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.inputLabel {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+}
+
+.inputWrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.loginInput {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  outline: none;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.loginInput::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.loginInput:focus {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.05);
+}
+
+.passwordInput {
+  padding-right: 2.75rem; /* Space for the show/hide icon */
+}
+
+.passwordToggle {
+  position: absolute;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.passwordToggle:hover {
+  color: #ffffff;
+}
+
+.forgotPassword {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+  align-self: flex-start;
+  transition: color 0.2s ease;
+  font-weight: 500;
+  text-decoration: none;
+  margin-top: -0.25rem;
+}
+
+.forgotPassword:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 0.95rem;
+  border-radius: 12px;
+  background: #024b94;
+  color: #ffffff;
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25),
+              inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  margin-top: 0.5rem;
+}
+
+.submitBtn:hover {
+  background: #035cb6;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3),
+              inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.submitBtn:active {
+  transform: translateY(0);
+}
+
+/* ---------- Separator ---------- */
+.separator {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 1.5rem 0;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.separator::before,
+.separator::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.separator::before {
+  margin-right: 0.75rem;
+}
+
+.separator::after {
+  margin-left: 0.75rem;
+}
+
+/* ---------- Social Authentication ---------- */
+.socialButtons {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.socialBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 40px;
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.socialBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  filter: brightness(0.95);
+}
+
+.socialIcon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* ---------- Register Helper ---------- */
+.registerPrompt {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 0.5rem;
+}
+
+.registerLink {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.registerLink:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Feedback Panel ---------- */
+.feedbackPanel {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: left;
+  animation: slideIn 0.3s ease;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-sizing: border-box;
+}
+
+.feedbackError {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Responsive Adjustments ---------- */
+@media (max-width: 480px) {
+  .loginCard {
+    padding: 2rem 1.5rem;
+    border-radius: 20px;
+    margin: 1rem;
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity10",
+  "grade": 2,
+  "activityNumber": 10,
+  "title": "Logic Gates (AND/OR)",
+  "objective": "Understand basic Boolean logic (AND vs OR).",
+  "example": "If the recipe needs an Apple AND a Banana, you must have both. If it needs Apple OR Banana, one is enough.",
+  "programmingConcept": "Boolean Logic",
+  "conceptId": "boolean",
+  "duration": "10-15 minutes",
+  "difficulty": "advanced",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the logic rule displayed.",
+    "Look at the items you have available.",
+    "Decide which items satisfy the condition.",
+    "Click the correct items to fulfill the requirement."
+  ],
+  "successCriteria": [
+    "Correctly applies AND and OR logic to select the right combinations of items."
+  ],
+  "hints": [
+    "AND means you must have EVERYTHING listed.",
+    "OR means ANY of the items listed will work."
+  ],
+  "relatedActivities": ["grade2_activity5"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

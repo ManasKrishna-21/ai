@@ -1,0 +1,925 @@
+/* ============================================
+   Activity1.module.css
+   Grade 1 - Understanding the Importance of Instructions
+   Playful, bright, and engaging for 6-7 year olds
+   ============================================ */
+
+/* --- Base Container --- */
+.activityContainer {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+/* --- Header --- */
+.activityHeader {
+  text-align: center;
+  margin-bottom: 32px;
+  padding: 32px 24px;
+  background: linear-gradient(135deg, #fdf2f8 0%, #ede9fe 50%, #dbeafe 100%);
+  border-radius: 24px;
+  border: 2px solid #f0abfc;
+  position: relative;
+  overflow: hidden;
+}
+
+.activityHeader::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.05) 0%, transparent 60%);
+  animation: headerGlow 6s ease-in-out infinite;
+}
+
+@keyframes headerGlow {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(5%, 5%); }
+}
+
+.headerBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 100px;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+  position: relative;
+}
+
+.badgeIcon {
+  font-size: 1.3rem;
+}
+
+.badgeText {
+  letter-spacing: 0.5px;
+}
+
+.activityTitle {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 12px 0;
+  line-height: 1.3;
+  position: relative;
+}
+
+.activityObjective {
+  font-size: 1.05rem;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto 16px;
+  line-height: 1.6;
+  position: relative;
+}
+
+.headerMeta {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.metaChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 16px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 100px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #475569;
+  border: 1px solid rgba(236, 72, 153, 0.15);
+  backdrop-filter: blur(4px);
+}
+
+.chipIcon {
+  font-size: 1.1rem;
+}
+
+/* --- Main Content Layout --- */
+.mainContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+/* --- Steps Panel (Left) --- */
+.stepsPanel {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 10px 30px -5px rgba(236, 72, 153, 0.1);
+  border: 2px solid #fce7f3;
+}
+
+.panelHeader {
+  margin-bottom: 20px;
+}
+
+.panelTitle {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 0 0 6px 0;
+}
+
+.panelSubtitle {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* --- Step Cards --- */
+.stepsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.stepCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #fefce8, #fff7ed);
+  border: 2px solid #fde68a;
+  border-radius: 16px;
+  cursor: grab;
+  user-select: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 48px;
+  position: relative;
+}
+
+.stepCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(251, 191, 36, 0.2);
+  border-color: #fbbf24;
+}
+
+.stepCard:active {
+  cursor: grabbing;
+}
+
+/* Dragging state */
+.stepDragging {
+  transform: scale(1.05) !important;
+  box-shadow: 0 12px 35px rgba(236, 72, 153, 0.3) !important;
+  border-color: #ec4899 !important;
+  background: linear-gradient(135deg, #fdf2f8, #fce7f3) !important;
+  z-index: 10;
+  opacity: 0.9;
+}
+
+.dragging {
+  opacity: 0.5;
+}
+
+.stepDragOver {
+  border-color: #a78bfa;
+  background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+}
+
+/* Correct step */
+.stepCorrect {
+  border-color: #34d399 !important;
+  border-left: 6px solid #10b981 !important;
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5) !important;
+  animation: correctPulse 0.5s ease;
+}
+
+@keyframes correctPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+/* Wrong step */
+.stepWrong {
+  border-color: #f87171 !important;
+  border-left: 6px solid #ef4444 !important;
+  background: linear-gradient(135deg, #fef2f2, #fee2e2) !important;
+}
+
+/* Shake animation for wrong steps */
+.stepShake {
+  animation: shake 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes shake {
+  10%, 90% { transform: translateX(-2px); }
+  20%, 80% { transform: translateX(4px); }
+  30%, 50%, 70% { transform: translateX(-6px); }
+  40%, 60% { transform: translateX(6px); }
+}
+
+.stepNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  color: white;
+  font-weight: 800;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(236, 72, 153, 0.3);
+}
+
+.stepEmoji {
+  font-size: 1.6rem;
+  min-width: 36px;
+  text-align: center;
+}
+
+.stepText {
+  flex: 1;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.stepStatus {
+  min-width: 32px;
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.checkmark {
+  font-size: 1.3rem;
+}
+
+.crossmark {
+  font-size: 1.3rem;
+}
+
+.grabHandle {
+  color: #cbd5e1;
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  cursor: grab;
+}
+
+/* --- Action Buttons --- */
+.actionButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.checkButton {
+  flex: 1;
+  padding: 14px 24px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: white;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+  font-family: inherit;
+}
+
+.checkButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(236, 72, 153, 0.4);
+}
+
+.checkButton:active {
+  transform: translateY(0);
+}
+
+.shuffleButton {
+  padding: 14px 24px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #8b5cf6;
+  background: #ede9fe;
+  border: 2px solid #c4b5fd;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  font-family: inherit;
+}
+
+.shuffleButton:hover {
+  background: #ddd6fe;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.2);
+}
+
+.shuffleButton:active {
+  transform: translateY(0);
+}
+
+/* --- Robot Panel (Right) --- */
+.robotPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.robotArea {
+  background: linear-gradient(160deg, #fdf4ff 0%, #ede9fe 40%, #dbeafe 100%);
+  border-radius: 24px;
+  padding: 24px;
+  border: 2px solid #e9d5ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  flex: 1;
+}
+
+.robotCharacter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.robotEmoji {
+  font-size: 4rem;
+  animation: robotBounce 2s ease-in-out infinite;
+  display: block;
+  filter: drop-shadow(0 4px 8px rgba(139, 92, 246, 0.2));
+}
+
+@keyframes robotBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.speechBubble {
+  background: white;
+  border-radius: 20px;
+  padding: 14px 20px;
+  max-width: 280px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  position: relative;
+  border: 2px solid #e9d5ff;
+}
+
+.speechBubble::after {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 10px solid white;
+}
+
+.speechBubble p {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #475569;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* --- Sandwich Stack Visual --- */
+.sandwichStack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-height: 120px;
+  width: 100%;
+}
+
+.emptyStack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+  color: #94a3b8;
+}
+
+.emptyEmoji {
+  font-size: 3rem;
+  animation: thinking 2s ease-in-out infinite;
+}
+
+@keyframes thinking {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg); }
+  75% { transform: rotate(10deg); }
+}
+
+.emptyStack p {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.sandwichLayer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  backdrop-filter: blur(4px);
+  animation: layerPop 0.4s ease-out both;
+  width: 100%;
+  max-width: 260px;
+}
+
+@keyframes layerPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.8) translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.layerEmoji {
+  font-size: 1.6rem;
+}
+
+.layerLabel {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #6b21a8;
+}
+
+/* --- Progress Bar --- */
+.progressSection {
+  width: 100%;
+  max-width: 300px;
+}
+
+.progressLabel {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #7c3aed;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.progressBar {
+  height: 12px;
+  background: #e9d5ff;
+  border-radius: 100px;
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #ec4899, #8b5cf6, #3b82f6);
+  border-radius: 100px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.progressFill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    transparent 100%
+  );
+  animation: progressShine 2s ease-in-out infinite;
+}
+
+@keyframes progressShine {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* --- Hints Section --- */
+.hintsSection {
+  background: white;
+  border-radius: 20px;
+  padding: 16px;
+  border: 2px solid #fde68a;
+  box-shadow: 0 4px 15px rgba(251, 191, 36, 0.1);
+}
+
+.hintsToggle {
+  width: 100%;
+  padding: 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #92400e;
+  background: linear-gradient(135deg, #fefce8, #fef3c7);
+  border: 2px solid #fde68a;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  font-family: inherit;
+}
+
+.hintsToggle:hover {
+  background: linear-gradient(135deg, #fef9c3, #fde68a);
+  transform: translateY(-1px);
+}
+
+.hintsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-8px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.hintCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #fffbeb;
+  border-radius: 12px;
+  border: 1px solid #fde68a;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #78350f;
+  line-height: 1.5;
+}
+
+.hintBullet {
+  font-size: 1.1rem;
+  min-width: 20px;
+}
+
+/* --- Concept Card --- */
+.conceptCard {
+  display: flex;
+  gap: 20px;
+  padding: 28px;
+  background: linear-gradient(135deg, #faf5ff 0%, #ede9fe 100%);
+  border: 2px solid #c4b5fd;
+  border-radius: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.1);
+  align-items: flex-start;
+}
+
+.conceptIcon {
+  font-size: 3rem;
+  min-width: 60px;
+  text-align: center;
+  animation: brainPulse 3s ease-in-out infinite;
+}
+
+@keyframes brainPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.conceptContent {
+  flex: 1;
+}
+
+.conceptTitle {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #6b21a8;
+  margin: 0 0 10px 0;
+}
+
+.conceptDescription {
+  font-size: 1rem;
+  color: #581c87;
+  line-height: 1.7;
+  margin: 0 0 14px 0;
+}
+
+.conceptTags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.conceptTag {
+  padding: 4px 14px;
+  background: rgba(139, 92, 246, 0.15);
+  color: #7c3aed;
+  border-radius: 100px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+/* --- Success Criteria Card --- */
+.criteriaCard {
+  background: white;
+  border-radius: 24px;
+  padding: 24px;
+  border: 2px solid #bbf7d0;
+  box-shadow: 0 4px 15px rgba(34, 197, 94, 0.1);
+}
+
+.criteriaTitle {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #166534;
+  margin: 0 0 16px 0;
+}
+
+.criteriaList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.criteriaItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #f0fdf4;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #166534;
+  line-height: 1.4;
+}
+
+.criteriaCheck {
+  font-size: 1.2rem;
+  min-width: 24px;
+}
+
+/* --- Celebration Overlay --- */
+.celebrationOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: overlayFadeIn 0.3s ease;
+  backdrop-filter: blur(4px);
+}
+
+@keyframes overlayFadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.confettiContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.confettiPiece {
+  position: absolute;
+  top: -20px;
+  left: var(--x);
+  width: var(--size);
+  height: var(--size);
+  background: var(--color);
+  border-radius: 3px;
+  animation: confettiFall var(--duration) linear var(--delay) infinite;
+  transform: rotate(var(--rotation));
+}
+
+@keyframes confettiFall {
+  0% {
+    top: -20px;
+    opacity: 1;
+    transform: rotate(0deg) translateX(0);
+  }
+  25% {
+    transform: rotate(90deg) translateX(30px);
+  }
+  50% {
+    transform: rotate(180deg) translateX(-20px);
+  }
+  75% {
+    transform: rotate(270deg) translateX(15px);
+  }
+  100% {
+    top: 105vh;
+    opacity: 0;
+    transform: rotate(360deg) translateX(0);
+  }
+}
+
+.celebrationCard {
+  background: white;
+  border-radius: 32px;
+  padding: 48px 40px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+  z-index: 1001;
+  animation: celebrationPop 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  max-width: 420px;
+  width: 90%;
+  border: 3px solid #fbbf24;
+}
+
+@keyframes celebrationPop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.celebrationEmoji {
+  font-size: 5rem;
+  animation: trophyBounce 1s ease-in-out infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes trophyBounce {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-15px) rotate(-5deg); }
+  75% { transform: translateY(-15px) rotate(5deg); }
+}
+
+.celebrationTitle {
+  font-size: 2rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #ec4899, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 12px 0;
+}
+
+.celebrationText {
+  font-size: 1.1rem;
+  color: #64748b;
+  line-height: 1.7;
+  margin: 0 0 24px 0;
+}
+
+.celebrationButton {
+  padding: 16px 36px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: white;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+  font-family: inherit;
+  min-height: 48px;
+}
+
+.celebrationButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(236, 72, 153, 0.5);
+}
+
+.celebrationButton:active {
+  transform: translateY(0);
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+  .activityContainer {
+    padding: 16px;
+  }
+
+  .mainContent {
+    grid-template-columns: 1fr;
+  }
+
+  .activityTitle {
+    font-size: 1.5rem;
+  }
+
+  .activityHeader {
+    padding: 24px 16px;
+  }
+
+  .conceptCard {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .conceptTags {
+    justify-content: center;
+  }
+
+  .stepCard {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .stepText {
+    font-size: 0.95rem;
+  }
+
+  .stepEmoji {
+    font-size: 1.3rem;
+    min-width: 28px;
+  }
+
+  .stepNumber {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    font-size: 0.85rem;
+  }
+
+  .actionButtons {
+    flex-direction: column;
+  }
+
+  .robotEmoji {
+    font-size: 3rem;
+  }
+
+  .celebrationCard {
+    padding: 32px 24px;
+  }
+
+  .celebrationEmoji {
+    font-size: 3.5rem;
+  }
+
+  .celebrationTitle {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .activityTitle {
+    font-size: 1.3rem;
+  }
+
+  .headerMeta {
+    gap: 8px;
+  }
+
+  .metaChip {
+    font-size: 0.8rem;
+    padding: 4px 10px;
+  }
+
+  .panelTitle {
+    font-size: 1.15rem;
+  }
+}

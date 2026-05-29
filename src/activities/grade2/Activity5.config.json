@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity5",
+  "grade": 2,
+  "activityNumber": 5,
+  "title": "Conditionals in Nature",
+  "objective": "Understand IF-THEN statements by matching conditions to the correct actions.",
+  "example": "IF it is raining, THEN use an umbrella.",
+  "programmingConcept": "Conditionals",
+  "conceptId": "conditionals",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the weather condition (the IF part).",
+    "Look at the items you have in your inventory.",
+    "Drag the correct item to the THEN box to complete the logic.",
+    "Solve all 4 weather conditions to win!"
+  ],
+  "successCriteria": [
+    "Successfully matches all conditions (weather) with appropriate actions/items."
+  ],
+  "hints": [
+    "Think about what you would actually do if you walked outside right now.",
+    "An umbrella won't help much if it's snowing!"
+  ],
+  "relatedActivities": ["grade1_activity9", "grade2_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

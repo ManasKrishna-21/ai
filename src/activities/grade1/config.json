@@ -1,0 +1,235 @@
+{
+  "gradeNumber": 1,
+  "gradeName": "Grade 1",
+  "description": "Foundation concepts in AI and programming through fun, interactive activities",
+  "totalActivities": 20,
+  "modules": [
+    {
+      "moduleId": "general",
+      "moduleName": "General - Algorithms & Logic",
+      "description": "Core activities covering foundational programming concepts",
+      "activities": [
+        {
+          "id": "grade1_activity1",
+          "number": 1,
+          "title": "Understanding the Importance of Instructions",
+          "componentPath": "./Activity1",
+          "configPath": "./Activity1.config.json",
+          "concept": "Algorithm & Precision",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity2",
+          "number": 2,
+          "title": "Understanding Scratch Jr",
+          "componentPath": "./Activity2",
+          "configPath": "./Activity2.config.json",
+          "concept": "Sequencing",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity3",
+          "number": 3,
+          "title": "Gaming Logic",
+          "componentPath": "./Activity3",
+          "configPath": "./Activity3.config.json",
+          "concept": "Conditions & Game Logic",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity4",
+          "number": 4,
+          "title": "Step by Step Drawing",
+          "componentPath": "./Activity4",
+          "configPath": "./Activity4.config.json",
+          "concept": "Algorithm & Sequence",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity5",
+          "number": 5,
+          "title": "Pattern Recognition",
+          "componentPath": "./Activity5",
+          "configPath": "./Activity5.config.json",
+          "concept": "Pattern Recognition",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity6",
+          "number": 6,
+          "title": "Loops in Real Life",
+          "componentPath": "./Activity6",
+          "configPath": "./Activity6.config.json",
+          "concept": "Loops & Repetition",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity7",
+          "number": 7,
+          "title": "Debugging the Recipe",
+          "componentPath": "./Activity7",
+          "configPath": "./Activity7.config.json",
+          "concept": "Debugging",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity8",
+          "number": 8,
+          "title": "Binary Numbers Intro",
+          "componentPath": "./Activity8",
+          "configPath": "./Activity8.config.json",
+          "concept": "Binary Representation",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity9",
+          "number": 9,
+          "title": "Conditional Adventures",
+          "componentPath": "./Activity9",
+          "configPath": "./Activity9.config.json",
+          "concept": "Conditionals (If/Else)",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity10",
+          "number": 10,
+          "title": "Maze Runner",
+          "componentPath": "./Activity10",
+          "configPath": "./Activity10.config.json",
+          "concept": "Sequencing & Navigation",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade1_activity11",
+          "number": 11,
+          "title": "Sorting Hat",
+          "componentPath": "./Activity11",
+          "configPath": "./Activity11.config.json",
+          "concept": "Classification & Sorting",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity12",
+          "number": 12,
+          "title": "Robot Painter",
+          "componentPath": "./Activity12",
+          "configPath": "./Activity12.config.json",
+          "concept": "Functions & Commands",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade1_activity13",
+          "number": 13,
+          "title": "Story Sequencing",
+          "componentPath": "./Activity13",
+          "configPath": "./Activity13.config.json",
+          "concept": "Sequencing",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity14",
+          "number": 14,
+          "title": "Counting Loops",
+          "componentPath": "./Activity14",
+          "configPath": "./Activity14.config.json",
+          "concept": "Loops with Counters",
+          "duration": "10-15 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade1_activity15",
+          "number": 15,
+          "title": "Odd One Out",
+          "componentPath": "./Activity15",
+          "configPath": "./Activity15.config.json",
+          "concept": "Pattern Recognition & Logic",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity16",
+          "number": 16,
+          "title": "Code Breaker",
+          "componentPath": "./Activity16",
+          "configPath": "./Activity16.config.json",
+          "concept": "Encryption & Encoding",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade1_activity17",
+          "number": 17,
+          "title": "Pixel Art",
+          "componentPath": "./Activity17",
+          "configPath": "./Activity17.config.json",
+          "concept": "Pixels & Grids",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity18",
+          "number": 18,
+          "title": "Sound Board",
+          "componentPath": "./Activity18",
+          "configPath": "./Activity18.config.json",
+          "concept": "Events & Triggers",
+          "duration": "10-15 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade1_activity19",
+          "number": 19,
+          "title": "Emoji Math",
+          "componentPath": "./Activity19",
+          "configPath": "./Activity19.config.json",
+          "concept": "Variables & Values",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade1_activity20",
+          "number": 20,
+          "title": "Virtual Pet",
+          "componentPath": "./Activity20",
+          "configPath": "./Activity20.config.json",
+          "concept": "Comprehensive Review",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

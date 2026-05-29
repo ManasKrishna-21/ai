@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity17",
+  "grade": 2,
+  "activityNumber": 17,
+  "title": "Burger Functions (Parameters)",
+  "objective": "Understand how parameters (options) change the outcome of a function.",
+  "example": "BuildBurger(cheese=true) gives you a cheeseburger. BuildBurger(cheese=false) gives you a hamburger.",
+  "programmingConcept": "Functions & Parameters",
+  "conceptId": "functions",
+  "duration": "10-15 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the customer's order (the function call with parameters).",
+    "Toggle the TRUE/FALSE buttons to match the parameters.",
+    "Click 'Cook Burger' to see if it matches the order.",
+    "Serve 3 customers correctly to win."
+  ],
+  "successCriteria": [
+    "Correctly sets boolean parameters to produce specific function outputs."
+  ],
+  "hints": [
+    "Parameters are just options you pass to a command.",
+    "True means YES (include it), False means NO (leave it out)."
+  ],
+  "relatedActivities": ["grade2_activity9"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

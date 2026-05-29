@@ -1,0 +1,35 @@
+{
+  "id": "grade9_activity1",
+  "grade": 9,
+  "activityNumber": 1,
+  "title": "What is IoT & Sensors?",
+  "objective": "Understand the Internet of Things (IoT) environment by classifying home components into Input Sensors vs. Output Actuators.",
+  "example": "A thermometer is an Input Sensor; a heater power-switch is an Output Actuator.",
+  "programmingConcept": "Sensors (Inputs) vs. Actuators (Outputs)",
+  "conceptId": "iot_components_basics",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Review the list of six smart home device components",
+    "Identify which devices capture ambient environment data (Input Sensors)",
+    "Identify which devices actuate physical actions or changes (Output Actuators)",
+    "Sort each of the six items into the correct category column",
+    "Submit your classifications to verify the smart home model network"
+  ],
+  "successCriteria": [
+    "Correctly classifies all six devices: Temperature, Light, and Motion are Sensors; Smart Light, Heater, and Alarm Siren are Actuators"
+  ],
+  "hints": [
+    "Think: Does the device MEASURE something (Sensor) or does it DO/CHANGE something in the room (Actuator)?",
+    "Temperature, Light level, and Motion are parameters we measure, so they belong in the Sensor column."
+  ],
+  "relatedActivities": ["grade9_activity2", "grade9_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

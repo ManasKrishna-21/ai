@@ -1,0 +1,38 @@
+{
+  "id": "grade6_activity3",
+  "grade": 6,
+  "activityNumber": 3,
+  "title": "Data Types Explorer",
+  "objective": "Distinguish between standard programming data types: Integers, Floats, Strings, and Booleans, and learn why data types matter.",
+  "example": "Recognizing that '5' (String) is text, whereas 5 (Integer) is a mathematical number.",
+  "programmingConcept": "Primitive Data Types",
+  "conceptId": "intro_datatypes",
+  "duration": "20-30 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Learn the 4 core primitive data types: int, float, str, and bool",
+    "Identify type notations: quotes for strings, decimals for floats, True/False for booleans",
+    "Solve a type matching quiz matching values to their correct data type categories",
+    "Analyze common casting scenarios (e.g. why trying to add '5' + 5 causes a TypeError in Python)",
+    "Perform a quick debugging check on 3 mixed-type equations"
+  ],
+  "successCriteria": [
+    "Identifies data type of common literal values",
+    "Distinguishes between a numeric float and a numeric integer",
+    "Understands that strings are wrapped in single or double quotes"
+  ],
+  "hints": [
+    "Integers are whole numbers (like 10 or -3).",
+    "Floats always have a decimal point (like 10.5 or 0.0).",
+    "Booleans can only be True or False (capitalized in Python!)."
+  ],
+  "relatedActivities": ["grade6_activity2", "grade6_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

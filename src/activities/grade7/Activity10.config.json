@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity10",
+  "grade": 7,
+  "activityNumber": 10,
+  "title": "Scatter Plots & Trends",
+  "objective": "Identify correlation (positive, negative, or neutral) in visual datasets, and interactively fit a regression trendline through coordinate coordinate clusters.",
+  "example": "Plotting Study Hours (x) vs Exam Score (y) to observe positive linear correlation trends.",
+  "programmingConcept": "Correlation & Trendlines",
+  "conceptId": "scatter_plots_correlation",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Inspect the interactive study time vs exam marks scatter plot",
+    "Analyze the coordinates to identify whether higher study hours map to higher test scores",
+    "Toggle the Trendline feature to draw a linear line of best fit",
+    "Select whether this visual trend shows positive, negative, or no correlation",
+    "Verify choices to complete the scatter plotting basics"
+  ],
+  "successCriteria": [
+    "Successfully toggles the trendline overlay",
+    "Selects 'Positive Correlation' as the correct description of the study-score relationship"
+  ],
+  "hints": [
+    "If the dots generally move from the bottom-left to top-right, the relationship is Positive.",
+    "If the dots generally slope downwards from top-left to bottom-right, it is Negative."
+  ],
+  "relatedActivities": ["grade7_activity9", "grade7_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

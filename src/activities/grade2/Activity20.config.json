@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity20",
+  "grade": 2,
+  "activityNumber": 20,
+  "title": "The Grand Finale: Coin Catcher",
+  "objective": "Combine Events, Variables, and Conditionals in a simple interactive game.",
+  "example": "Use WASD buttons to move. IF you touch a coin, THEN Score = Score + 1.",
+  "programmingConcept": "Combined Concepts",
+  "conceptId": "combined",
+  "duration": "15-20 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Use the on-screen directional buttons to move your character.",
+    "Collect all 3 coins to increase your score variable.",
+    "Avoid the moving alien enemies (Conditionals: IF touch enemy, THEN Game Over).",
+    "Reach a score of 3 to win the Grade 2 Grand Finale!"
+  ],
+  "successCriteria": [
+    "Successfully navigates a dynamic environment using inputs to achieve a variable-based win condition."
+  ],
+  "hints": [
+    "Watch the movement pattern of the alien.",
+    "Don't rush! Wait for the path to be clear before moving for the coin."
+  ],
+  "relatedActivities": ["grade2_activity12", "grade2_activity14"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade10_activity4",
+  "grade": 10,
+  "activityNumber": 4,
+  "title": "Deep vs. Shallow Networks",
+  "objective": "Understand feature representation hierarchies by sorting image components (Pixels, Contours, Shapes, Whole Face) by depth layer.",
+  "example": "Early layers detect pixel lines (edges); middle layers find eye shapes; final layers classify identity.",
+  "programmingConcept": "Convolutional Feature Hierarchy & Network Layer Depth",
+  "conceptId": "nn_deep_vs_shallow",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Inspect the four visual feature categories: Pixels (Edges), Facial Contours, Complete Features (Eyes/Nose), and Identity Class (Person Face)",
+    "Map each features category level to its logical position in the hierarchy: Shallow layer, Middle layer, Deep layer, or Classifier Output",
+    "Submit your assignments to verify correct architectural sorting"
+  ],
+  "successCriteria": [
+    "Successfully matches: Pixels/Edges -> Shallow Layer, complete features (Eyes/Nose) -> Middle Layer, Identity Class -> Classifier Output"
+  ],
+  "hints": [
+    "Shallow layers near the input can only capture simple local elements (lines/gradients).",
+    "Middle layers combine lines into recognizable parts (eyes/mouth).",
+    "Deep outputs map parts to complete classifications (human face)."
+  ],
+  "relatedActivities": ["grade10_activity1", "grade10_activity5"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

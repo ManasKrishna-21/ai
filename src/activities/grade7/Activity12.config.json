@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity12",
+  "grade": 7,
+  "activityNumber": 12,
+  "title": "Decision Tree Trainer",
+  "objective": "Build a simple decision tree classifier using weather variables (Outlook, Humidity, Wind) to predict whether to play tennis, and calculate leaf node categories.",
+  "example": "Splitting data: If Outlook is Sunny, split on Humidity (High -> Don't Play, Normal -> Play).",
+  "programmingConcept": "Decision Tree Splits & Attributes",
+  "conceptId": "decision_tree_trainer",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Examine tabular records of weather attributes matching to Play (Yes/No) outputs",
+    "Identify the root splitting node: Outlook (Sunny vs Overcast vs Rain)",
+    "Observe that 'Overcast' outlook leads to a pure node: always Play!",
+    "Configure splitting nodes for Sunny (checking Humidity) and Rain (checking Wind) attributes",
+    "Trace and predict the classification outcome of a test day (Outlook: Sunny, Humidity: High, Wind: Strong)"
+  ],
+  "successCriteria": [
+    "Successfully builds the decision tree splits in the trainer dashboard",
+    "Correctly predicts that Outlook=Sunny + Humidity=High leads to 'Don't Play'"
+  ],
+  "hints": [
+    "For Outlook = Overcast, the target class is always Play (100% purity).",
+    "If Outlook = Sunny and Humidity is High, it is too hot and sticky, so target class is Don't Play."
+  ],
+  "relatedActivities": ["grade7_activity11", "grade7_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

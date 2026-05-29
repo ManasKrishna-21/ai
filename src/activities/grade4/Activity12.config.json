@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity12",
+  "grade": 4,
+  "activityNumber": 12,
+  "title": "Password Guard (Security & Criteria)",
+  "objective": "Understand how computer systems use rules and conditional logic to verify data requirements like password strength.",
+  "example": "A website requires you to create a secure password containing numbers and symbols to protect your accounts.",
+  "programmingConcept": "Security & Criteria",
+  "conceptId": "conditional_security",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the password requirement rules checklist.",
+    "Type a password into the input field.",
+    "Watch the checklist items turn green in real-time as they are met.",
+    "Create a password that meets all 4 rules to pass verification."
+  ],
+  "successCriteria": [
+    "Enters a password that meets length, capitalization, digit, and special symbol criteria."
+  ],
+  "hints": [
+    "A password like 'Password123!' is very strong because it has uppercase letters, numbers, and a symbol!",
+    "Short passwords or lowercase-only passwords will not meet the security rules."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

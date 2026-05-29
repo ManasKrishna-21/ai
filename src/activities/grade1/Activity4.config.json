@@ -1,0 +1,37 @@
+{
+  "id": "grade1_activity4",
+  "grade": 1,
+  "activityNumber": 4,
+  "title": "Step by Step Drawing",
+  "objective": "Follow an algorithm (a precise sequence of steps) to reveal a hidden picture on a grid.",
+  "example": "Following a recipe step by step to bake a cake.",
+  "programmingConcept": "Algorithm & Sequence",
+  "conceptId": "algorithm_sequence",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the first instruction from the list.",
+    "Click the specified grid square to color it.",
+    "Click 'Next Step' to see the next instruction.",
+    "Continue following the instructions precisely.",
+    "When finished, you will have drawn a secret picture!"
+  ],
+  "successCriteria": [
+    "Follows all steps in the correct order.",
+    "Colors the correct squares to reveal a Smiley Face."
+  ],
+  "hints": [
+    "The grid has rows and columns. (1,1) is the top left.",
+    "Read the coordinates carefully.",
+    "If you make a mistake, you can click a colored square to uncolor it."
+  ],
+  "relatedActivities": ["grade1_activity1", "grade1_activity2"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity7",
+  "grade": 2,
+  "activityNumber": 7,
+  "title": "Variable Sorting",
+  "objective": "Understand basic data types (Numbers, Text, Booleans) and sort them into correct variable containers.",
+  "example": "'Hello' goes in the Text box, '42' goes in the Number box, 'True' goes in the Logic box.",
+  "programmingConcept": "Data Types & Variables",
+  "conceptId": "data_types",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the piece of data floating on the screen.",
+    "Decide if it is a Number, Text (String), or Logic (True/False).",
+    "Drag the data into the matching variable box.",
+    "Sort all 9 pieces of data to complete the activity."
+  ],
+  "successCriteria": [
+    "Correctly classifies strings, integers, and booleans into their respective data type bins."
+  ],
+  "hints": [
+    "Text usually has letters or words. Numbers are used for counting.",
+    "Logic only has two answers: True or False (Yes or No)!"
+  ],
+  "relatedActivities": ["grade1_activity19"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

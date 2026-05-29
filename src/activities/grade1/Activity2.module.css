@@ -1,0 +1,227 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Grid Area */
+.gridContainer {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  grid-template-rows: repeat(4, 60px);
+  gap: 4px;
+  background: var(--bg-primary);
+  padding: 10px;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border-color);
+}
+
+.cell {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  position: relative;
+}
+
+.cell.target {
+  background: rgba(16, 185, 129, 0.2);
+  border: 2px dashed var(--accent-success);
+}
+
+.character {
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+/* Block Area */
+.programmingArea {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.availableBlocks {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.block {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: grab;
+  color: white;
+  font-weight: bold;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s;
+}
+
+.block:hover {
+  transform: translateY(-2px);
+}
+
+.block:active {
+  cursor: grabbing;
+}
+
+.block.right { background: #eab308; } /* Yellow */
+.block.left { background: #eab308; }
+.block.up { background: #3b82f6; }   /* Blue */
+.block.down { background: #3b82f6; }
+.block.jump { background: #10b981; } /* Green */
+
+/* Sequence Area */
+.sequenceArea {
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  min-height: 100px;
+  padding: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  border: 2px dashed var(--border-color);
+}
+
+.sequenceArea.dragOver {
+  border-color: var(--accent-primary);
+  background: rgba(99, 102, 241, 0.05);
+}
+
+.sequenceBlock {
+  position: relative;
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.removeBtn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent-danger);
+  color: white;
+  border: none;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-full);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btnRun {
+  background: var(--accent-primary);
+  color: white;
+}
+
+.btnRun:hover:not(:disabled) {
+  background: var(--accent-primary);
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+.btnRun:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btnClear {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.btnClear:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+}
+
+/* Status / Celebration */
+.statusMessage {
+  text-align: center;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  margin-top: 1rem;
+  animation: slideUp 0.3s ease;
+}
+
+.statusMessage.success {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--accent-success);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.statusMessage.error {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--accent-danger);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+@keyframes popIn {
+  0% { transform: scale(0); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(10px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}

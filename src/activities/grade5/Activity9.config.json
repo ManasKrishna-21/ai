@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity9",
+  "grade": 5,
+  "activityNumber": 9,
+  "title": "Visual Classification Tool",
+  "objective": "Train an image classification model by sorting visual items into labeled categories to understand training datasets.",
+  "example": "Grouping photos of apples, bananas, and oranges to train an AI fruit identifier.",
+  "programmingConcept": "Training Data & Supervised Learning",
+  "conceptId": "image_classification",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about supervised learning and labeled training datasets",
+    "Create two categories: 'Land Vehicles' and 'Air Vehicles'",
+    "Drag and drop 6 images (or labels) into the correct categories",
+    "Click 'Train Model' to simulate machine learning feature extraction",
+    "Test the trained model with a new, unseen vehicle to see if it classifies correctly"
+  ],
+  "successCriteria": [
+    "Understands that classification requires labeled training data",
+    "Can correctly group training images based on shared characteristics",
+    "Understands how a model uses features to classify unseen test objects"
+  ],
+  "hints": [
+    "Ensure all training items are placed in their correct boxes, or the model will learn wrong features!",
+    "The more training examples you provide, the more accurate the model becomes.",
+    "If the model makes a mistake on the test item, review your training set for mislabeled data."
+  ],
+  "relatedActivities": ["grade5_activity1", "grade5_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

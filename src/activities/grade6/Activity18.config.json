@@ -1,0 +1,38 @@
+{
+  "id": "grade6_activity18",
+  "grade": 6,
+  "activityNumber": 18,
+  "title": "What is Pandas?",
+  "objective": "Understand the purpose of the Pandas library for data analysis, and learn how to import it and print its version string.",
+  "example": "Using import pandas as pd to load the data science toolset.",
+  "programmingConcept": "Pandas Import & Setup",
+  "conceptId": "pandas_intro",
+  "duration": "25-35 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "packagesRequired": ["pandas"],
+  "procedure": [
+    "Learn what library imports are in Python",
+    "Identify why Pandas is the standard library for working with structured data",
+    "Understand the standard naming alias 'as pd' used to reference the library",
+    "Write a program that imports pandas as pd",
+    "Print the version of the library using print(pd.__version__)",
+    "Run and verify the printed Pandas version output on the console"
+  ],
+  "successCriteria": [
+    "Uses correct import syntax: import pandas as pd",
+    "References the package using the alias pd",
+    "Prints pd.__version__ to the console screen"
+  ],
+  "hints": [
+    "Write: import pandas as pd.",
+    "To print the version, use: print(pd.__version__). Double underscores around version are required!"
+  ],
+  "relatedActivities": ["grade6_activity10", "grade6_activity19"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

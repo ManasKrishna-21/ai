@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity16",
+  "grade": 6,
+  "activityNumber": 16,
+  "title": "For Loops & Range",
+  "objective": "Use for loops combined with the range() function in Python to loop a specific number of times.",
+  "example": "Using for i in range(5): to iterate standard blocks.",
+  "programmingConcept": "For Loops & Ranges",
+  "conceptId": "intro_for_range",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Understand the key difference between while loops (conditional) and for loops (count-controlled)",
+    "Learn how the range(N) function generates an iterable sequence from 0 up to N-1",
+    "Identify parameter forms: range(start, stop, step)",
+    "Write a program that uses a for loop to iterate over range(5)",
+    "Print the loop index variable i inside the loop body",
+    "Verify the output values: 0, 1, 2, 3, 4"
+  ],
+  "successCriteria": [
+    "Uses a clean for i in range(5): structure",
+    "Prints the iteration variable i inside the loop body",
+    "Outputs numbers 0, 1, 2, 3, 4 on consecutive lines to stdout"
+  ],
+  "hints": [
+    "Write: for i in range(5):.",
+    "Do NOT forget the colon at the end of the for statement!",
+    "Indent the print(i) statement under the for loop by 4 spaces."
+  ],
+  "relatedActivities": ["grade6_activity15", "grade6_activity17"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

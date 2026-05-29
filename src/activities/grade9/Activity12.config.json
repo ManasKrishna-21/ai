@@ -1,0 +1,35 @@
+{
+  "id": "grade9_activity12",
+  "grade": 9,
+  "activityNumber": 12,
+  "title": "Building a Chatbot",
+  "objective": "Write a python conditional response mapping function that maps intent inputs to corresponding string answers.",
+  "example": "If intent is 'greet', return 'Hello!'; if intent is 'temp', return 'The room temperature is 22C'.",
+  "programmingConcept": "Rule-based Response Mapping Logic",
+  "conceptId": "python_chatbot_response_loops",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Load the Pyodide Python Console",
+    "Review the helper function `get_bot_reply(intent)` structure",
+    "Add 'elif' conditional matches to handle 'weather' and 'help' intents",
+    "Return the appropriate string messages for each condition",
+    "Verify by printing the return value of `get_bot_reply('weather')`"
+  ],
+  "successCriteria": [
+    "Successfully prints the weather target response: 'The sky is clear and it is 24C outside'"
+  ],
+  "hints": [
+    "Add code: `elif intent == 'weather': return 'The sky is clear and it is 24C outside'`",
+    "Make sure your function returns the EXACT string expected!"
+  ],
+  "relatedActivities": ["grade9_activity9", "grade9_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "grade9_activity11",
+  "grade": 9,
+  "activityNumber": 11,
+  "title": "Dialogue Act Mapping",
+  "objective": "Map conversation states (Greeting, Request, Clarification, Confirmation) to conversational speech turns.",
+  "example": "Identifying 'Hello, how can I help you?' as a Greeting act.",
+  "programmingConcept": "Dialogue State Tracking & Conversational Agents",
+  "conceptId": "assistant_dialogue_acts",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read the conversational chatbot response turn (e.g. 'Did you mean the living room heater?')",
+    "Identify its conversational dialogue category (Greeting, Clarification, Completion)",
+    "Correctly match each conversation box to its corresponding Dialogue Act label",
+    "Verify the model network to pass evaluation"
+  ],
+  "successCriteria": [
+    "Successfully matches all four conversational acts: (1) Welcome to smart home assistant -> Greeting, (2) Did you mean the study lamp? -> Clarification, (3) Okay, setting thermostat to 22C -> Confirmation, (4) Task finished successfully -> Completion"
+  ],
+  "hints": [
+    "Greetings open the dialogue context. Clarifications ask follow-up questions to resolve ambiguities. Confirmations state the resolved target parameters."
+  ],
+  "relatedActivities": ["grade9_activity8", "grade9_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

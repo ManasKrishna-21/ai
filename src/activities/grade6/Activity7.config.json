@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity7",
+  "grade": 6,
+  "activityNumber": 7,
+  "title": "Variables & Assignment",
+  "objective": "Declare and assign variables, and use print() to output variable values dynamically.",
+  "example": "Using x = 10 to allocate integer values in memory.",
+  "programmingConcept": "Variables & Reassignment",
+  "conceptId": "intro_variable_code",
+  "duration": "25-35 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about Python variable assignment syntax using the equals sign (=)",
+    "Understand that assignment stores values on the right into the label on the left",
+    "Identify how to print variable contents by passing the variable name (without quotes) to print()",
+    "Analyze code that reassigns a variable's value to overwrite its memory state",
+    "Declare a variable named my_score, set it to 100, and then print it",
+    "Verify the outputs on the runtime console to check for correctness"
+  ],
+  "successCriteria": [
+    "Declares a variable named my_score",
+    "Assigns the correct numeric value of 100",
+    "Prints the variable without quotes, resulting in '100' output in stdout"
+  ],
+  "hints": [
+    "To assign a variable, write the name, an equals sign, and the value: my_score = 100.",
+    "Do NOT put quotes around the variable name when printing it! print(my_score) prints the value, but print('my_score') prints the text 'my_score'!",
+    "Spaces around the equals sign (=) are optional, but recommended for clean style."
+  ],
+  "relatedActivities": ["grade6_activity2", "grade6_activity8"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

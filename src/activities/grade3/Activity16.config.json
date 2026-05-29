@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity16",
+  "grade": 3,
+  "activityNumber": 16,
+  "title": "Feature Finder (Feature Extraction)",
+  "objective": "Understand how computer vision looks for specific key details (features) to recognize objects.",
+  "example": "To recognize a bird, an AI looks for key features like 'wings' and a 'beak'. It ignores the background trees!",
+  "programmingConcept": "Feature Extraction",
+  "conceptId": "feature_extraction",
+  "duration": "20-25 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the target object displayed on the screen.",
+    "Click and select all the correct features that define that object.",
+    "Click 'Extract Features' to test the AI detection.",
+    "Solve all rounds to complete the training."
+  ],
+  "successCriteria": [
+    "Correctly selects all identifying features for a given target object."
+  ],
+  "hints": [
+    "Only select features that are always or mostly present on the target object.",
+    "Wings and beaks are features of a bird. Wheels are not!"
+  ],
+  "relatedActivities": ["grade3_activity12", "grade3_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

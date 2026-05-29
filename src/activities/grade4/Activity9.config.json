@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity9",
+  "grade": 4,
+  "activityNumber": 9,
+  "title": "Blockly: Functions & Reusability",
+  "objective": "Understand how functions group block instructions together so they can be reused multiple times.",
+  "example": "Instead of writing 'step forward, turn, step forward, turn' four times, you put it in a function called 'Draw Square' and call it once!",
+  "programmingConcept": "Functions & Procedures",
+  "conceptId": "functions",
+  "duration": "25-30 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the blocks available in the Blockly editor.",
+    "Define the custom function 'Draw Square' by attaching motion blocks inside it.",
+    "Use the function call block under the startup event block to run the drawing sequence.",
+    "Execute and verify the output."
+  ],
+  "successCriteria": [
+    "Defines function body with draw instructions and invokes it correctly."
+  ],
+  "hints": [
+    "Make sure the code inside the function does the drawing.",
+    "Call the function by dragging the 'Draw Square' caller block into the execution flow."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

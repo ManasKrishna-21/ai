@@ -1,0 +1,38 @@
+{
+  "id": "grade7_activity16",
+  "grade": 7,
+  "activityNumber": 16,
+  "title": "Ensemble Methods",
+  "objective": "Understand ensemble modeling methods (Voting Classifier / Random Forest) by combining predictions from multiple weak classifiers to form a stronger majority vote prediction.",
+  "example": "Aggregating outputs of three different Decision Trees predicting weather to reach a final decision.",
+  "programmingConcept": "Ensemble Learning & Voting Classifier",
+  "conceptId": "ensemble_methods_voting",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe prediction cards from three distinct Model experts (KNN, Decision Tree, Logistic Regression)",
+    "Input a query profile: Patient exhibiting symptoms (Fever: High, Cough: Yes, Fatigue: Yes)",
+    "Examine Model 1 prediction: Influenza (weight 1.0)",
+    "Examine Model 2 prediction: Common Cold (weight 1.0)",
+    "Examine Model 3 prediction: Influenza (weight 1.0)",
+    "Aggregate the individual predictions using a voting classifier mechanism",
+    "Identify and verify the consensus diagnosis output"
+  ],
+  "successCriteria": [
+    "Correctly aggregates votes: 2 for Influenza, 1 for Common Cold",
+    "Selects 'Influenza' as the majority voting prediction output"
+  ],
+  "hints": [
+    "Model 1 says Influenza. Model 2 says Common Cold. Model 3 says Influenza.",
+    "Since two out of three models agree on Influenza, the Ensemble (Voting Classifier) output must be Influenza!"
+  ],
+  "relatedActivities": ["grade7_activity12", "grade7_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "grade1_activity20",
+  "grade": 1,
+  "activityNumber": 20,
+  "title": "Virtual Pet",
+  "objective": "Combine conditionals and events to take care of a virtual pet by responding to its needs.",
+  "example": "IF the pet is hungry, click the FEED button. IF the pet is dirty, click the WASH button.",
+  "programmingConcept": "Comprehensive Review",
+  "conceptId": "review",
+  "duration": "15-20 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Watch your virtual pet to see what it needs (hungry, dirty, bored).",
+    "Click the correct button (Feed, Wash, Play) to take care of it.",
+    "Keep the pet happy for 5 rounds to win the game!"
+  ],
+  "successCriteria": [
+    "Successfully matches the required action to the pet's current state condition multiple times."
+  ],
+  "hints": [
+    "Look at the thought bubble next to the pet to see what it wants.",
+    "Act fast before the pet gets sad!"
+  ],
+  "relatedActivities": ["grade1_activity9", "grade1_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

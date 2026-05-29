@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity4",
+  "grade": 4,
+  "activityNumber": 4,
+  "title": "Flowchart Builder",
+  "objective": "Learn to represent processes visually using standard flowchart symbols.",
+  "example": "Making a morning routine flowchart with Start, Process, Decision, and End nodes.",
+  "programmingConcept": "Flowcharts",
+  "conceptId": "flowcharts",
+  "duration": "20-25 minutes",
+  "difficulty": "advanced",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Review the flowchart symbols: Oval (Start/End), Rectangle (Action), Diamond (Decision).",
+    "Drag the blocks into the correct order to build the morning routine.",
+    "Pay attention to the Yes/No branches from the decision block.",
+    "Click 'Verify Flowchart' to check your work."
+  ],
+  "successCriteria": [
+    "Arrange all flowchart blocks in the correct logical sequence."
+  ],
+  "hints": [
+    "Start and End are always ovals.",
+    "A decision (diamond) asks a question and splits into Yes/No paths."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

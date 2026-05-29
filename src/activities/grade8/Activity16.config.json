@@ -1,0 +1,34 @@
+{
+  "id": "grade8_activity16",
+  "grade": 8,
+  "activityNumber": 16,
+  "title": "Face Landmark Visualizer",
+  "objective": "Activate a real-time face landmark mesh model overlay that traces contour coordinates of the face, eyes, and mouth.",
+  "example": "Overlaying red dot landmarks on facial structures to track eye blinks or mouth smiles.",
+  "programmingConcept": "Facial Coordinate Outlines & Face Mesh Tracking",
+  "conceptId": "facial_mesh_visualizer",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Activate the camera feed (webcam or simulated mode)",
+    "Look at the landmark markers superimposed on the viewport face mesh",
+    "Toggle key segments (Eyes, Eyebrows, Mouth, Jawline) to view how coordinate segments form sub-polygons",
+    "Calibrate the filter tracking tolerance to secure a solid coordinate lock"
+  ],
+  "successCriteria": [
+    "Successfully enables all tracking segment overlays and obtains a coordinate mesh lock"
+  ],
+  "hints": [
+    "Select the Eyebrows and Mouth checkboxes to render their bounding lines on the face viewport.",
+    "If using simulated mode, click the face to change expressions and watch the landmark coordinate vectors respond!"
+  ],
+  "relatedActivities": ["grade8_activity4", "grade8_activity17"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

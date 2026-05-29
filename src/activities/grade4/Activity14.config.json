@@ -1,0 +1,33 @@
+{
+  "id": "grade4_activity14",
+  "grade": 4,
+  "activityNumber": 14,
+  "title": "Digital Citizenship (Ethics & Safety)",
+  "objective": "Understand best practices for digital privacy, copyright credit, and safe communication online.",
+  "example": "Putting a lock on your front door is like keeping your passwords private to secure your digital footprint.",
+  "programmingConcept": "Digital Ethics",
+  "conceptId": "digital_ethics",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read the scenario questions regarding online situations.",
+    "Click the correct option that is safe and ethical.",
+    "Complete all questions to unlock the digital passport."
+  ],
+  "successCriteria": [
+    "Correctly answers all ethical digital citizenship scenarios."
+  ],
+  "hints": [
+    "Private information like name, phone, or address should never be given to strangers.",
+    "Always credit the author or creator of digital materials you reuse."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

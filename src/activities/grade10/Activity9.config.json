@@ -1,0 +1,33 @@
+{
+  "id": "grade10_activity9",
+  "grade": 10,
+  "activityNumber": 9,
+  "title": "Token Embeddings Visualizer",
+  "objective": "Understand how tokens are mapped to high-dimensional coordinate spaces, and calculate vector semantic algebra relationships.",
+  "example": "Vector Algebra: King - Man + Woman = Queen.",
+  "programmingConcept": "Cosine Similarity, Dense Vectors, & Semantic Embeddings",
+  "conceptId": "genai_token_embeddings",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "procedure": [
+    "Look at the word vector plot showing coordinates for 'King', 'Man', 'Woman', and 'Queen'",
+    "Observe how spatial distances represent semantic similarity",
+    "Perform the word embedding equation calculation: King - Man + Woman",
+    "Select the correct resultant token to complete the vector translation"
+  ],
+  "successCriteria": [
+    "Correctly selects 'Queen' as the mathematical result of the semantic translation"
+  ],
+  "hints": [
+    "Subtracting 'Man' from 'King' strips away royalty masculinity, leaving 'royalty'.",
+    "Adding 'Woman' to 'royalty' translates coordinates to 'Queen'."
+  ],
+  "relatedActivities": ["grade10_activity10", "grade10_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

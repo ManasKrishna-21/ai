@@ -1,0 +1,39 @@
+{
+  "id": "grade10_activity11",
+  "grade": 10,
+  "activityNumber": 11,
+  "title": "Coding a Neuron in Python",
+  "objective": "Write a Python function to compute the weighted sum of inputs and apply a ReLU activation function.",
+  "example": "Using Python lists to compute `sum(x * w) + bias` and clamping negative values to zero.",
+  "programmingConcept": "Matrix dot products & activation conditional clauses",
+  "conceptId": "nn_python_neuron",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "procedure": [
+    "Open the Pyodide Python workspace panel",
+    "Define a function `compute_neuron(inputs, weights, bias)` in the code editor",
+    "Inside the function, multiply matching items of inputs and weights, sum them up, and add the bias",
+    "Apply the ReLU activation rule: if the result is negative, return 0; else return the result",
+    "Click 'Run Python Code' to evaluate your logic against test conditions"
+  ],
+  "successCriteria": [
+    "Function `compute_neuron([0.5, 2.0], [1.0, -0.5], 0.2)` successfully returns `0`",
+    "Function `compute_neuron([0.8, 1.0], [0.5, 0.6], -0.2)` successfully returns `0.8`"
+  ],
+  "hints": [
+    "Your function should look like this:",
+    "```python",
+    "def compute_neuron(inputs, weights, bias):",
+    "    total = sum(i * w for i, w in zip(inputs, weights)) + bias",
+    "    return max(0, total)",
+    "```"
+  ],
+  "relatedActivities": ["grade10_activity2", "grade10_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

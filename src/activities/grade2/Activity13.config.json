@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity13",
+  "grade": 2,
+  "activityNumber": 13,
+  "title": "Space Invaders Logic",
+  "objective": "Combine a Loop with a Conditional statement (IF inside a Repeat).",
+  "example": "Repeat 5 times: IF alien is Green, THEN Shoot.",
+  "programmingConcept": "Nested Logic",
+  "conceptId": "nested_logic",
+  "duration": "15-20 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the wave of descending aliens.",
+    "Set your conditional rule (e.g., IF Green THEN Shoot, IF Red THEN Shield).",
+    "Set your Loop to repeat for each alien in the wave.",
+    "Run the program to defend your base!"
+  ],
+  "successCriteria": [
+    "Successfully builds a loop containing an IF/THEN statement to handle multiple inputs over time."
+  ],
+  "hints": [
+    "You need to check the condition for EVERY alien, which is why the IF goes INSIDE the Loop.",
+    "Make sure your loop count matches the number of aliens."
+  ],
+  "relatedActivities": ["grade2_activity4", "grade2_activity8"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

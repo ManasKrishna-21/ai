@@ -1,0 +1,186 @@
+{
+  "grade": 4,
+  "title": "Grade 4: Algorithms & Digital Systems",
+  "description": "Introduces logic gates, human-robot interaction loops, flowcharts, block-based variables, and foundational cryptography.",
+  "modules": [
+    {
+      "id": "unplugged",
+      "moduleName": "Unplugged Activities",
+      "description": "Explore logical reasoning, instructions, sensors, and encryption without using a computer.",
+      "activities": [
+        {
+          "id": "grade4_activity1",
+          "number": 1,
+          "title": "Logical Reasoning Puzzles",
+          "componentPath": "./Activity1.jsx",
+          "configPath": "./Activity1.config.json",
+          "concept": "Boolean Logic",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade4_activity2",
+          "number": 2,
+          "title": "Human Robot Challenge",
+          "componentPath": "./Activity2.jsx",
+          "configPath": "./Activity2.config.json",
+          "concept": "Precise Instructions",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade4_activity3",
+          "number": 3,
+          "title": "Sensor Simulation",
+          "componentPath": "./Activity3.jsx",
+          "configPath": "./Activity3.config.json",
+          "concept": "Input/Output",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade4_activity4",
+          "number": 4,
+          "title": "Flowchart Builder",
+          "componentPath": "./Activity4.jsx",
+          "configPath": "./Activity4.config.json",
+          "concept": "Flowcharts",
+          "duration": "20-25 minutes",
+          "category": "unplugged",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade4_activity5",
+          "number": 5,
+          "title": "Secret Messages (Encryption Basics)",
+          "componentPath": "./Activity5.jsx",
+          "configPath": "./Activity5.config.json",
+          "concept": "Data Security",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "computer",
+      "moduleName": "Computer Activities",
+      "description": "Build interactive Scratch games, design Blockly functions, visualize data, and navigate algorithmic path planning.",
+      "activities": [
+        {
+          "id": "grade4_activity6",
+          "number": 6,
+          "title": "Scratch Events & Broadcasting",
+          "componentPath": "./Activity6.jsx",
+          "configPath": "./Activity6.config.json",
+          "concept": "Events & Broadcasting",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade4_activity7",
+          "number": 7,
+          "title": "Scratch Variables & Scoring",
+          "componentPath": "./Activity7.jsx",
+          "configPath": "./Activity7.config.json",
+          "concept": "Variables & Scoring",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade4_activity8",
+          "number": 8,
+          "title": "Scratch Animation & Timing",
+          "componentPath": "./Activity8.jsx",
+          "configPath": "./Activity8.config.json",
+          "concept": "Motion & Timing",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade4_activity9",
+          "number": 9,
+          "title": "Blockly: Functions & Reusability",
+          "componentPath": "./Activity9.jsx",
+          "configPath": "./Activity9.config.json",
+          "concept": "Functions & Procedures",
+          "duration": "25-30 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade4_activity10",
+          "number": 10,
+          "title": "Data Dashboard Builder",
+          "componentPath": "./Activity10.jsx",
+          "configPath": "./Activity10.config.json",
+          "concept": "Data Visualization",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade4_activity11",
+          "number": 11,
+          "title": "Robot Path Planner (Algorithms)",
+          "componentPath": "./Activity11.jsx",
+          "configPath": "./Activity11.config.json",
+          "concept": "Algorithms & Optimization",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade4_activity12",
+          "number": 12,
+          "title": "Password Guard (Security & Criteria)",
+          "componentPath": "./Activity12.jsx",
+          "configPath": "./Activity12.config.json",
+          "concept": "Security & Criteria",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade4_activity13",
+          "number": 13,
+          "title": "Sequence Detector (Pattern Matching)",
+          "componentPath": "./Activity13.jsx",
+          "configPath": "./Activity13.config.json",
+          "concept": "Pattern Matching",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade4_activity14",
+          "number": 14,
+          "title": "Digital Citizenship (Ethics & Safety)",
+          "componentPath": "./Activity14.jsx",
+          "configPath": "./Activity14.config.json",
+          "concept": "Digital Ethics",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade4_activity15",
+          "number": 15,
+          "title": "Grade 4 Concept Challenge",
+          "componentPath": "./Activity15.jsx",
+          "configPath": "./Activity15.config.json",
+          "concept": "Review & Integration",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

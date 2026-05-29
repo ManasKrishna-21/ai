@@ -1,0 +1,139 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.workspace {
+  background: var(--bg-secondary);
+  padding: 3rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.scenarioCard {
+  background: var(--bg-primary);
+  border: 3px solid var(--accent-primary);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.scenarioIcon {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+}
+
+.scenarioText {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  line-height: 1.5;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+}
+
+.controls {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.btn {
+  padding: 1.5rem 3rem;
+  border-radius: var(--radius-full);
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btnFair {
+  background: var(--accent-success);
+  color: white;
+  box-shadow: 0 4px 6px rgba(16, 185, 129, 0.3);
+}
+
+.btnUnfair {
+  background: var(--accent-danger);
+  color: white;
+  box-shadow: 0 4px 6px rgba(239, 68, 68, 0.3);
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  filter: brightness(1.1);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.feedback {
+  text-align: center;
+  padding: 1rem 2rem;
+  border-radius: var(--radius-md);
+  font-weight: bold;
+  font-size: 1.2rem;
+  animation: slideUp 0.3s ease;
+  min-height: 60px;
+  width: 100%;
+}
+
+.feedback.success { background: rgba(16,185,129,0.1); color: var(--accent-success); border: 1px solid rgba(16,185,129,0.2); animation: popIn 0.3s ease; }
+.feedback.error { background: rgba(239,68,68,0.1); color: var(--accent-danger); border: 1px solid rgba(239,68,68,0.2); animation: shake 0.4s ease; }
+
+.celebration {
+  text-align: center;
+  animation: popIn 0.5s ease;
+}
+
+.celebration h2 {
+  color: var(--accent-success);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.progressDots {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--border-color);
+  transition: background 0.3s;
+}
+
+.dot.active {
+  background: var(--accent-primary);
+}
+
+.dot.completed {
+  background: var(--accent-success);
+}
+
+@keyframes shake { 0%,100%{transform:translateX(0);} 25%{transform:translateX(-10px);} 75%{transform:translateX(10px);} }
+@keyframes slideUp { 0%{transform:translateY(20px);opacity:0;} 100%{transform:translateY(0);opacity:1;} }
+@keyframes popIn { 0%{transform:scale(0.8);opacity:0;} 100%{transform:scale(1);opacity:1;} }

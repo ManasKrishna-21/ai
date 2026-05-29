@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity5",
+  "grade": 8,
+  "activityNumber": 5,
+  "title": "Introduction to NLP",
+  "objective": "Understand how Natural Language Processing models parse sentences by performing tokenization, lowercase normalization, and stopword filtering.",
+  "example": "Removing 'the', 'is', 'a' (stopwords) to find the core content words in a query.",
+  "programmingConcept": "Tokenization & Stopword Filtering",
+  "conceptId": "nlp_syntax_parsing",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the raw sentence query: 'The quick red robot is cleaning a desk'",
+    "Identify which words are grammatical filler words (stopwords)",
+    "Remove standard stopwords ('the', 'is', 'a')",
+    "Count the remaining semantic content words to verify the cleaned tokens"
+  ],
+  "successCriteria": [
+    "Correctly filters the three stopwords ('the', 'is', 'a')",
+    "Identifies that 5 semantic words remain ('quick', 'red', 'robot', 'cleaning', 'desk')"
+  ],
+  "hints": [
+    "Stopwords are small, common words that don't add specific topic meaning. In this sentence: 'The', 'is', and 'a'.",
+    "Removing these leaves: 'quick', 'red', 'robot', 'cleaning', 'desk' (5 words)."
+  ],
+  "relatedActivities": ["grade8_activity6", "grade8_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

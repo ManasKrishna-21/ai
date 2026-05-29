@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity15",
+  "grade": 7,
+  "activityNumber": 15,
+  "title": "Model Evaluation",
+  "objective": "Understand how to evaluate model predictions by calculating accuracy fractions (Correct / Total) and constructing a 2x2 confusion matrix (True Positives, False Positives, True Negatives, False Negatives).",
+  "example": "Determining accuracy for a spam filter that correctly flags 8 out of 10 emails.",
+  "programmingConcept": "Model Validation & Performance Metrics",
+  "conceptId": "model_evaluation_metrics",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Review a test set of 10 animal images evaluated by a Cat vs. Dog classification model",
+    "Identify predictions that are correct (True Positive, True Negative)",
+    "Identify predictions that are incorrect (False Positive, False Negative)",
+    "Map the counts of these predictions to a 2x2 confusion matrix",
+    "Compute the model's overall accuracy score as a decimal (e.g. 0.80)"
+  ],
+  "successCriteria": [
+    "Constructs the correct matrix values: TP=4, FP=1, FN=1, TN=4",
+    "Computes the final accuracy decimal score of 0.8"
+  ],
+  "hints": [
+    "A True Positive (TP) is when the model predicts Cat and the image is actually a Cat. There are 4 of these.",
+    "A False Positive (FP) is when the model predicts Cat but the image is actually a Dog. There is 1 of these."
+  ],
+  "relatedActivities": ["grade7_activity13", "grade7_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

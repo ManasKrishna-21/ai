@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity7",
+  "grade": 8,
+  "activityNumber": 7,
+  "title": "Bag of Words (BoW)",
+  "objective": "Understand how the Bag of Words model represents text documents as numerical frequency vectors based on a unified vocabulary library.",
+  "example": "Representing 'cat sat' as a vector $[1, 1, 0]$ when the vocabulary is ['cat', 'sat', 'dog'].",
+  "programmingConcept": "Vocabulary Indexing & Term Frequency Vectors",
+  "conceptId": "bag_of_words_vectors",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Examine a 3-word Vocabulary Library: ['robot', 'clean', 'desk']",
+    "Read the query document: 'clean robot clean'",
+    "Count the frequency of each vocabulary word in the query",
+    "Enter the correct occurrence counts: 'robot' = 1, 'clean' = 2, 'desk' = 0",
+    "Validate the completed Bag of Words vector representation"
+  ],
+  "successCriteria": [
+    "Correctly enters the frequency counts: robot = 1, clean = 2, desk = 0"
+  ],
+  "hints": [
+    "Look closely at the document: 'clean robot clean'. The word 'clean' appears twice!",
+    "The word 'desk' does not appear at all, so its count is 0."
+  ],
+  "relatedActivities": ["grade8_activity5", "grade8_activity8", "grade8_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

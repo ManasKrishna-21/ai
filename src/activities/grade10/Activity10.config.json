@@ -1,0 +1,32 @@
+{
+  "id": "grade10_activity10",
+  "grade": 10,
+  "activityNumber": 10,
+  "title": "Transformer Attention",
+  "objective": "Explore token attention weights by highlighting which words reference each other inside a complex sentence structure.",
+  "example": "In 'The bank of the river', bank attends highly to river; in 'money in the bank', bank attends to money.",
+  "programmingConcept": "Transformer Attention Maps & Self-Attention Matrix weights",
+  "conceptId": "transformer_attention",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "procedure": [
+    "Select a focus word in the interactive sentence: 'The animal did not cross the street because it was too tired'",
+    "Select the word 'it' and observe which other noun it strongly attends to (represents)",
+    "Answer the diagnostic question: Which noun does the pronoun 'it' reference in this context?",
+    "Verify your choice to validate attention map relationships"
+  ],
+  "successCriteria": [
+    "Successfully selects the correct noun reference ('animal') for the pronoun 'it'"
+  ],
+  "hints": [
+    "Who was too tired to cross the street? The animal! Therefore, the attention weights for 'it' focus heavily on 'animal'."
+  ],
+  "relatedActivities": ["grade10_activity9", "grade10_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

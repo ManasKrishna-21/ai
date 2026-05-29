@@ -1,0 +1,34 @@
+{
+  "id": "grade10_activity14",
+  "grade": 10,
+  "activityNumber": 14,
+  "title": "Reinforcement Learning Intro",
+  "objective": "Understand Reinforcement Learning agents by matching functional roles (Agent, Environment, Action, Reward) to system details.",
+  "example": "In robot maze navigation: the robot is the Agent, grid coordinates represent State, moves are Actions, and reaching the destination triggers a Reward.",
+  "programmingConcept": "MDPs (Markov Decision Processes) & Agent-State-Reward structures",
+  "conceptId": "rl_mdp_intro",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "procedure": [
+    "Review the four structural categories of a Reinforcement Learning feedback loop: Agent, State (Environment), Action, and Reward",
+    "Match each category to its functional definition in a smart home heating scenario",
+    "Submit your assignments to verify correct feedback mapping"
+  ],
+  "successCriteria": [
+    "Successfully matches: Thermostat control program -> Agent, Room temperature level -> State, Adjusting furnace power -> Action, Keeping temperature comfortable while saving electricity -> Reward"
+  ],
+  "hints": [
+    "The decision maker is the Agent (Thermostat program).",
+    "The environment condition is the State (Room Temperature).",
+    "The step taken is the Action (Furnace adjustment).",
+    "The optimization goal is the Reward (Comfort vs Efficiency)."
+  ],
+  "relatedActivities": ["grade10_activity15", "grade10_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

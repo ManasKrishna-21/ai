@@ -1,0 +1,118 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.workspace {
+  background: var(--bg-secondary);
+  padding: 3rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.soundBtn {
+  width: 120px;
+  height: 120px;
+  border-radius: var(--radius-xl);
+  border: none;
+  font-size: 4rem;
+  cursor: pointer;
+  transition: all 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 8px 0 rgba(0,0,0,0.2), var(--shadow-md);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: linear-gradient(to bottom, rgba(255,255,255,0.2) 0%, rgba(0,0,0,0.1) 100%);
+}
+
+.soundBtn:active, .soundBtn.active {
+  transform: translateY(8px);
+  box-shadow: 0 0 0 rgba(0,0,0,0.2), var(--shadow-sm);
+  filter: brightness(1.2);
+}
+
+.btnRed { background-color: #ef4444; }
+.btnBlue { background-color: #3b82f6; }
+.btnGreen { background-color: #10b981; }
+.btnYellow { background-color: #eab308; }
+
+.statusArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  min-height: 80px;
+}
+
+.sequenceDisplay {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  background: var(--bg-primary);
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  border: 2px dashed var(--border-color);
+  min-width: 200px;
+  min-height: 60px;
+}
+
+.seqDot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--border-color);
+}
+
+.seqDot.filled {
+  background: var(--accent-primary);
+  animation: popIn 0.2s ease;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 1rem 2rem;
+  border-radius: var(--radius-full);
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnStart { background: var(--accent-primary); color: white; }
+.btnStart:hover:not(:disabled) { filter: brightness(1.1); transform: translateY(-2px); }
+.btnStart:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.celebration {
+  text-align: center;
+  animation: slideUp 0.5s ease;
+}
+
+.celebration h2 {
+  color: var(--accent-success);
+  margin-bottom: 0.5rem;
+}
+
+@keyframes popIn { 0%{transform:scale(0);} 100%{transform:scale(1);} }
+@keyframes slideUp { 0%{transform:translateY(20px);opacity:0;} 100%{transform:translateY(0);opacity:1;} }

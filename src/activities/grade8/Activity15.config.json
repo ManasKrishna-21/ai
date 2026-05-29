@@ -1,0 +1,34 @@
+{
+  "id": "grade8_activity15",
+  "grade": 8,
+  "activityNumber": 15,
+  "title": "Color-based Object Tracker",
+  "objective": "Build a color segmentation model (chroma keying) that tracks a green object inside a live camera feed and calculates its coordinate center.",
+  "example": "Using bounding boxes to locate and follow a bright green tennis ball on screen.",
+  "programmingConcept": "Color Filtering & Bounding Box Coordinates",
+  "conceptId": "color_object_tracking",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Select the 'Green Object Tracker' filter toggle",
+    "Bring a green object in front of the camera (or click the movement track coordinates in Simulated mode)",
+    "Adjust the chroma tolerance threshold to filter out background colors",
+    "Verify the tracking bounding box follows the center coordinates of the green target"
+  ],
+  "successCriteria": [
+    "Successfully locates the target color center coordinates within the viewport boundaries"
+  ],
+  "hints": [
+    "A lower tolerance checks for a very specific shade of green; a higher tolerance includes more shades.",
+    "Click the simulated target circle in the viewport to move it and watch the coordinate values update!"
+  ],
+  "relatedActivities": ["grade8_activity14", "grade8_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

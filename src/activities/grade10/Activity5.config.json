@@ -1,0 +1,33 @@
+{
+  "id": "grade10_activity5",
+  "grade": 10,
+  "activityNumber": 5,
+  "title": "Training & Backpropagation",
+  "objective": "Simulate a model training loop where adjustments to weight connections drive down the network classification error (Loss).",
+  "example": "Backpropagating error derivatives to reduce loss from 1.5 down to under 0.1 over a series of training epochs.",
+  "programmingConcept": "Optimization Loops, Cost Functions, & Backprop Weight Updates",
+  "conceptId": "nn_backpropagation",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Open the training loop simulation interface",
+    "Toggle 'Run Training Epochs' to start adjusting network connection weights",
+    "Watch the loss curve decrease and accuracy values rise as epochs run",
+    "Let the training continue until Loss falls below 0.1 to verify convergence"
+  ],
+  "successCriteria": [
+    "Successfully runs the training simulator, driving the model Cost/Loss metric below 0.1"
+  ],
+  "hints": [
+    "Click the 'Train Epochs' button to trigger weight updates. Each epoch computes gradients and updates weights, dropping the error value!"
+  ],
+  "relatedActivities": ["grade10_activity2", "grade10_activity6"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

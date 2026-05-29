@@ -1,0 +1,234 @@
+{
+  "grade": 2,
+  "title": "Grade 2: Explorers of Code",
+  "description": "Building on foundational concepts, Grade 2 dives deeper into sequences, debugging, and loops. Activities are designed to strengthen logical reasoning and computational thinking without relying on external hardware like webcams.",
+  "modules": [
+    {
+      "id": "g2_mod1",
+      "title": "Module 1: Advanced Algorithms",
+      "description": "Mastering step-by-step instructions and spotting patterns.",
+      "activities": [
+        {
+          "id": "grade2_activity1",
+          "number": 1,
+          "title": "Pattern Builder",
+          "componentPath": "./Activity1",
+          "configPath": "./Activity1.config.json",
+          "concept": "Sequencing & Patterns",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade2_activity2",
+          "number": 2,
+          "title": "Algorithm Assembly",
+          "componentPath": "./Activity2",
+          "configPath": "./Activity2.config.json",
+          "concept": "Algorithms",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity3",
+          "number": 3,
+          "title": "Bug Hunt",
+          "componentPath": "./Activity3",
+          "configPath": "./Activity3.config.json",
+          "concept": "Debugging",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity4",
+          "number": 4,
+          "title": "Looping Landscapes",
+          "componentPath": "./Activity4",
+          "configPath": "./Activity4.config.json",
+          "concept": "Loops",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity5",
+          "number": 5,
+          "title": "Conditionals in Nature",
+          "componentPath": "./Activity5",
+          "configPath": "./Activity5.config.json",
+          "concept": "Conditionals",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade2_activity6",
+          "number": 6,
+          "title": "Grid Navigator",
+          "componentPath": "./Activity6",
+          "configPath": "./Activity6.config.json",
+          "concept": "Coordinate Systems",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity7",
+          "number": 7,
+          "title": "Variable Sorting",
+          "componentPath": "./Activity7",
+          "configPath": "./Activity7.config.json",
+          "concept": "Data Types & Variables",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade2_activity8",
+          "number": 8,
+          "title": "Conditionals Maze",
+          "componentPath": "./Activity8",
+          "configPath": "./Activity8.config.json",
+          "concept": "Conditionals",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity9",
+          "number": 9,
+          "title": "Drawing with Code",
+          "componentPath": "./Activity9",
+          "configPath": "./Activity9.config.json",
+          "concept": "Functions & Procedures",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity10",
+          "number": 10,
+          "title": "Logic Gates (AND/OR)",
+          "componentPath": "./Activity10",
+          "configPath": "./Activity10.config.json",
+          "concept": "Boolean Logic",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade2_activity11",
+          "number": 11,
+          "title": "Sprite Animation",
+          "componentPath": "./Activity11",
+          "configPath": "./Activity11.config.json",
+          "concept": "Sequencing & Loops",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity12",
+          "number": 12,
+          "title": "Math Variables",
+          "componentPath": "./Activity12",
+          "configPath": "./Activity12.config.json",
+          "concept": "Variables & Arithmetic",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity13",
+          "number": 13,
+          "title": "Space Invaders Logic",
+          "componentPath": "./Activity13",
+          "configPath": "./Activity13.config.json",
+          "concept": "Nested Logic",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade2_activity14",
+          "number": 14,
+          "title": "Keyboard Shortcuts",
+          "componentPath": "./Activity14",
+          "configPath": "./Activity14.config.json",
+          "concept": "Events & Inputs",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade2_activity15",
+          "number": 15,
+          "title": "Fix the Factory",
+          "componentPath": "./Activity15",
+          "configPath": "./Activity15.config.json",
+          "concept": "Debugging",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity16",
+          "number": 16,
+          "title": "Binary Bracelets",
+          "componentPath": "./Activity16",
+          "configPath": "./Activity16.config.json",
+          "concept": "Data Representation (Binary)",
+          "duration": "15-20 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity17",
+          "number": 17,
+          "title": "Burger Functions (Parameters)",
+          "componentPath": "./Activity17",
+          "configPath": "./Activity17.config.json",
+          "concept": "Functions & Parameters",
+          "duration": "10-15 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity18",
+          "number": 18,
+          "title": "Traffic Light Logic",
+          "componentPath": "./Activity18",
+          "configPath": "./Activity18.config.json",
+          "concept": "State Machines & Conditionals",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade2_activity19",
+          "number": 19,
+          "title": "Find the Bug (Grid)",
+          "componentPath": "./Activity19",
+          "configPath": "./Activity19.config.json",
+          "concept": "Debugging",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade2_activity20",
+          "number": 20,
+          "title": "The Grand Finale: Coin Catcher",
+          "componentPath": "./Activity20",
+          "configPath": "./Activity20.config.json",
+          "concept": "Combined Concepts",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

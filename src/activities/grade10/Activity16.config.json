@@ -1,0 +1,32 @@
+{
+  "id": "grade10_activity16",
+  "grade": 10,
+  "activityNumber": 16,
+  "title": "OpenAI Gym CartPole Sim",
+  "objective": "Balance a vertical pole mounted on a cart by tuning PID/heuristic control weights to output right/left actions.",
+  "example": "Adjusting the Proportional (P) weight slider to counteract pole tilt angles.",
+  "programmingConcept": "PID controllers, Closed-loop feedback, & State Action spaces",
+  "conceptId": "rl_cartpole_sim",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "procedure": [
+    "Observe the visual simulator containing a cart and a hinged balance pole",
+    "Adjust the 'Proportional Control (P)' weight slider to dictate corrective actions",
+    "Toggle 'Start Physics Run' to test the controller stability over 100 simulation cycles",
+    "Verify the pole stays upright (under 15 degrees tilt) throughout the duration to pass"
+  ],
+  "successCriteria": [
+    "Successfully configures a stable proportional weight (P >= 1.5), balancing the pole above 100 iterations"
+  ],
+  "hints": [
+    "Set the Proportional Control slider to at least 1.5 or 2.0. If it's too low (e.g. 0.5), the cart reacts too slowly and the pole falls!"
+  ],
+  "relatedActivities": ["grade10_activity14", "grade10_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

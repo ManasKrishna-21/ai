@@ -1,0 +1,33 @@
+{
+  "id": "grade10_activity19",
+  "grade": 10,
+  "activityNumber": 19,
+  "title": "Deepfake Detection",
+  "objective": "Identify artificial deepfake facial modifications by capturing user selfie expressions and evaluating synthetic artifact metrics.",
+  "example": "Detecting micro-expression anomalies, eye reflection mismatches, or unsynchronized lip sync offsets.",
+  "programmingConcept": "Biometric validation, Convolutional Face Mesh detection, & GAN Artifacts",
+  "conceptId": "ethics_deepfake_detection",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Enable your webcam to capture your face on stream",
+    "Perform various expressions: smile, frown, blink",
+    "Toggle simulated Deepfake Filters to warp features and view synthetic artifacts",
+    "Run facial validation diagnostics to verify authentication status"
+  ],
+  "successCriteria": [
+    "Successfully enables webcam, captures facial bounding frames, and completes diagnostics analysis"
+  ],
+  "hints": [
+    "Allow browser webcam permissions, toggle simulated deepfake distortion models, and run facial biometric checks to pass validation!"
+  ],
+  "relatedActivities": ["grade10_activity7", "grade10_activity8"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

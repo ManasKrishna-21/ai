@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity10",
+  "grade": 4,
+  "activityNumber": 10,
+  "title": "Data Dashboard Builder",
+  "objective": "Understand how raw table data is converted into visual charts and bar graphs.",
+  "example": "A smart watch counts your steps and draws a bar chart comparing your activity across different days.",
+  "programmingConcept": "Data Visualization",
+  "conceptId": "data_visualization",
+  "duration": "20-25 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the fruit table to find the correct number count for each fruit.",
+    "Click the up/down buttons on each bar to adjust its height to the correct value.",
+    "Verify that the bar graph matches the table values perfectly.",
+    "Click 'Generate Dashboard' to test your dashboard."
+  ],
+  "successCriteria": [
+    "Plots the correct counts for all three fruits on the interactive bar chart dashboard."
+  ],
+  "hints": [
+    "Check the height of each bar. Read the number scale on the left.",
+    "Apples count should be 5, Bananas count should be 8, and Oranges count should be 4."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity12",
+  "grade": 5,
+  "activityNumber": 12,
+  "title": "Binary Math Operations",
+  "objective": "Learn how binary numbers represent decimal values and practice converting and adding binary digits.",
+  "example": "Turning bits ON (1) or OFF (0) to represent the number 9 as 1001 (8 + 0 + 0 + 1).",
+  "programmingConcept": "Binary Representation & Arithmetic",
+  "conceptId": "binary_arithmetic",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about place values in binary (1, 2, 4, 8, 16)",
+    "Convert decimal numbers into 8-bit binary by toggling switch inputs",
+    "Observe how binary addition (e.g. 1 + 1 = 10) triggers a carry bit",
+    "Solve 3 binary-to-decimal challenge questions",
+    "Solve 3 binary addition challenges"
+  ],
+  "successCriteria": [
+    "Can calculate decimal values of 4-bit binary numbers",
+    "Knows that 1 in binary is ON and 0 is OFF",
+    "Understands carrying values in simple binary addition"
+  ],
+  "hints": [
+    "Place values from right to left are 1, 2, 4, 8, 16.",
+    "To make the number 5, turn ON the 4-bit and the 1-bit (4 + 1 = 5, which is 0101).",
+    "When adding binary digits: 0+0=0, 0+1=1, 1+1=0 (carry 1), 1+1+1=1 (carry 1)."
+  ],
+  "relatedActivities": ["grade5_activity5"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "grade": 3,
+  "title": "Grade 3: Introduction to AI",
+  "description": "Explores the fundamentals of Artificial Intelligence, how AI processes stories and games, and how machines learn from patterns.",
+  "modules": [
+    {
+      "id": "module1",
+      "moduleName": "What Is AI?",
+      "description": "Understanding the basics of AI, training data, and ethics.",
+      "activities": [
+        {
+          "id": "grade3_activity1",
+          "number": 1,
+          "title": "What is Artificial Intelligence?",
+          "componentPath": "./Activity1.jsx",
+          "configPath": "./Activity1.config.json",
+          "concept": "AI Fundamentals",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade3_activity2",
+          "number": 2,
+          "title": "Smart vs Not Smart",
+          "componentPath": "./Activity2.jsx",
+          "configPath": "./Activity2.config.json",
+          "concept": "AI vs Traditional",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade3_activity3",
+          "number": 3,
+          "title": "Training Data: Cats vs Dogs",
+          "componentPath": "./Activity3.jsx",
+          "configPath": "./Activity3.config.json",
+          "concept": "Training Data",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity4",
+          "number": 4,
+          "title": "AI in the Real World",
+          "componentPath": "./Activity4.jsx",
+          "configPath": "./Activity4.config.json",
+          "concept": "AI Applications",
+          "duration": "15-20 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade3_activity5",
+          "number": 5,
+          "title": "Instructions for AI",
+          "componentPath": "./Activity5.jsx",
+          "configPath": "./Activity5.config.json",
+          "concept": "Instructions for AI",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity6",
+          "number": 6,
+          "title": "Fair or Unfair? (AI Ethics)",
+          "componentPath": "./Activity6.jsx",
+          "configPath": "./Activity6.config.json",
+          "concept": "AI Ethics",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "module2",
+      "moduleName": "AI in Stories & Games",
+      "description": "Discovering how AI interacts with languages, storytelling, and game-playing.",
+      "activities": [
+        {
+          "id": "grade3_activity7",
+          "number": 7,
+          "title": "Pattern & Creativity",
+          "componentPath": "./Activity7.jsx",
+          "configPath": "./Activity7.config.json",
+          "concept": "Pattern & Creativity",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity8",
+          "number": 8,
+          "title": "How AI Reads (NLP)",
+          "componentPath": "./Activity8.jsx",
+          "configPath": "./Activity8.config.json",
+          "concept": "NLP Basics",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity9",
+          "number": 9,
+          "title": "Game AI: Tic-Tac-Toe",
+          "componentPath": "./Activity9.jsx",
+          "configPath": "./Activity9.config.json",
+          "concept": "Game AI & Strategy",
+          "duration": "25-30 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade3_activity10",
+          "number": 10,
+          "title": "Story Generator",
+          "componentPath": "./Activity10.jsx",
+          "configPath": "./Activity10.config.json",
+          "concept": "Pattern Generation",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity11",
+          "number": 11,
+          "title": "Chatbot States",
+          "componentPath": "./Activity11.jsx",
+          "configPath": "./Activity11.config.json",
+          "concept": "State Machines",
+          "duration": "25-30 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade3_activity12",
+          "number": 12,
+          "title": "Computer Vision CAPTCHA",
+          "componentPath": "./Activity12.jsx",
+          "configPath": "./Activity12.config.json",
+          "concept": "Image Recognition",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "module3",
+      "moduleName": "Learning from Patterns",
+      "description": "Exploring data labeling, recommendation algorithms, supervised learning, and regression.",
+      "activities": [
+        {
+          "id": "grade3_activity13",
+          "number": 13,
+          "title": "Data Labeling (Supervised Learning)",
+          "componentPath": "./Activity13.jsx",
+          "configPath": "./Activity13.config.json",
+          "concept": "Supervised Learning",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity14",
+          "number": 14,
+          "title": "Movie Matchmaker (Recommendation AI)",
+          "componentPath": "./Activity14.jsx",
+          "configPath": "./Activity14.config.json",
+          "concept": "Collaborative Filtering",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity15",
+          "number": 15,
+          "title": "Group Finder (Unsupervised Learning)",
+          "componentPath": "./Activity15.jsx",
+          "configPath": "./Activity15.config.json",
+          "concept": "Unsupervised Learning",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity16",
+          "number": 16,
+          "title": "Feature Finder (Feature Extraction)",
+          "componentPath": "./Activity16.jsx",
+          "configPath": "./Activity16.config.json",
+          "concept": "Feature Extraction",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity17",
+          "number": 17,
+          "title": "Trend Predictor (Regression)",
+          "componentPath": "./Activity17.jsx",
+          "configPath": "./Activity17.config.json",
+          "concept": "Prediction & Regression",
+          "duration": "20-25 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade3_activity18",
+          "number": 18,
+          "title": "Grade 3 Review & Assessment",
+          "componentPath": "./Activity18.jsx",
+          "configPath": "./Activity18.config.json",
+          "concept": "Review & Assessment",
+          "duration": "25-30 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

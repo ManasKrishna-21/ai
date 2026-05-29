@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity14",
+  "grade": 5,
+  "activityNumber": 14,
+  "title": "Network Packet Simulator",
+  "objective": "Simulate how large files are broken down into small packets, routed across networks, and reassembled at their destination.",
+  "example": "Splitting a photo of a cat into 3 numbered data packets, sending them through routers, and reordering them if they arrive out-of-order.",
+  "programmingConcept": "Packet Switching & Error Correction",
+  "conceptId": "networking",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about data packets, headers, IP addresses, and payloads",
+    "Split a message string into 3 packets",
+    "Assign packet sequence headers (1, 2, 3)",
+    "Route packets through a mesh network of hops with delay",
+    "Reassemble packets at the destination in correct sequence order"
+  ],
+  "successCriteria": [
+    "Understands why networks split data into packets",
+    "Can identify the header contents (sequence number, source, destination IP)",
+    "Can reassemble packets that arrive in scrambled order"
+  ],
+  "hints": [
+    "Packets can take different routes to get to the same destination, so they might arrive out of order!",
+    "The header tells the receiving computer how to reassemble the packets in the right order.",
+    "If a packet gets lost during transmission, the receiver will request it to be resent."
+  ],
+  "relatedActivities": ["grade5_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

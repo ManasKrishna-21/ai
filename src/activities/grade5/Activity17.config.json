@@ -1,0 +1,37 @@
+{
+  "id": "grade5_activity17",
+  "grade": 5,
+  "activityNumber": 17,
+  "title": "Grade 5 Knowledge Quest",
+  "objective": "Test your knowledge on Grade 5 computer science topics like decision trees, network topologies, databases, binary math, and algorithmic bias.",
+  "example": "A multiple-choice review challenge covering the essential learning checkpoints from Grade 5.",
+  "programmingConcept": "Review & Integration",
+  "conceptId": "review_integration",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Read each of the 5 review questions carefully",
+    "Select the correct answer from the multiple-choice options",
+    "Submit your answer and receive immediate feedback with conceptual explanations",
+    "Complete all questions to achieve the Grade 5 Computer Science Certificate"
+  ],
+  "successCriteria": [
+    "Correctly identifies how Binary Search cuts sorting space in half",
+    "Understand why representative data is necessary to avoid algorithmic bias",
+    "Correctly projects rows and filters database records using SELECT/FROM/WHERE"
+  ],
+  "hints": [
+    "Binary Search needs a pre-sorted list to cut search space in half.",
+    "A Star network has a single central router/switch as a single point of failure.",
+    "SQL WHERE clauses act as table filters, while SELECT acts as a column projector."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

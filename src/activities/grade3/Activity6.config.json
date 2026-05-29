@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity6",
+  "grade": 3,
+  "activityNumber": 6,
+  "title": "Fair or Unfair? (AI Ethics)",
+  "objective": "Understand that AI must be designed fairly and can make mistakes if given bad rules.",
+  "example": "If an AI only learns about apples, it might think a banana is a bad fruit. Is that fair?",
+  "programmingConcept": "AI Ethics & Bias",
+  "conceptId": "ethics",
+  "duration": "20-25 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read the scenario presented by the AI.",
+    "Decide if the AI's decision was 'Fair' or 'Unfair'.",
+    "Click the correct button.",
+    "Complete 3 scenarios correctly to win."
+  ],
+  "successCriteria": [
+    "Correctly identifies biased or unfair AI scenarios in 3 distinct cases."
+  ],
+  "hints": [
+    "Fair means treating everyone equally.",
+    "If the AI ignores someone because they look different, it is unfair!"
+  ],
+  "relatedActivities": ["grade3_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

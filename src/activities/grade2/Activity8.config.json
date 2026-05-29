@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity8",
+  "grade": 2,
+  "activityNumber": 8,
+  "title": "Conditionals Maze",
+  "objective": "Use conditional statements (IF/THEN) to navigate a dynamic path.",
+  "example": "IF the path is red, THEN turn left.",
+  "programmingConcept": "Conditionals",
+  "conceptId": "conditionals",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the colored squares in the path ahead.",
+    "Set the rules for the robot: IF [color] THEN [direction].",
+    "Click 'Run Robot' to see if your rules help the robot reach the star.",
+    "Solve 3 different mazes to complete the activity."
+  ],
+  "successCriteria": [
+    "Successfully programs a conditional rule set that navigates a robot through a color-coded maze."
+  ],
+  "hints": [
+    "Trace the path with your finger. What direction does the robot need to turn when it hits a blue square?",
+    "You only need to set the rules once, the robot will follow them automatically!"
+  ],
+  "relatedActivities": ["grade2_activity5", "grade1_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

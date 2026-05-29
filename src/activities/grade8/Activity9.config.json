@@ -1,0 +1,34 @@
+{
+  "id": "grade8_activity9",
+  "grade": 8,
+  "activityNumber": 9,
+  "title": "Speech Recognition",
+  "objective": "Understand how acoustic waves are broken into frequencies and spectrogram patterns to identify syllables and words.",
+  "example": "Matching a high-pitch whistle waveform to high-frequency spectrogram bands.",
+  "programmingConcept": "Acoustic Waves & Frequency Spectrograms",
+  "conceptId": "speech_recognition_acoustic",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe two audio signals on the spectrum graph (Syllable A: High Pitch, Syllable B: Low Pitch)",
+    "Use the frequency cutoff slider to separate background room hum (low frequency noise) from voice frequencies",
+    "Filter out hum frequencies below 150Hz by adjusting the slider",
+    "Submit your filtered baseline cutoff frequency to clean the speech channel"
+  ],
+  "successCriteria": [
+    "Sets the frequency cutoff slider to a value between 120Hz and 180Hz (target 150Hz)"
+  ],
+  "hints": [
+    "Look at the frequency spectrum graph: the background room noise has peak hums between 0Hz and 100Hz.",
+    "Adjust the cutoff slider to filter out noise, stopping at around 150Hz where voice starts!"
+  ],
+  "relatedActivities": ["grade8_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

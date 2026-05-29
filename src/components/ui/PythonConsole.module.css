@@ -1,0 +1,133 @@
+.loadingBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  color: var(--text-secondary);
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+/* Editor */
+.editorContainer {
+  background: #1e1e1e;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.editorHeader {
+  background: #252526;
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.runBtn {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: var(--transition-smooth);
+}
+
+.runBtn:hover:not(:disabled) {
+  background: #059669;
+}
+
+.runBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.textarea {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  border: none;
+  outline: none;
+  font-family: 'Consolas', 'Fira Code', Courier, monospace;
+  font-size: 0.95rem;
+  padding: 1rem;
+  min-height: 180px;
+  resize: vertical;
+  line-height: 1.5;
+  tab-size: 4;
+}
+
+/* Console Output */
+.consoleContainer {
+  background: #0f172a;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.consoleHeader {
+  background: #0b0f19;
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.successBadge {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid #10b981;
+  color: #10b981;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.consoleBody {
+  padding: 1rem;
+  font-family: 'Consolas', 'Fira Code', Courier, monospace;
+  font-size: 0.9rem;
+  min-height: 80px;
+  max-height: 200px;
+  overflow-y: auto;
+  background: #0a0e1a;
+}
+
+.stdout {
+  color: #38bdf8;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.stderr {
+  color: #f87171;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.placeholder {
+  color: rgba(255, 255, 255, 0.3);
+  font-style: italic;
+}

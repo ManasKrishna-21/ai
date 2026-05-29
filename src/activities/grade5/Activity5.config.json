@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity5",
+  "grade": 5,
+  "activityNumber": 5,
+  "title": "Abstraction Layers",
+  "objective": "Explore how computer systems hide complexity through nested abstraction layers, from high-level applications down to binary gates.",
+  "example": "Writing a message in English, translating it to Python code, compiling it to machine instructions, and running it as electric signals.",
+  "programmingConcept": "Abstraction Layers",
+  "conceptId": "abstraction",
+  "duration": "20-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": ["Paper", "Colored cards"],
+  "procedure": [
+    "Learn what abstraction means and why it simplifies computing",
+    "Identify 4 key layers: Application, High-level Code, Machine Code, Hardware Gates",
+    "Sort tasks and concepts into their correct abstraction layers",
+    "Trace a 'hello world' message as it passes down through all 4 layers",
+    "Discuss how humans interact with high layers without worrying about low layers"
+  ],
+  "successCriteria": [
+    "Defines abstraction as hiding detail to manage complexity",
+    "Orders the 4 computing layers correctly from highest to lowest",
+    "Can map real-world items (e.g. apps, Python, binary, transistors) to their layers"
+  ],
+  "hints": [
+    "Highest layer is closest to the human user (like a web browser or game).",
+    "Lowest layer is the actual physical hardware (like microchips and transistors).",
+    "Each layer only needs to know how to talk to the layer directly below it."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

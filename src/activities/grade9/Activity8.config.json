@@ -1,0 +1,34 @@
+{
+  "id": "grade9_activity8",
+  "grade": 9,
+  "activityNumber": 8,
+  "title": "Personal Assistant Design",
+  "objective": "Design a conversation logic tree for a voice assistant by ordering decision states to process user questions.",
+  "example": "Routing 'Is it hot outside?' down the Weather path to read the Temperature sensor.",
+  "programmingConcept": "Conversation Flowcharts & Routing Trees",
+  "conceptId": "assistant_routing_trees",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the user greeting request token: 'Hey Assistant, turn on the bedroom light'",
+    "Trace the system decision node paths (Intent Detection, Route Action, Actuate Target)",
+    "Correctly sort the process sequence cards from start to finish",
+    "Submit your routing path to trigger the target smart home response state"
+  ],
+  "successCriteria": [
+    "Successfully sequences the 4 conversation stages: (1) Speech input tokenization, (2) Intent extraction, (3) Parameter mapping, (4) Actuator output toggle"
+  ],
+  "hints": [
+    "Before we can route the action or turn on lights, we MUST first convert the spoken wave into text words (Speech input tokenization).",
+    "Once we have text, the model identifies what the user wants to do (Intent extraction)."
+  ],
+  "relatedActivities": ["grade9_activity9", "grade9_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

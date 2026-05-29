@@ -1,0 +1,34 @@
+{
+  "id": "grade1_activity14",
+  "grade": 1,
+  "activityNumber": 14,
+  "title": "Counting Loops",
+  "objective": "Learn how to use a counter to repeat an action a specific number of times.",
+  "example": "Repeat 3 times: Jump! (Jump, Jump, Jump).",
+  "programmingConcept": "Loops with Counters",
+  "conceptId": "loops_counters",
+  "duration": "10-15 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the target number of items you need to collect.",
+    "Adjust the 'Repeat counter' to match the target number.",
+    "Select an action for the character to repeat.",
+    "Click 'Run Loop' to see the character perform the action the exact number of times!"
+  ],
+  "successCriteria": [
+    "Successfully sets the loop counter to match the required number of repetitions."
+  ],
+  "hints": [
+    "Count the apples on the screen. How many are there?",
+    "Set the repeat number to exactly match that count."
+  ],
+  "relatedActivities": ["grade1_activity6"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

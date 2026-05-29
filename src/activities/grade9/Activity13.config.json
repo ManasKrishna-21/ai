@@ -1,0 +1,33 @@
+{
+  "id": "grade9_activity13",
+  "grade": 9,
+  "activityNumber": 13,
+  "title": "Feedback Loops",
+  "objective": "Review chat logs to identify incorrect model predictions and submit corrections to retrain the intent weights.",
+  "example": "Correcting the misclassified sentence 'Play some rock music' (tagged as CheckWeather) back to the PlayMusic intent.",
+  "programmingConcept": "Reinforcement Learning via Feedback loops",
+  "conceptId": "ai_feedback_loops",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Inspect the three historic model predictions in the audit table",
+    "Identify the classification errors marked by flags",
+    "Submit the correct classification labels to override the training vector weights",
+    "Confirm the network retrains successfully to clear validation errors"
+  ],
+  "successCriteria": [
+    "Corrects the three misclassified examples: (1) Turn on study light -> ControlActuator, (2) Play classic piano -> PlayMusic, (3) Tell me if it will snow -> CheckWeather"
+  ],
+  "hints": [
+    "Look at the red exclamation points in the list. Change their incorrect intent dropdown selection to the correct one."
+  ],
+  "relatedActivities": ["grade9_activity9", "grade9_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

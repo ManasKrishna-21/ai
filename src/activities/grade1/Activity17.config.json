@@ -1,0 +1,34 @@
+{
+  "id": "grade1_activity17",
+  "grade": 1,
+  "activityNumber": 17,
+  "title": "Pixel Art",
+  "objective": "Understand that digital images are made of tiny colored squares called pixels.",
+  "example": "Color the grid squares to draw your own picture.",
+  "programmingConcept": "Pixels & Grids",
+  "conceptId": "pixels",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Select a color from the palette.",
+    "Click on the squares in the 8x8 grid to color them.",
+    "Try to draw a simple picture, like a heart, a house, or a smiley face.",
+    "Click 'Save' when you are happy with your masterpiece to complete the activity."
+  ],
+  "successCriteria": [
+    "Successfully interacts with the grid to change pixel colors and 'save' a drawing."
+  ],
+  "hints": [
+    "You can click and drag to color multiple pixels at once!",
+    "Use the Eraser (white) if you make a mistake."
+  ],
+  "relatedActivities": ["grade1_activity4", "grade1_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

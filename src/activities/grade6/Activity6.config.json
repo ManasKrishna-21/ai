@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity6",
+  "grade": 6,
+  "activityNumber": 6,
+  "title": "Hello World & Print",
+  "objective": "Write your very first line of executable Python code to display messages on the console screen using print().",
+  "example": "Using print('Hello, World!') to output text parameters.",
+  "programmingConcept": "Console Output",
+  "conceptId": "intro_print",
+  "duration": "25-35 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about the print() function syntax in Python",
+    "Understand that string parameters must be enclosed inside double or single quotes",
+    "Identify common syntax errors (e.g. forgetting closing parentheses or matching quotes)",
+    "Run the editor with initial placeholder code print('Hello, WeGuide AI!')",
+    "Modify the code to display two different messages on consecutive lines",
+    "Submit your code for automated compiler execution and verify the printed output"
+  ],
+  "successCriteria": [
+    "Runs the Python script successfully with zero compilation errors",
+    "Utilizes correct syntax: print() with matches parentheses and quotes",
+    "Outputs the requested target text to the stdout console window"
+  ],
+  "hints": [
+    "Make sure you spell print in all lowercase: Print() with a capital P is a syntax error in Python!",
+    "Every print() statement displays its output on a new line automatically.",
+    "Verify that your text is surrounded by quotes, like print('Hello, Grade 6!')."
+  ],
+  "relatedActivities": ["grade6_activity1", "grade6_activity7"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

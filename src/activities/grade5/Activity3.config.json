@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity3",
+  "grade": 5,
+  "activityNumber": 3,
+  "title": "Data Collection & Survey",
+  "objective": "Learn how data is collected, structured, and cleaned by designing a short survey and analyzing the responses.",
+  "example": "Creating a poll to find the class's favorite subjects and clearing out invalid answers.",
+  "programmingConcept": "Data Collection and Cleaning",
+  "conceptId": "data_gathering",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": ["Paper", "Pencil"],
+  "procedure": [
+    "Design a 3-question survey about student preferences",
+    "Collect responses from mock classmates",
+    "Identify 'dirty data' like typos, empty answers, or unrealistic values",
+    "Clean the data by fixing or removing errors",
+    "Organize the cleaned data into a table structure"
+  ],
+  "successCriteria": [
+    "Understands the difference between structured and unstructured data",
+    "Can identify at least 3 types of data errors (typos, duplicates, out-of-range)",
+    "Can clean a dataset and prepare it for analysis"
+  ],
+  "hints": [
+    "Make sure survey questions have clear options (e.g., multiple choice) to reduce errors.",
+    "Look out for names spelled in different ways (e.g., 'Jon' vs 'John').",
+    "Null or blank values need special handling—do you discard them or fill them in?"
+  ],
+  "relatedActivities": ["grade5_activity8", "grade5_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

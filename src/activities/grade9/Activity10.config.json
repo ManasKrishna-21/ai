@@ -1,0 +1,36 @@
+{
+  "id": "grade9_activity10",
+  "grade": 9,
+  "activityNumber": 10,
+  "title": "Entity Extraction",
+  "objective": "Design an entity extraction parser that isolates device types, room locations, and speed/value states from spoken commands.",
+  "example": "Extracting location='kitchen' and level='high' from 'Turn on kitchen fan to high'.",
+  "programmingConcept": "Named Entity Recognition (NER) & String Key Parsing",
+  "conceptId": "assistant_entity_extraction",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read the instruction command: 'Turn on the heater in the bedroom to 25 degrees'",
+    "Isolate the target words corresponding to: Device, Location, and Value",
+    "Select or type the matching words into their respective slots",
+    "Submit your parameters to confirm correct parsing"
+  ],
+  "successCriteria": [
+    "Successfully matches: Device = 'heater', Location = 'bedroom', Value = '25'"
+  ],
+  "hints": [
+    "In the command 'Turn on the heater in the bedroom to 25 degrees':",
+    "What appliance are we controlling? (heater)",
+    "Where is it? (bedroom)",
+    "What is the target parameter? (25)"
+  ],
+  "relatedActivities": ["grade9_activity9", "grade9_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "grade10_activity1",
+  "grade": 10,
+  "activityNumber": 1,
+  "title": "Neural Networks Intro",
+  "objective": "Understand the architecture of feedforward neural networks by sorting layers: Input, Hidden, and Output layers.",
+  "example": "Matching a raw pixel sensor feed to the Input Layer, and a category prediction (e.g. 'Dog') to the Output Layer.",
+  "programmingConcept": "Deep Learning Node Structures & Fully-Connected Layers",
+  "conceptId": "nn_intro_layers",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Review the three network sections: Sensors (Data), Calculations, and Decisions",
+    "Identify which layer corresponds to Input, Hidden, and Output structures",
+    "Drag or assign the functional roles into their respective neural network layers",
+    "Verify the model configuration to check layer coherence"
+  ],
+  "successCriteria": [
+    "Successfully matches: Sensors -> Input Layer, Calculations -> Hidden Layer, Decisions -> Output Layer"
+  ],
+  "hints": [
+    "Sensors feed in raw telemetry data (Input).",
+    "Deep calculations, weights, and biases happen in the middle (Hidden).",
+    "Decisions (like dog/cat or hot/cold classification) are generated at the end (Output)."
+  ],
+  "relatedActivities": ["grade10_activity2", "grade10_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

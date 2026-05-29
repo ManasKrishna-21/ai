@@ -1,0 +1,37 @@
+{
+  "id": "grade7_activity13",
+  "grade": 7,
+  "activityNumber": 13,
+  "title": "Linear Regression Visual",
+  "objective": "Understand linear regression modeling ($y = mx + c$), adjust slope ($m$) and intercept ($c$) sliders, and observe real-time minimization of Mean Squared Error (MSE).",
+  "example": "Fitting a straight line through three plotted points to minimize the sum of vertical distance squares.",
+  "programmingConcept": "Linear Regression & Loss Minimization (MSE)",
+  "conceptId": "linear_regression_visual",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe three data points plotted at (1, 2), (2, 4), and (3, 5)",
+    "Check the initial line of fit: $y = 1.0x + 0.0$ (MSE is 1.67)",
+    "Adjust the slope ($m$) slider to try and match the angle of the points",
+    "Adjust the intercept ($c$) slider to lift or lower the line",
+    "Optimize m and c to find the absolute minimum Mean Squared Error (which is 0.17 at m = 1.5, c = 0.67)",
+    "Complete the fitting puzzle to master loss functions"
+  ],
+  "successCriteria": [
+    "Adjusts slope ($m$) and intercept ($c$) sliders to fit the coordinates",
+    "Reduces Mean Squared Error (MSE) below 0.25 to verify accuracy"
+  ],
+  "hints": [
+    "Try setting Slope (m) to 1.5.",
+    "Try setting Intercept (c) around 0.7. The line fits beautifully, and MSE drops to its minimum!"
+  ],
+  "relatedActivities": ["grade7_activity10", "grade7_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

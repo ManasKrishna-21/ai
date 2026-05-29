@@ -1,0 +1,33 @@
+{
+  "id": "grade9_activity15",
+  "grade": 9,
+  "activityNumber": 15,
+  "title": "Color Detection",
+  "objective": "Build a color mask filtering system that highlights pixels matching specific HSV/RGB boundaries to isolate red target shapes.",
+  "example": "Filtering out all colors except red to track a red ball on a robotic conveyor belt.",
+  "programmingConcept": "Color Masking & Hue Boundaries",
+  "conceptId": "image_color_masking",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Open the webcam stream canvas filter",
+    "Toggle 'Apply Mask Filter' to turn the image binary (black and white)",
+    "Adjust the Red Upper and Lower boundaries using sliders to fine-tune color selection",
+    "Verify that the target red element is tracked with a bounding green circle overlay"
+  ],
+  "successCriteria": [
+    "Successfully enables mask filter, tunes sliders to valid boundaries, and tracks a red color region"
+  ],
+  "hints": [
+    "Red colors usually live at the high ends of RGB grids (R > 150). Move the Red Threshold slider up to clean out background noise."
+  ],
+  "relatedActivities": ["grade9_activity14", "grade9_activity17"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

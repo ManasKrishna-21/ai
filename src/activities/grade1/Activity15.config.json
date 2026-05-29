@@ -1,0 +1,34 @@
+{
+  "id": "grade1_activity15",
+  "grade": 1,
+  "activityNumber": 15,
+  "title": "Odd One Out",
+  "objective": "Practice spotting anomalies or 'bugs' in a group of items that follow a rule.",
+  "example": "Find the one object that doesn't belong with the others.",
+  "programmingConcept": "Pattern Recognition & Logic",
+  "conceptId": "pattern_recognition",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the group of four items on the screen.",
+    "Figure out what rule three of them follow.",
+    "Click the item that breaks the rule (the odd one out).",
+    "Complete 5 levels to win!"
+  ],
+  "successCriteria": [
+    "Successfully identifies the anomalous item in all 5 sets."
+  ],
+  "hints": [
+    "Look at colors, shapes, or what the items are used for.",
+    "Which one is not like the others?"
+  ],
+  "relatedActivities": ["grade1_activity5", "grade1_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

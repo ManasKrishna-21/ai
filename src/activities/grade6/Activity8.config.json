@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity8",
+  "grade": 6,
+  "activityNumber": 8,
+  "title": "Input & Output",
+  "objective": "Use the input() function to prompt users for input, and print back dynamic combined strings.",
+  "example": "Using name = input('Enter name') to store text inputs.",
+  "programmingConcept": "User Input & Concatenation",
+  "conceptId": "intro_input",
+  "duration": "25-35 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn how the input() function pauses execution and waits for keyboard input",
+    "Identify how to pass a prompt message inside input('Enter your name: ')",
+    "Discover how variables store this user-provided value dynamically in RAM",
+    "Understand string concatenation using the addition symbol (+)",
+    "Write a program that takes input into a variable, then prints 'Hello, ' plus that variable",
+    "Interact with the program console by typing a custom username value"
+  ],
+  "successCriteria": [
+    "Uses input() to request data",
+    "Saves the input value into a variable named user_name",
+    "Combines the input value with 'Hello, ' using string addition (+) or f-strings"
+  ],
+  "hints": [
+    "Make sure your variable name matches: user_name = input('Enter name: ').",
+    "In Python, you can join strings together using addition: print('Hello, ' + user_name).",
+    "Don't forget the space after the comma inside 'Hello, ' or your output will be smashed together (like 'Hello,Alice')!"
+  ],
+  "relatedActivities": ["grade6_activity7", "grade6_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

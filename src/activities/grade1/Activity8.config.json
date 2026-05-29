@@ -1,0 +1,37 @@
+{
+  "id": "grade1_activity8",
+  "grade": 1,
+  "activityNumber": 8,
+  "title": "Binary Numbers Intro",
+  "objective": "Learn how computers count using only 0s and 1s by flipping binary dot cards.",
+  "example": "To make 5, flip the '4' card and the '1' card face up (4 + 1 = 5).",
+  "programmingConcept": "Binary Representation",
+  "conceptId": "binary_representation",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the target number you need to make.",
+    "Click the cards to flip them face up (1) or face down (0).",
+    "Count the dots on the face-up cards.",
+    "When your total dots equal the target number, you win the round!",
+    "Complete 5 rounds to master binary counting."
+  ],
+  "successCriteria": [
+    "Understands that cards represent powers of 2 (16, 8, 4, 2, 1).",
+    "Successfully matches the target numbers by flipping the correct combination of cards."
+  ],
+  "hints": [
+    "Start with the biggest card that is smaller than your target.",
+    "If your target is 9, start by flipping the 8 card.",
+    "Face up means 1 (ON). Face down means 0 (OFF)."
+  ],
+  "relatedActivities": ["grade1_activity9"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

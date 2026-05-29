@@ -1,0 +1,34 @@
+{
+  "id": "grade10_activity3",
+  "grade": 10,
+  "activityNumber": 3,
+  "title": "Activation Functions",
+  "objective": "Understand how activation layers (ReLU, Sigmoid, Step) inject non-linear capabilities into neural networks.",
+  "example": "ReLU(x) returns x if x > 0, else 0. E.g. ReLU(-1.5) = 0, ReLU(2.3) = 2.3.",
+  "programmingConcept": "Non-Linear Activation Layers & Math Functions",
+  "conceptId": "nn_activation_functions",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Select the activation layer function category: ReLU, Sigmoid, or Binary Step",
+    "Observe how negative and positive input values map on the coordinate graph",
+    "Answer the validation math problem: Calculate the output of Sigmoid(0) and ReLU(-5)",
+    "Verify your answers to validate function boundaries"
+  ],
+  "successCriteria": [
+    "Correctly inputs: Sigmoid(0) = 0.5, and ReLU(-5) = 0"
+  ],
+  "hints": [
+    "Sigmoid maps values to a probability curve. At x=0, Sigmoid(0) = 1 / (1 + e^0) = 1/2 = 0.5.",
+    "ReLU clamps negative values to 0. Since -5 is negative, ReLU(-5) = 0."
+  ],
+  "relatedActivities": ["grade10_activity2", "grade10_activity6"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

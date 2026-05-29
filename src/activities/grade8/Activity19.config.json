@@ -1,0 +1,34 @@
+{
+  "id": "grade8_activity19",
+  "grade": 8,
+  "activityNumber": 19,
+  "title": "Bias in NLP Data",
+  "objective": "Explore how biased training text libraries distort word embedding maps, and identify corrective debiasing actions.",
+  "example": "Discovering that historical text corpora link professions like 'nurse' heavily to female gender pronouns and 'doctor' to male pronouns.",
+  "programmingConcept": "Data Representation Bias & Demographic Parity",
+  "conceptId": "nlp_bias_unplugged",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the scenario describing historical gender bias in word embeddings",
+    "Inspect the vector distance map of professions relative to gender pronouns",
+    "Identify which professional terms display unfair association distances",
+    "Select the correct debiasing resolution strategy to balance training records"
+  ],
+  "successCriteria": [
+    "Correctly identifies biased profession alignments and selects data balancing as the resolution"
+  ],
+  "hints": [
+    "Look at the distance chart: 'programmer' is mapped very close to 'he' instead of being centered.",
+    "To solve this, we should train models on equal, balanced gendered representations of these roles!"
+  ],
+  "relatedActivities": ["grade8_activity5", "grade8_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

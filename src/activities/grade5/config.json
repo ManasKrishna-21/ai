@@ -1,0 +1,209 @@
+{
+  "gradeNumber": 5,
+  "gradeName": "Grade 5",
+  "description": "Intermediate AI and computer science concepts including decision trees, expert systems, data analysis, machine learning, and networking for ages 10-11",
+  "totalActivities": 17,
+  "modules": [
+    {
+      "moduleId": "unplugged",
+      "moduleName": "Unplugged Activities",
+      "description": "Hands-on activities exploring AI concepts without a computer",
+      "activities": [
+        {
+          "id": "grade5_activity1",
+          "number": 1,
+          "title": "Decision Tree Builder",
+          "componentPath": "./Activity1",
+          "configPath": "./Activity1.config.json",
+          "concept": "Decision Trees",
+          "duration": "25-35 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity2",
+          "number": 2,
+          "title": "Rule-Based System",
+          "componentPath": "./Activity2",
+          "configPath": "./Activity2.config.json",
+          "concept": "Expert Systems",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity3",
+          "number": 3,
+          "title": "Data Collection & Survey",
+          "componentPath": "./Activity3",
+          "configPath": "./Activity3.config.json",
+          "concept": "Data Gathering",
+          "duration": "30-40 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity4",
+          "number": 4,
+          "title": "Network Graphs",
+          "componentPath": "./Activity4",
+          "configPath": "./Activity4.config.json",
+          "concept": "Graph Theory Basics",
+          "duration": "25-35 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity5",
+          "number": 5,
+          "title": "Abstraction Layers",
+          "componentPath": "./Activity5",
+          "configPath": "./Activity5.config.json",
+          "concept": "Abstraction",
+          "duration": "20-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "computer",
+      "moduleName": "Computer Activities",
+      "description": "Interactive computer-based activities covering programming, data science, and AI",
+      "activities": [
+        {
+          "id": "grade5_activity6",
+          "number": 6,
+          "title": "Scratch: Cloning & Lists",
+          "componentPath": "./Activity6",
+          "configPath": "./Activity6.config.json",
+          "concept": "Cloning & Data Structures",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity7",
+          "number": 7,
+          "title": "Scratch: Pen Drawing",
+          "componentPath": "./Activity7",
+          "configPath": "./Activity7.config.json",
+          "concept": "Algorithms & Art",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity8",
+          "number": 8,
+          "title": "Spreadsheet Data Explorer",
+          "componentPath": "./Activity8",
+          "configPath": "./Activity8.config.json",
+          "concept": "Data Analysis",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity9",
+          "number": 9,
+          "title": "Visual Classification Tool",
+          "componentPath": "./Activity9",
+          "configPath": "./Activity9.config.json",
+          "concept": "Image Classification",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity10",
+          "number": 10,
+          "title": "Teachable Machine Simulator",
+          "componentPath": "./Activity10",
+          "configPath": "./Activity10.config.json",
+          "concept": "ML Training",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade5_activity11",
+          "number": 11,
+          "title": "Algorithm Efficiency",
+          "componentPath": "./Activity11",
+          "configPath": "./Activity11.config.json",
+          "concept": "Algorithm Complexity",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade5_activity12",
+          "number": 12,
+          "title": "Binary Math Operations",
+          "componentPath": "./Activity12",
+          "configPath": "./Activity12.config.json",
+          "concept": "Binary Arithmetic",
+          "duration": "25-30 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity13",
+          "number": 13,
+          "title": "Pseudocode Writer",
+          "componentPath": "./Activity13",
+          "configPath": "./Activity13.config.json",
+          "concept": "Pseudocode",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity14",
+          "number": 14,
+          "title": "Network Packet Simulator",
+          "componentPath": "./Activity14",
+          "configPath": "./Activity14.config.json",
+          "concept": "Networking",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity15",
+          "number": 15,
+          "title": "AI Fairness Explorer",
+          "componentPath": "./Activity15",
+          "configPath": "./Activity15.config.json",
+          "concept": "AI Bias",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade5_activity16",
+          "number": 16,
+          "title": "Database Basics",
+          "componentPath": "./Activity16",
+          "configPath": "./Activity16.config.json",
+          "concept": "Databases",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade5_activity17",
+          "number": 17,
+          "title": "Grade 5 Knowledge Quest",
+          "componentPath": "./Activity17",
+          "configPath": "./Activity17.config.json",
+          "concept": "Review & Integration",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

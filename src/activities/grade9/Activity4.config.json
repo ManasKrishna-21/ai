@@ -1,0 +1,35 @@
+{
+  "id": "grade9_activity4",
+  "grade": 9,
+  "activityNumber": 4,
+  "title": "Smart Lighting Logic",
+  "objective": "Write a threshold sensor trigger that turns on indoor smart lightbulbs when outdoor ambient sunlight falls below a target light value.",
+  "example": "Turning on house lights automatically at dusk when ambient light levels drop below 300 Lux.",
+  "programmingConcept": "Conditional Statements & Threshold Comparisons",
+  "conceptId": "iot_light_triggers",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe the outdoor light sensor (measured in Lux) on the layout panel",
+    "Slide the outdoor light slider to simulate time transition from Sunny Noon down to Midnight Dusk",
+    "Select the trigger operation: '<' (Less Than) or '>' (Greater Than)",
+    "Adjust the trigger threshold input Lux level to find the dusk transition point (e.g. 300 Lux)",
+    "Verify that the smart bulbs activate only when the sunlight falls below your target threshold value"
+  ],
+  "successCriteria": [
+    "Correctly sets the condition operator to '<' and the threshold between 200 and 450 Lux, showing active bulb triggers"
+  ],
+  "hints": [
+    "We want the lights to turn on when it gets DARK. Dark means the light level is LESS THAN a small number.",
+    "Adjust the sunlight slider below 300 Lux to test your trigger activation!"
+  ],
+  "relatedActivities": ["grade9_activity1", "grade9_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

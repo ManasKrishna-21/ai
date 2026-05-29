@@ -1,0 +1,227 @@
+{
+  "gradeNumber": 7,
+  "gradeName": "Grade 7",
+  "description": "Machine Learning fundamentals, data science with Python, and advanced ML concepts including KNN, decision trees, linear regression, and ethical AI for ages 12-13",
+  "totalActivities": 18,
+  "modules": [
+    {
+      "moduleId": "unplugged",
+      "moduleName": "Unplugged Activities",
+      "description": "Hands-on activities exploring ML concepts without a computer",
+      "activities": [
+        {
+          "id": "grade7_activity1",
+          "number": 1,
+          "title": "What is Machine Learning?",
+          "componentPath": "./Activity1",
+          "configPath": "./Activity1.config.json",
+          "concept": "ML Fundamentals",
+          "duration": "25-35 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity2",
+          "number": 2,
+          "title": "Training Data Importance",
+          "componentPath": "./Activity2",
+          "configPath": "./Activity2.config.json",
+          "concept": "Training Data",
+          "duration": "30-40 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity3",
+          "number": 3,
+          "title": "Bias in AI",
+          "componentPath": "./Activity3",
+          "configPath": "./Activity3.config.json",
+          "concept": "AI Bias",
+          "duration": "25-35 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity4",
+          "number": 4,
+          "title": "ML Pipeline Flowchart",
+          "componentPath": "./Activity4",
+          "configPath": "./Activity4.config.json",
+          "concept": "ML Workflow",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "data_python",
+      "moduleName": "Data & Python Activities",
+      "description": "Data science and Python programming with interactive exercises",
+      "activities": [
+        {
+          "id": "grade7_activity5",
+          "number": 5,
+          "title": "Python Review: Lists & Dicts",
+          "componentPath": "./Activity5",
+          "configPath": "./Activity5.config.json",
+          "concept": "Data Structures",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity6",
+          "number": 6,
+          "title": "Reading CSV Data",
+          "componentPath": "./Activity6",
+          "configPath": "./Activity6.config.json",
+          "concept": "File I/O",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity7",
+          "number": 7,
+          "title": "Data Cleaning Basics",
+          "componentPath": "./Activity7",
+          "configPath": "./Activity7.config.json",
+          "concept": "Data Preprocessing",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity8",
+          "number": 8,
+          "title": "Statistics with Python",
+          "componentPath": "./Activity8",
+          "configPath": "./Activity8.config.json",
+          "concept": "Descriptive Statistics",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity9",
+          "number": 9,
+          "title": "Bar Charts & Pie Charts",
+          "componentPath": "./Activity9",
+          "configPath": "./Activity9.config.json",
+          "concept": "Data Visualization",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity10",
+          "number": 10,
+          "title": "Scatter Plots & Trends",
+          "componentPath": "./Activity10",
+          "configPath": "./Activity10.config.json",
+          "concept": "Correlation",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity11",
+          "number": 11,
+          "title": "K-Nearest Neighbors Simulator",
+          "componentPath": "./Activity11",
+          "configPath": "./Activity11.config.json",
+          "concept": "KNN Classification",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade7_activity12",
+          "number": 12,
+          "title": "Decision Tree Trainer",
+          "componentPath": "./Activity12",
+          "configPath": "./Activity12.config.json",
+          "concept": "Decision Trees",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "advanced_ml",
+      "moduleName": "Advanced ML Activities",
+      "description": "Advanced machine learning concepts including regression, evaluation, and ethics",
+      "activities": [
+        {
+          "id": "grade7_activity13",
+          "number": 13,
+          "title": "Linear Regression Visual",
+          "componentPath": "./Activity13",
+          "configPath": "./Activity13.config.json",
+          "concept": "Regression",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade7_activity14",
+          "number": 14,
+          "title": "Feature Engineering",
+          "componentPath": "./Activity14",
+          "configPath": "./Activity14.config.json",
+          "concept": "Feature Selection",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade7_activity15",
+          "number": 15,
+          "title": "Model Evaluation",
+          "componentPath": "./Activity15",
+          "configPath": "./Activity15.config.json",
+          "concept": "Accuracy & Metrics",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade7_activity16",
+          "number": 16,
+          "title": "Ensemble Methods",
+          "componentPath": "./Activity16",
+          "configPath": "./Activity16.config.json",
+          "concept": "Random Forests",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade7_activity17",
+          "number": 17,
+          "title": "ML Ethics & Privacy",
+          "componentPath": "./Activity17",
+          "configPath": "./Activity17.config.json",
+          "concept": "Ethical AI",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade7_activity18",
+          "number": 18,
+          "title": "Grade 7 ML Challenge",
+          "componentPath": "./Activity18",
+          "configPath": "./Activity18.config.json",
+          "concept": "Integration",
+          "duration": "40-50 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity6",
+  "grade": 4,
+  "activityNumber": 6,
+  "title": "Scratch Events & Broadcasting",
+  "objective": "Understand how events and broadcasting send signals between sprites in visual block programming.",
+  "example": "When a stage manager yells 'Lights!', the spotlight turns on. In Scratch, a sprite broadcasts 'Jump!' and another sprite jumps when it receives that broadcast.",
+  "programmingConcept": "Events & Broadcasting",
+  "conceptId": "events_broadcasting",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the Scratch blocks in the workspace.",
+    "Arrange the blocks under the correct Event listener (e.g. 'When I receive Hello').",
+    "Click the green flag to broadcast the event and trigger the action.",
+    "Connect both scripts correctly to win."
+  ],
+  "successCriteria": [
+    "Arranges broadcasting and receiving blocks in corresponding program blocks."
+  ],
+  "hints": [
+    "One block must broadcast the message name.",
+    "Another block must listen for that specific message name using 'When I receive...'"
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

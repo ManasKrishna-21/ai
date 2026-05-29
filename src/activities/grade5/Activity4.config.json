@@ -1,0 +1,39 @@
+{
+  "id": "grade5_activity4",
+  "grade": 5,
+  "activityNumber": 4,
+  "title": "Network Graphs",
+  "objective": "Understand how computer networks connect devices by building nodes and edges in a visual graph topology.",
+  "example": "Connecting a router to multiple computers and a server using cables (edges).",
+  "programmingConcept": "Network Topology & Graph Theory",
+  "conceptId": "graph_theory_basics",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": ["Paper", "Yarn", "Pins"],
+  "procedure": [
+    "Learn about network nodes (devices) and edges (connections)",
+    "Place nodes representing a Router, Switch, Server, and multiple Computers",
+    "Draw links/edges to connect them into a Star or Mesh topology",
+    "Test network pathfinding: can Computer A send a packet to the Server?",
+    "Simulate a broken cable/edge and find an alternate path"
+  ],
+  "successCriteria": [
+    "Identifies network components: client, server, router, switch",
+    "Can build a connected network topology (Star or Mesh)",
+    "Can trace a path from one node to another",
+    "Understands redundancy and how alternate routes bypass broken links"
+  ],
+  "hints": [
+    "A Star topology connects all devices to one central switch/router.",
+    "A Mesh topology connects multiple devices directly to each other for redundancy.",
+    "If a central router fails in a star network, the entire network goes down!"
+  ],
+  "relatedActivities": ["grade5_activity14"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

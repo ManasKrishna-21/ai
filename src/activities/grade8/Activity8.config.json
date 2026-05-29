@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity8",
+  "grade": 8,
+  "activityNumber": 8,
+  "title": "TF-IDF Explainer",
+  "objective": "Understand Term Frequency-Inverse Document Frequency (TF-IDF) scoring and see how it penalizes common words to highlight unique topic terms.",
+  "example": "Representing document topics by scoring unique nouns higher than generic words like 'the' or 'is'.",
+  "programmingConcept": "Term Frequency-Inverse Document Frequency Calculations",
+  "conceptId": "tfidf_scoring",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Review two documents: Doc A ('robot clean') and Doc B ('robot charge')",
+    "Count Term Frequency (TF) for 'robot' in Doc A (1 instance out of 2 words = 0.5)",
+    "Calculate Document Frequency (DF) for 'robot' (it appears in 2 out of 2 documents)",
+    "Calculate Inverse Document Frequency (IDF) for 'robot': since it appears in every document, its IDF is 1.0 (no penalty) or log(2/2) = 0",
+    "Identify which term carries more unique value to differentiate the document's main subject"
+  ],
+  "successCriteria": [
+    "Correctly selects 'clean' and 'charge' as the high TF-IDF terms compared to 'robot'"
+  ],
+  "hints": [
+    "Since 'robot' is present in all documents, it doesn't help us distinguish Doc A from Doc B.",
+    "Therefore, terms that are unique like 'clean' (only in Doc A) and 'charge' (only in Doc B) get higher TF-IDF weights!"
+  ],
+  "relatedActivities": ["grade8_activity7", "grade8_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

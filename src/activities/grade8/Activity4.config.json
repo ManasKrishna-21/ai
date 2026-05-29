@@ -1,0 +1,34 @@
+{
+  "id": "grade8_activity4",
+  "grade": 8,
+  "activityNumber": 4,
+  "title": "Face Detection Basics",
+  "objective": "Understand how computer vision models locate faces by matching facial landmarks (eyes, eyebrows, nose, mouth) on a coordinate space.",
+  "example": "Detecting eye coordinates to position filters like virtual glasses.",
+  "programmingConcept": "Facial Landmarks & Coordinates Mapping",
+  "conceptId": "facial_landmarks_basics",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe the digital portrait with marker points on the screen",
+    "Identify which markers correspond to the Left Eye, Right Eye, Nose, and Mouth",
+    "Drag the labeled landmarks to their corresponding points on the face",
+    "Submit the alignment to verify face mesh matching"
+  ],
+  "successCriteria": [
+    "Correctly places all landmark labels onto their exact grid nodes"
+  ],
+  "hints": [
+    "Left Eye is on the viewer's left side of the portrait (node at row 3, column 3).",
+    "Mouth is the lowest central landmark (node at row 5, column 4)."
+  ],
+  "relatedActivities": ["grade8_activity1", "grade8_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

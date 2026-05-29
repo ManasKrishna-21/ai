@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity11",
+  "grade": 6,
+  "activityNumber": 11,
+  "title": "Type Conversion",
+  "objective": "Perform type conversion (casting) in Python to change strings to integers or floats for mathematical calculations.",
+  "example": "Using int('5') to cast a string representation into a numeric integer.",
+  "programmingConcept": "Type Casting",
+  "conceptId": "intro_type_casting",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about Python's built-in typecasting functions: int(), float(), str()",
+    "Identify why input() always returns string values, requiring numeric conversions for calculations",
+    "Analyze potential ValueErrors thrown during conversion (e.g. int('hello'))",
+    "Write a program that takes two string variables text_num1 = '20' and text_num2 = '30'",
+    "Convert both variables to integers and calculate their mathematical sum",
+    "Print the correct mathematical sum (50) to the console"
+  ],
+  "successCriteria": [
+    "Converts both text strings ('20' and '30') into integers using int()",
+    "Adds the casted integer values mathematically",
+    "Outputs '50' (instead of string concatenated '2030') to stdout"
+  ],
+  "hints": [
+    "Define the variables first: x = '20' and y = '30'.",
+    "Convert them to integers: num_x = int(x) and num_y = int(y).",
+    "Add them together: print(num_x + num_y). Make sure you don't do print(x + y) which prints '2030'!"
+  ],
+  "relatedActivities": ["grade6_activity3", "grade6_activity9"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

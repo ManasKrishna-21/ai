@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity11",
+  "grade": 7,
+  "activityNumber": 11,
+  "title": "K-Nearest Neighbors Simulator",
+  "objective": "Understand the core concepts of K-Nearest Neighbors (KNN) classification, place custom coordinate points, and observe boundary adjustments under varying K parameters.",
+  "example": "Classifying a mystery fruit as either 'Sweet Apple' (red) or 'Sour Lime' (green) based on its closest neighbors.",
+  "programmingConcept": "KNN Classification & Distance",
+  "conceptId": "knn_simulator",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe existing data points plotted on a coordinate grid (Red = Apple, Green = Lime)",
+    "Place a mystery query point (Yellow) at coordinates (5, 5)",
+    "Select K = 1, identify the single closest neighbor and note the classified result",
+    "Select K = 5, identify the 5 closest neighbors and note the majority voting result",
+    "Observe how increasing K filters out noise and creates smoother boundary classifications"
+  ],
+  "successCriteria": [
+    "Correctly runs predictions for both K=1 and K=5 at point (5, 5)",
+    "Correctly classifies the mystery point using majority voting rules"
+  ],
+  "hints": [
+    "At K = 1, only the single closest point matters. Whichever color is nearest wins!",
+    "At K = 5, you count the 5 nearest dots. Whichever color has the most votes (e.g. 3 Red vs 2 Green) wins."
+  ],
+  "relatedActivities": ["grade7_activity10", "grade7_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

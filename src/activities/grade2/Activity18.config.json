@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity18",
+  "grade": 2,
+  "activityNumber": 18,
+  "title": "Traffic Light Logic",
+  "objective": "Understand how states transition using conditional logic.",
+  "example": "IF current state is Green, THEN next state is Yellow.",
+  "programmingConcept": "State Machines & Conditionals",
+  "conceptId": "state",
+  "duration": "15-20 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the rules for the traffic light.",
+    "Set the THEN condition for each color state.",
+    "Run the sequence to see if cars drive safely.",
+    "Fix any crashes caused by wrong states!"
+  ],
+  "successCriteria": [
+    "Successfully maps the correct state transitions (Green -> Yellow -> Red -> Green)."
+  ],
+  "hints": [
+    "Green goes to Yellow. Yellow goes to Red. Red goes to Green.",
+    "Don't skip Yellow, or cars will crash!"
+  ],
+  "relatedActivities": ["grade2_activity8"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity17",
+  "grade": 8,
+  "activityNumber": 17,
+  "title": "AR Filter Overlay",
+  "objective": "Build an Augmented Reality (AR) filter overlay that anchors virtual graphics to facial coordinates.",
+  "example": "Positioning virtual robot glasses or a crown onto the eye and head landmark coordinates.",
+  "programmingConcept": "Anchoring & Scaling Virtual Assets",
+  "conceptId": "ar_filter_anchoring",
+  "duration": "35-45 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Load the camera viewport overlay mesh",
+    "Select an AR asset filter to wear (e.g. Robot Visor, Crown, Funny Mustache)",
+    "Adjust the scale slider to size the virtual accessory to the target face landmarks",
+    "Align the rotation angle to track head tilt coordinates",
+    "Submit your alignment parameters to render the filtered composite"
+  ],
+  "successCriteria": [
+    "Successfully selects an accessory filter and aligns scale/rotation to match face guides"
+  ],
+  "hints": [
+    "Adjust the scale slider so the accessory fits exactly inside the dotted face guide bounds.",
+    "Change facial expression to test how the filter locks onto your movements!"
+  ],
+  "relatedActivities": ["grade8_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

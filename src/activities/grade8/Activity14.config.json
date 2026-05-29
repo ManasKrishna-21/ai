@@ -1,0 +1,34 @@
+{
+  "id": "grade8_activity14",
+  "grade": 8,
+  "activityNumber": 14,
+  "title": "Webcam Image Capture",
+  "objective": "Capture a live video snapshot using the computer webcam, crop the frame to a square bounding box, and analyze its pixel color histogram.",
+  "example": "Analyzing color intensities to calculate if the camera feed is too bright or too dark.",
+  "programmingConcept": "Web Camera Streams & Image Histograms",
+  "conceptId": "webcam_snapshot_histogram",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Grant camera access or enable the simulated webcam toggle",
+    "Inspect the live video frame bounding box",
+    "Click 'Capture Snapshot' to freeze the image",
+    "View the resulting red, green, and blue color histogram distribution map"
+  ],
+  "successCriteria": [
+    "Successfully captures a snapshot image (or mock image) and renders the RGB histogram graphs"
+  ],
+  "hints": [
+    "If your browser blocks camera permissions, click the 'Simulate Camera' toggle to use a premium mock video stream!",
+    "R, G, and B histograms show the amount of pixels at each brightness level from 0 to 255."
+  ],
+  "relatedActivities": ["grade8_activity1", "grade8_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

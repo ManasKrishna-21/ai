@@ -1,0 +1,263 @@
+{
+  "gradeNumber": 8,
+  "gradeName": "Grade 8",
+  "description": "Natural Language Processing, Computer Vision, webcam trackers, and pre-trained classification models for ages 13-14",
+  "totalActivities": 20,
+  "modules": [
+    {
+      "moduleId": "computer_vision_basics",
+      "moduleName": "Computer Vision Foundations",
+      "description": "How computers interpret pixel layouts, shapes, and edge gradients",
+      "activities": [
+        {
+          "id": "grade8_activity1",
+          "number": 1,
+          "title": "What is Computer Vision?",
+          "componentPath": "./Activity1",
+          "configPath": "./Activity1.config.json",
+          "concept": "Digital Images",
+          "duration": "25-35 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade8_activity2",
+          "number": 2,
+          "title": "Image Pixels & RGB Grids",
+          "componentPath": "./Activity2",
+          "configPath": "./Activity2.config.json",
+          "concept": "RGB Color Space",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade8_activity3",
+          "number": 3,
+          "title": "Edge Detection Filters",
+          "componentPath": "./Activity3",
+          "configPath": "./Activity3.config.json",
+          "concept": "Kernel Convolution",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade8_activity4",
+          "number": 4,
+          "title": "Face Detection Basics",
+          "componentPath": "./Activity4",
+          "configPath": "./Activity4.config.json",
+          "concept": "Facial Landmarks",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "nlp_foundations",
+      "moduleName": "Natural Language Processing",
+      "description": "Understanding tokenization, sentiment scoring, and statistical language metrics",
+      "activities": [
+        {
+          "id": "grade8_activity5",
+          "number": 5,
+          "title": "Introduction to NLP",
+          "componentPath": "./Activity5",
+          "configPath": "./Activity5.config.json",
+          "concept": "Syntax Parsing",
+          "duration": "25-35 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade8_activity6",
+          "number": 6,
+          "title": "Sentiment Analysis",
+          "componentPath": "./Activity6",
+          "configPath": "./Activity6.config.json",
+          "concept": "Lexicon Classifier",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade8_activity7",
+          "number": 7,
+          "title": "Bag of Words (BoW)",
+          "componentPath": "./Activity7",
+          "configPath": "./Activity7.config.json",
+          "concept": "Term Frequency Vectors",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade8_activity8",
+          "number": 8,
+          "title": "TF-IDF Explainer",
+          "componentPath": "./Activity8",
+          "configPath": "./Activity8.config.json",
+          "concept": "Inverse Document Frequency",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade8_activity9",
+          "number": 9,
+          "title": "Speech Recognition",
+          "componentPath": "./Activity9",
+          "configPath": "./Activity9.config.json",
+          "concept": "Acoustic Modeling",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade8_activity10",
+          "number": 10,
+          "title": "Machine Translation",
+          "componentPath": "./Activity10",
+          "configPath": "./Activity10.config.json",
+          "concept": "Sequence Alignment",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "nlp_cv_python",
+      "moduleName": "Python NLP & CV Coding",
+      "description": "Building string parsers and simple text classifiers using Python sandboxes",
+      "activities": [
+        {
+          "id": "grade8_activity11",
+          "number": 11,
+          "title": "Text Tokenization in Python",
+          "componentPath": "./Activity11",
+          "configPath": "./Activity11.config.json",
+          "concept": "Stopword Filtering",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade8_activity12",
+          "number": 12,
+          "title": "Sentiment Classifier in Python",
+          "componentPath": "./Activity12",
+          "configPath": "./Activity12.config.json",
+          "concept": "Tally Prediction",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade8_activity13",
+          "number": 13,
+          "title": "Feature Vectors in Python",
+          "componentPath": "./Activity13",
+          "configPath": "./Activity13.config.json",
+          "concept": "Numerical Vectors",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "webcam_audio_models",
+      "moduleName": "Live Webcam & Audio AI",
+      "description": "Using webcam and microphone Web APIs to detect shapes, trace face elements, and transcribe speech",
+      "activities": [
+        {
+          "id": "grade8_activity14",
+          "number": 14,
+          "title": "Webcam Image Capture",
+          "componentPath": "./Activity14",
+          "configPath": "./Activity14.config.json",
+          "concept": "Image Snapshots",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade8_activity15",
+          "number": 15,
+          "title": "Color-based Object Tracker",
+          "componentPath": "./Activity15",
+          "configPath": "./Activity15.config.json",
+          "concept": "Chroma Segmentation",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade8_activity16",
+          "number": 16,
+          "title": "Face Landmark Visualizer",
+          "componentPath": "./Activity16",
+          "configPath": "./Activity16.config.json",
+          "concept": "Landmark Mesh",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade8_activity17",
+          "number": 17,
+          "title": "AR Filter Overlay",
+          "componentPath": "./Activity17",
+          "configPath": "./Activity17.config.json",
+          "concept": "Anchoring Assets",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade8_activity18",
+          "number": 18,
+          "title": "Audio FFT Visualizer",
+          "componentPath": "./Activity18",
+          "configPath": "./Activity18.config.json",
+          "concept": "FFT Bins",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "ethics_capstone",
+      "moduleName": "ML Ethics & Capstone",
+      "description": "Analyzing language biases and building a combined capstone pipeline",
+      "activities": [
+        {
+          "id": "grade8_activity19",
+          "number": 19,
+          "title": "Bias in NLP Data",
+          "componentPath": "./Activity19",
+          "configPath": "./Activity19.config.json",
+          "concept": "Embedding Biases",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade8_activity20",
+          "number": 20,
+          "title": "The Attention Mechanism",
+          "componentPath": "./Activity20",
+          "configPath": "./Activity20.config.json",
+          "concept": "Attention Weights",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        }
+      ]
+    }
+  ]
+}

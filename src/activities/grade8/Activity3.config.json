@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity3",
+  "grade": 8,
+  "activityNumber": 3,
+  "title": "Edge Detection Filters",
+  "objective": "Understand how kernel convolutions (Sobel Filters) identify color gradients and capture visual borders of shapes.",
+  "example": "Applying a vertical edge kernel $[-1, 0, 1]$ to separate light pixels from dark pixels.",
+  "programmingConcept": "Kernel Matrix Convolution & Feature Mapping",
+  "conceptId": "edge_detection_kernels",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe an 8x8 input binary image depicting a solid white block in the center",
+    "Identify how the Sobel kernel $[-1, 0, 1]$ slides across 3 horizontal pixels",
+    "Calculate the output gradient score for a boundary pixel: $Pixel_{right} - Pixel_{left}$",
+    "Enter the correct gradient calculation values for the boundary regions",
+    "Apply the filter to locate the vertical edge boundaries"
+  ],
+  "successCriteria": [
+    "Correctly inputs output values for the boundary gradient: Left boundary = 1, Inner region = 0, Right boundary = -1"
+  ],
+  "hints": [
+    "When moving from Black (0) to White (1): $Pixel_{right} (1) - Pixel_{left} (0) = 1$. The vertical edge is detected!",
+    "Inside the solid white block: $Pixel_{right} (1) - Pixel_{left} (1) = 0$. No edge here!"
+  ],
+  "relatedActivities": ["grade8_activity2", "grade8_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

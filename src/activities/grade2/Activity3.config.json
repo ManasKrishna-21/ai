@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity3",
+  "grade": 2,
+  "activityNumber": 3,
+  "title": "Bug Hunt",
+  "objective": "Identify logical errors in simple block-based pseudocode.",
+  "example": "If the goal is to draw a square, but the code says 'Turn Right' only 3 times instead of 4, you found the bug!",
+  "programmingConcept": "Debugging",
+  "conceptId": "debugging",
+  "duration": "10-15 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the Goal at the top to understand what the code SHOULD do.",
+    "Read through the block code line by line.",
+    "Click the specific block of code that has an error (the bug).",
+    "Find the bugs in 3 different programs to pass."
+  ],
+  "successCriteria": [
+    "Successfully identifies the incorrect instruction in logic sequences."
+  ],
+  "hints": [
+    "Read the code slowly and act it out in your head.",
+    "Compare what it actually says vs what the goal says."
+  ],
+  "relatedActivities": ["grade1_activity7", "grade1_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

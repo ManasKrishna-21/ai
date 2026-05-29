@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity14",
+  "grade": 3,
+  "activityNumber": 14,
+  "title": "Movie Matchmaker (Recommendation AI)",
+  "objective": "Understand how Collaborative Filtering recommends items based on similar user preferences.",
+  "example": "If Sam and Julia both like strawberries, and Sam likes grapes, the AI recommends grapes to Julia!",
+  "programmingConcept": "Collaborative Filtering",
+  "conceptId": "recommendation_systems",
+  "duration": "20-25 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at Leo's profile to see his favorite movie genres.",
+    "Look at the other profiles (Sarah and Mike) to see who has the most similar taste to Leo.",
+    "Drag the recommended movie from the similar user's list into Leo's recommendation slot.",
+    "Recommend the correct movies to complete the matchmaking."
+  ],
+  "successCriteria": [
+    "Identifies the most similar user taste profile and recommends the corresponding item."
+  ],
+  "hints": [
+    "Find the user whose liked movies match Leo's liked movies almost perfectly.",
+    "Once you find the twin user, look at their other liked movies that Leo has not watched yet."
+  ],
+  "relatedActivities": ["grade3_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity13",
+  "grade": 4,
+  "activityNumber": 13,
+  "title": "Sequence Detector (Pattern Matching)",
+  "objective": "Understand how systems monitor a stream of inputs and look for specific matching sequences.",
+  "example": "A smart camera watches a grocery conveyor belt and sounds a beep whenever it detects a specific sequence of three apples in a row.",
+  "programmingConcept": "Pattern Matching",
+  "conceptId": "pattern_matching",
+  "duration": "20-25 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the target sequence you need to find (e.g. Red, Red, Blue).",
+    "Look at the stream of colored circles.",
+    "Click on three consecutive circles in the stream that match the target sequence.",
+    "Click 'Check Pattern' to see if the detector triggers."
+  ],
+  "successCriteria": [
+    "Correctly identifies and highlights the target pattern sequence within the input stream."
+  ],
+  "hints": [
+    "Look for two Red circles followed immediately by a Blue circle.",
+    "Click the circles one by one in the correct order to highlight the group."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

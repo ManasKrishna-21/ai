@@ -1,0 +1,40 @@
+{
+  "id": "grade6_activity9",
+  "grade": 6,
+  "activityNumber": 9,
+  "title": "Arithmetic Operations",
+  "objective": "Use standard arithmetic operators (+, -, *, /, //, %) to build a simple mathematical expression engine in Python.",
+  "example": "Using standard math operators to compute sums, products, and remainders.",
+  "programmingConcept": "Operators & Precedence",
+  "conceptId": "intro_math_ops",
+  "duration": "25-35 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn the 6 core arithmetic operators in Python: +, -, *, /, //, %",
+    "Identify operator precedence rules (PEMDAS) used to resolve order of operations",
+    "Differentiate standard division (/) from floor division (//) and modulus (%)",
+    "Declare two integer variables representing width and height",
+    "Compute the area (width * height) and perimeter (2 * (width + height))",
+    "Print the computed area and perimeter on consecutive lines"
+  ],
+  "successCriteria": [
+    "Correctly sets width = 10 and height = 5",
+    "Computes area = width * height",
+    "Computes perimeter = 2 * (width + height)",
+    "Outputs '50' and '30' to stdout in sequence"
+  ],
+  "hints": [
+    "Set the variables at the top of your script: width = 10 and height = 5.",
+    "Area calculation is: area = width * height.",
+    "Perimeter calculation is: perimeter = 2 * (width + height). Don't forget parentheses to control order of operations!"
+  ],
+  "relatedActivities": ["grade6_activity7", "grade6_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade1_activity6",
+  "grade": 1,
+  "activityNumber": 6,
+  "title": "Loops in Real Life",
+  "objective": "Understand that a loop is an instruction to repeat an action multiple times.",
+  "example": "Brushing your teeth is a loop: brush left, brush right, repeat until clean!",
+  "programmingConcept": "Loops & Repetition",
+  "conceptId": "loops_repetition",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the daily activity card.",
+    "Look at the different 'Loop' descriptions.",
+    "Drag the correct loop description that matches the activity.",
+    "Match all 4 activities to their correct loops to win."
+  ],
+  "successCriteria": [
+    "Successfully matches all real-life activities to their repetitive loops."
+  ],
+  "hints": [
+    "When you walk, do you take one step or repeat steps?",
+    "When you eat soup, do you use the spoon once or repeatedly?"
+  ],
+  "relatedActivities": ["grade1_activity2", "grade1_activity14"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

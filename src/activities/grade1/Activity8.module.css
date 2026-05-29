@@ -1,0 +1,196 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.dashboard {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 800px;
+  background: var(--bg-secondary);
+  padding: 1.5rem 2rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  align-items: center;
+}
+
+.targetBox, .currentBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.label {
+  font-family: 'Outfit', sans-serif;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.number {
+  font-family: 'Outfit', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.targetBox .number {
+  color: var(--accent-primary);
+}
+
+.currentBox .number {
+  color: var(--text-primary);
+  transition: color 0.3s;
+}
+
+.currentBox .number.match {
+  color: var(--accent-success);
+  animation: pulseMatch 0.5s ease;
+}
+
+.cardsContainer {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.cardWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* 3D Flip Card */
+.card {
+  width: 120px;
+  height: 160px;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.cardInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.card.flipped .cardInner {
+  transform: rotateY(180deg);
+}
+
+.cardFront, .cardBack {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: var(--radius-lg);
+  border: 3px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+}
+
+.cardFront {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transform: rotateY(0deg);
+}
+
+.cardFront:hover {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.3);
+}
+
+.cardBack {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  transform: rotateY(180deg);
+  border-color: transparent;
+  opacity: 0.8;
+}
+
+/* Dots Layout */
+.dotsGrid {
+  display: grid;
+  gap: 4px;
+  padding: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent-primary);
+  border-radius: 50%;
+}
+
+.binaryLabel {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-secondary);
+}
+
+.card.flipped + .binaryLabel {
+  color: var(--bg-secondary); /* 0 is dim */
+}
+
+/* Dot Grid specific layouts */
+.dots-16 { grid-template-columns: repeat(4, 1fr); }
+.dots-8 { grid-template-columns: repeat(4, 1fr); }
+.dots-4 { grid-template-columns: repeat(2, 1fr); }
+.dots-2 { grid-template-columns: repeat(2, 1fr); }
+.dots-1 { grid-template-columns: 1fr; }
+
+.feedback {
+  text-align: center;
+  padding: 2rem;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: var(--radius-xl);
+  color: var(--accent-success);
+  animation: slideUp 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.feedback h2 {
+  margin-bottom: 0.5rem;
+}
+
+@keyframes pulseMatch {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(20px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .cardsContainer {
+    gap: 0.5rem;
+  }
+  .card {
+    width: 60px;
+    height: 90px;
+  }
+  .dot {
+    width: 6px;
+    height: 6px;
+    gap: 2px;
+  }
+  .binaryLabel {
+    font-size: 1.5rem;
+  }
+}

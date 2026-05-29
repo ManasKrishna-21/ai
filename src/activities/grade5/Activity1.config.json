@@ -1,0 +1,41 @@
+{
+  "id": "grade5_activity1",
+  "grade": 5,
+  "activityNumber": 1,
+  "title": "Decision Tree Builder",
+  "objective": "Learn how decision trees classify items by building an interactive tree that sorts animals based on their characteristics.",
+  "example": "How a vet might classify animals: Does it fly? Is it warm-blooded? Does it have fur?",
+  "programmingConcept": "Decision Trees",
+  "conceptId": "decision_trees",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": ["Paper", "Markers", "Animal cards"],
+  "procedure": [
+    "Learn what a decision tree is and how it classifies data",
+    "Start with a root question node like 'Does it fly?'",
+    "Add yes/no branches to split animals into groups",
+    "Continue adding question nodes until each animal is classified",
+    "Test the tree with new animals to see if it classifies correctly",
+    "Discuss how decision trees are used in AI and machine learning"
+  ],
+  "successCriteria": [
+    "Can build a decision tree with at least 3 levels",
+    "Understands how yes/no questions split data",
+    "Can test the tree with new data points",
+    "Recognizes decision trees as a classification tool"
+  ],
+  "hints": [
+    "Start with the question that best divides the animals into two equal groups",
+    "Each leaf node should contain only one type of animal",
+    "Try different root questions to see which gives a shorter tree",
+    "Think about what features best distinguish the animals"
+  ],
+  "relatedActivities": ["grade5_activity2", "grade5_activity9"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

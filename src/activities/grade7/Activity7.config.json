@@ -1,0 +1,38 @@
+{
+  "id": "grade7_activity7",
+  "grade": 7,
+  "activityNumber": 7,
+  "title": "Data Cleaning Basics",
+  "objective": "Learn how to find missing (NaN) values in a DataFrame using isna().sum() and handle them by dropping rows with dropna() or filling values with fillna().",
+  "example": "Using df.dropna() to remove rows with null values, or df.fillna(0) to replace them with zero.",
+  "programmingConcept": "Handling Missing Data",
+  "conceptId": "data_cleaning_nulls",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "packagesRequired": ["pandas"],
+  "procedure": [
+    "Load a dirty dataset containing missing values (NaN)",
+    "Run df.isna().sum() to count the missing cells in each column",
+    "Identify options for resolving missing data (dropping vs. filling)",
+    "Drop all missing row observations using cleaned_df = df.dropna()",
+    "Verify the output by printing the cleaned DataFrame shape or row count"
+  ],
+  "successCriteria": [
+    "Analyzes isna().sum() output showing where nulls are located",
+    "Calls df.dropna() on the DataFrame and stores it or prints it",
+    "Outputs exactly 3 cleaned rows with zero null entries remaining"
+  ],
+  "hints": [
+    "To count missing values, print(df.isna().sum()) first to see the summary.",
+    "To remove rows with missing data, assign the result of df.dropna(): clean_df = df.dropna().",
+    "Print the cleaned dataframe: print(clean_df)."
+  ],
+  "relatedActivities": ["grade7_activity6", "grade7_activity8"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

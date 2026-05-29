@@ -1,0 +1,35 @@
+{
+  "id": "grade9_activity6",
+  "grade": 9,
+  "activityNumber": 6,
+  "title": "JSON Data Formatting",
+  "objective": "Use Python code to parse a nested JSON telemetry payload and retrieve specific values like temperature and device state.",
+  "example": "Using 'json.loads()' in Python to read '{\"temperature\": 22.5}' and output the temperature value.",
+  "programmingConcept": "JSON Decoding & Nested Key Navigation",
+  "conceptId": "python_json_decoding",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Load the Pyodide Python workspace Console",
+    "Inspect the template python code importing the 'json' library",
+    "Parse the json string variable using 'json.loads(payload)'",
+    "Extract the nested value 'temperature' from the parsed dictionary object",
+    "Print the temperature value to the system stdout console"
+  ],
+  "successCriteria": [
+    "Successfully prints the parsed temperature reading (which is 28.4) to output console logs"
+  ],
+  "hints": [
+    "Load the dictionary using: `data = json.loads(payload)`",
+    "Access the temperature using: `print(data['sensors']['temperature'])`"
+  ],
+  "relatedActivities": ["grade9_activity5", "grade9_activity7"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

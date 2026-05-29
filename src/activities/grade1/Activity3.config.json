@@ -1,0 +1,38 @@
+{
+  "id": "grade1_activity3",
+  "grade": 1,
+  "activityNumber": 3,
+  "title": "Gaming Logic",
+  "objective": "Understand simple conditions and rules (IF-THEN) by playing Rock-Paper-Scissors.",
+  "example": "If it is raining, then I take an umbrella. If Rock plays Scissors, Rock wins.",
+  "programmingConcept": "Conditions & Game Logic",
+  "conceptId": "conditions_logic",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Choose your move: Rock 🪨, Paper 📄, or Scissors ✂️.",
+    "The computer will randomly pick its move.",
+    "Read the rule to see who won (e.g., 'IF Rock AND Scissors THEN Rock wins').",
+    "Keep playing to see your score go up!",
+    "Try to get 5 wins to complete the activity."
+  ],
+  "successCriteria": [
+    "Understands that the game uses IF-THEN rules to decide the winner.",
+    "Reaches a score of 5 wins against the computer."
+  ],
+  "hints": [
+    "Rock crushes Scissors.",
+    "Scissors cuts Paper.",
+    "Paper covers Rock.",
+    "If you both pick the same thing, it's a tie!"
+  ],
+  "relatedActivities": ["grade1_activity1", "grade1_activity2"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

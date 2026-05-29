@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity4",
+  "grade": 3,
+  "activityNumber": 4,
+  "title": "AI in the Real World",
+  "objective": "Identify common applications of AI in everyday life.",
+  "example": "A maps app uses AI to find the fastest route. A video app uses AI to recommend what to watch next.",
+  "programmingConcept": "AI Applications",
+  "conceptId": "ai_applications",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the everyday scenario on the left.",
+    "Find the AI technology on the right that powers it.",
+    "Draw a line to match them.",
+    "Match all 4 correctly to win."
+  ],
+  "successCriteria": [
+    "Correctly matches AI technologies with their real-world applications."
+  ],
+  "hints": [
+    "If it talks to you, it uses Natural Language Processing (Voice AI).",
+    "If it suggests things you like, it's a Recommendation System."
+  ],
+  "relatedActivities": ["grade3_activity2", "grade3_activity14"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "gradeNumber": 10,
+  "gradeName": "Grade 10",
+  "description": "Deep learning architectures, backpropagation math, transformer attention, vector embeddings, Q-learning, prompt engineering, and safety ethics",
+  "totalActivities": 20,
+  "modules": [
+    {
+      "moduleId": "neural_networks_backprop",
+      "moduleName": "Neural Networks & Backprop",
+      "description": "Inner mechanics of feedforward nets, weights/biases, activation functions, and backpropagation",
+      "activities": [
+        {
+          "id": "grade10_activity1",
+          "number": 1,
+          "title": "Neural Networks Intro",
+          "componentPath": "./Activity1",
+          "configPath": "./Activity1.config.json",
+          "concept": "Network Layers",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade10_activity2",
+          "number": 2,
+          "title": "Feedforward Walkthrough",
+          "componentPath": "./Activity2",
+          "configPath": "./Activity2.config.json",
+          "concept": "Weight & Bias Math",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade10_activity3",
+          "number": 3,
+          "title": "Activation Functions",
+          "componentPath": "./Activity3",
+          "configPath": "./Activity3.config.json",
+          "concept": "Non-Linear Mapping",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade10_activity4",
+          "number": 4,
+          "title": "Deep vs. Shallow Networks",
+          "componentPath": "./Activity4",
+          "configPath": "./Activity4.config.json",
+          "concept": "Feature Hierarchies",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade10_activity5",
+          "number": 5,
+          "title": "Training & Backpropagation",
+          "componentPath": "./Activity5",
+          "configPath": "./Activity5.config.json",
+          "concept": "Loss Reduction",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade10_activity6",
+          "number": 6,
+          "title": "Learning Rates Visualizer",
+          "componentPath": "./Activity6",
+          "configPath": "./Activity6.config.json",
+          "concept": "Gradient Descent Steps",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "generative_ai_transformers",
+      "moduleName": "Generative AI & Transformers",
+      "description": "Transformers, multi-head self-attention mechanisms, embeddings, and generative noise models",
+      "activities": [
+        {
+          "id": "grade10_activity7",
+          "number": 7,
+          "title": "Generative AI Overview",
+          "componentPath": "./Activity7",
+          "configPath": "./Activity7.config.json",
+          "concept": "Discriminator Rules",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade10_activity8",
+          "number": 8,
+          "title": "Image Generator Simulator",
+          "componentPath": "./Activity8",
+          "configPath": "./Activity8.config.json",
+          "concept": "Adversarial Training",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade10_activity9",
+          "number": 9,
+          "title": "Token Embeddings Visualizer",
+          "componentPath": "./Activity9",
+          "configPath": "./Activity9.config.json",
+          "concept": "Vector Semantic Space",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade10_activity10",
+          "number": 10,
+          "title": "Transformer Attention",
+          "componentPath": "./Activity10",
+          "configPath": "./Activity10.config.json",
+          "concept": "Attention Weights",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "coding_deep_learning",
+      "moduleName": "Coding Deep Learning in Python",
+      "description": "Writing basic neural net calculations, loops, gradients, and recurrences in Python console",
+      "activities": [
+        {
+          "id": "grade10_activity11",
+          "number": 11,
+          "title": "Coding a Neuron in Python",
+          "componentPath": "./Activity11",
+          "configPath": "./Activity11.config.json",
+          "concept": "Dot Products",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade10_activity12",
+          "number": 12,
+          "title": "Gradient Descent Python",
+          "componentPath": "./Activity12",
+          "configPath": "./Activity12.config.json",
+          "concept": "Weight Update Loops",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade10_activity13",
+          "number": 13,
+          "title": "Simple RNN Simulator",
+          "componentPath": "./Activity13",
+          "configPath": "./Activity13.config.json",
+          "concept": "Sequential Hidden States",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "reinforcement_learning",
+      "moduleName": "Reinforcement Learning",
+      "description": "Solving decision-making mazes and control loops using agent rewards and policy updates",
+      "activities": [
+        {
+          "id": "grade10_activity14",
+          "number": 14,
+          "title": "Reinforcement Learning Intro",
+          "componentPath": "./Activity14",
+          "configPath": "./Activity14.config.json",
+          "concept": "Agent States & Rewards",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade10_activity15",
+          "number": 15,
+          "title": "Q-Learning Grid World",
+          "componentPath": "./Activity15",
+          "configPath": "./Activity15.config.json",
+          "concept": "Q-Value Policy Updates",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade10_activity16",
+          "number": 16,
+          "title": "OpenAI Gym CartPole Sim",
+          "componentPath": "./Activity16",
+          "configPath": "./Activity16.config.json",
+          "concept": "CartPole Stability PID",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "prompts_fine_tuning_capstone",
+      "moduleName": "Prompts, Fine-Tuning & Capstone",
+      "description": "Prompting patterns, instruction tuning, ethics of safety/deepfakes, and deep learning capstone",
+      "activities": [
+        {
+          "id": "grade10_activity17",
+          "number": 17,
+          "title": "AI Bias Auditing",
+          "componentPath": "./Activity17",
+          "configPath": "./Activity17.config.json",
+          "concept": "Demographic Parity",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade10_activity18",
+          "number": 18,
+          "title": "Hallucination Auditing",
+          "componentPath": "./Activity18",
+          "configPath": "./Activity18.config.json",
+          "concept": "Grounding Evaluations",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade10_activity19",
+          "number": 19,
+          "title": "Deepfake Detection",
+          "componentPath": "./Activity19",
+          "configPath": "./Activity19.config.json",
+          "concept": "Biometric Validation",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade10_activity20",
+          "number": 20,
+          "title": "Self-Driving Car Simulation",
+          "componentPath": "./Activity20",
+          "configPath": "./Activity20.config.json",
+          "concept": "Closed-Loop Systems",
+          "duration": "35-45 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

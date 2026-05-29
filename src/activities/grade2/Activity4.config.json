@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity4",
+  "grade": 2,
+  "activityNumber": 4,
+  "title": "Looping Landscapes",
+  "objective": "Use loops to draw a repeating pattern efficiently.",
+  "example": "Repeat 3 times: [Draw Tree, Draw Mountain]",
+  "programmingConcept": "Loops",
+  "conceptId": "loops",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the landscape you need to draw.",
+    "Set the number in the Repeat Block.",
+    "Drag the correct items into the Repeat Block.",
+    "Click 'Run Loop' to see your landscape build itself!"
+  ],
+  "successCriteria": [
+    "Successfully builds a looping structure that matches the target pattern."
+  ],
+  "hints": [
+    "Look at the pattern. What part repeats over and over?",
+    "Count how many times that part repeats."
+  ],
+  "relatedActivities": ["grade1_activity14"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,179 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.workspace {
+  background: var(--bg-secondary);
+  padding: 3rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+}
+
+.dashboard {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  background: var(--bg-primary);
+  padding: 1rem 2rem;
+  border-radius: var(--radius-xl);
+  border: 2px dashed var(--border-color);
+}
+
+.scoreInfo {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--text-primary);
+}
+
+.petArea {
+  position: relative;
+  height: 250px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pet {
+  font-size: 8rem;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  animation: idle 2s infinite ease-in-out;
+}
+
+.pet.happy {
+  animation: bounce 1s ease;
+}
+
+.pet.sad {
+  animation: shake 0.5s ease;
+  filter: grayscale(0.5);
+}
+
+.thoughtBubble {
+  position: absolute;
+  top: -20px;
+  right: 20%;
+  background: white;
+  border: 3px solid var(--border-color);
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  box-shadow: var(--shadow-md);
+  animation: popIn 0.3s ease;
+}
+
+.thoughtBubble::before {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 20px;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border: 3px solid var(--border-color);
+  border-radius: 50%;
+}
+
+.thoughtBubble::after {
+  content: '';
+  position: absolute;
+  bottom: -30px;
+  left: 10px;
+  width: 10px;
+  height: 10px;
+  background: white;
+  border: 3px solid var(--border-color);
+  border-radius: 50%;
+}
+
+.actions {
+  display: flex;
+  gap: 1.5rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.actionBtn {
+  background: var(--bg-primary);
+  border: 3px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem 2rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s;
+  flex: 1;
+  max-width: 150px;
+}
+
+.actionBtn:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-primary);
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.2);
+}
+
+.actionBtn:active {
+  transform: translateY(0);
+}
+
+.actionIcon {
+  font-size: 2.5rem;
+}
+
+.btnStart {
+  background: var(--accent-primary);
+  color: white;
+  border: none;
+  padding: 1rem 3rem;
+  border-radius: var(--radius-full);
+  font-size: 1.5rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  animation: pulse 2s infinite;
+}
+
+.celebration {
+  text-align: center;
+  animation: slideUp 0.5s ease;
+}
+
+.celebration h2 {
+  color: var(--accent-success);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+@keyframes idle { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+@keyframes bounce { 0%,100%{transform:translateY(0) scale(1);} 50%{transform:translateY(-30px) scale(1.1);} }
+@keyframes shake { 0%,100%{transform:translateX(0);} 25%{transform:translateX(-10px) rotate(-5deg);} 75%{transform:translateX(10px) rotate(5deg);} }
+@keyframes popIn { 0%{transform:scale(0) rotate(-20deg);opacity:0;} 100%{transform:scale(1) rotate(0);opacity:1;} }
+@keyframes pulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.05);} }
+@keyframes slideUp { 0%{transform:translateY(20px);opacity:0;} 100%{transform:translateY(0);opacity:1;} }
+
+@media (max-width: 640px) {
+  .actions { flex-wrap: wrap; }
+  .pet { font-size: 6rem; }
+  .thoughtBubble { width: 80px; height: 80px; font-size: 2rem; right: 10%; }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity4",
+  "grade": 7,
+  "activityNumber": 4,
+  "title": "ML Pipeline Flowchart",
+  "objective": "Understand the standard step-by-step lifecycle of building a Machine Learning model, from initial data collection to final system deployment.",
+  "example": "Organizing pipeline blocks: Data Collection ➔ Preprocessing ➔ Feature Selection ➔ Training ➔ Evaluation ➔ Deployment.",
+  "programmingConcept": "Machine Learning Lifecycle (Pipeline)",
+  "conceptId": "ml_pipeline_lifecycle",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Review the six core stages of the ML engineering pipeline",
+    "Identify why dependencies exist between stages (e.g. you cannot evaluate a model before training it)",
+    "Drag/reorder the six pipeline phases into their correct logical order",
+    "Verify the completed pipeline sequence to finish the Unplugged module"
+  ],
+  "successCriteria": [
+    "Arranges the pipeline blocks in the correct chronological order",
+    "Identifies description definitions for each stage of the lifecycle"
+  ],
+  "hints": [
+    "The first step is always collecting inputs: Data Collection.",
+    "Data cleaning and scaling happen during Data Preprocessing.",
+    "The final step is launching the model for user access: Deployment."
+  ],
+  "relatedActivities": ["grade7_activity1", "grade7_activity5"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

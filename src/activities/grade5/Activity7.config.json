@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity7",
+  "grade": 5,
+  "activityNumber": 7,
+  "title": "Scratch: Pen Drawing",
+  "objective": "Use Scratch Pen blocks and repeat loops to draw geometric shapes and colorful turtle art patterns on the stage.",
+  "example": "Using a repeat loop to draw a square, then rotating slightly to draw a beautiful spiral pattern.",
+  "programmingConcept": "Nested Loops & Geometric Algorithms",
+  "conceptId": "algorithms_art",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet", "Scratch account"],
+  "procedure": [
+    "Learn about the Scratch Pen extension and drawing commands",
+    "Assemble blocks: 'erase all', 'pen down', and 'set pen color'",
+    "Create a loop that repeats 4 times: 'move 50 steps', 'turn right 90 degrees'",
+    "Add an outer loop to rotate the square and repeat to create a spiral pattern",
+    "Run the program to see your colorful geometric artwork render"
+  ],
+  "successCriteria": [
+    "Understands the connection between loop count and polygon angles",
+    "Can create nested loop structures to repeat patterns",
+    "Can clear the canvas and configure pen states (color, size, up/down)"
+  ],
+  "hints": [
+    "To draw a triangle, turn 120 degrees (360 / 3). For a square, turn 90 degrees (360 / 4).",
+    "If your pen is drawing lines when you move to start, use the 'pen up' block before moving.",
+    "Make sure you include an 'erase all' at the start of your code so you have a clean slate!"
+  ],
+  "relatedActivities": ["grade5_activity6"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

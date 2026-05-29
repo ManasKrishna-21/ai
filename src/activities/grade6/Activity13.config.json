@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity13",
+  "grade": 6,
+  "activityNumber": 13,
+  "title": "Nested Conditions",
+  "objective": "Build multi-layered decision trees using nested if/else statements and elif branches to evaluate complex grade bounds.",
+  "example": "Using elif score >= 80: to chain conditional checks.",
+  "programmingConcept": "Nested Conditionals",
+  "conceptId": "intro_nested_if",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about elif (else if) chain structures in Python",
+    "Identify how nested if blocks evaluate a condition inside another condition",
+    "Trace logic pathing where multiple conditions must be satisfied sequentially",
+    "Write a program that takes an integer variable score = 75",
+    "Grade the score: A (>=90), B (>=80), C (>=70), otherwise F",
+    "Print the correct letter grade ('C') to the console"
+  ],
+  "successCriteria": [
+    "Sets variable score = 75 in the script",
+    "Uses clean if-elif-else chaining blocks",
+    "Outputs 'C' to the console based on boundaries"
+  ],
+  "hints": [
+    "Use if score >= 90:, then elif score >= 80:, then elif score >= 70:, and finally else:.",
+    "Make sure each condition line ends with a colon (:).",
+    "Order matters! If you check score >= 70 first, it will match even if the score is 95!"
+  ],
+  "relatedActivities": ["grade6_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

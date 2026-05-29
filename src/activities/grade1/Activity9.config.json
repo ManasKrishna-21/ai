@@ -1,0 +1,35 @@
+{
+  "id": "grade1_activity9",
+  "grade": 1,
+  "activityNumber": 9,
+  "title": "Conditional Adventures",
+  "objective": "Understand IF-THEN logic by making choices that change the outcome of a story.",
+  "example": "IF you take the left path, THEN you find a treasure. IF you take the right path, THEN you meet a dragon.",
+  "programmingConcept": "Conditionals (If/Else)",
+  "conceptId": "conditionals",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the story prompt on the screen.",
+    "Look at the choices you have.",
+    "Pick a choice to see what happens next (IF this, THEN that).",
+    "Reach one of the endings to complete the adventure!"
+  ],
+  "successCriteria": [
+    "Successfully navigates the branching story paths.",
+    "Understands that different conditions (choices) lead to different outcomes (results)."
+  ],
+  "hints": [
+    "There are no wrong answers, just different paths!",
+    "Try playing it again to see all the different endings."
+  ],
+  "relatedActivities": ["grade1_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

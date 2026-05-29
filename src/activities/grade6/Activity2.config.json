@@ -1,0 +1,38 @@
+{
+  "id": "grade6_activity2",
+  "grade": 6,
+  "activityNumber": 2,
+  "title": "Variables in Real Life",
+  "objective": "Understand how computer programs use variables as named storage boxes to hold and change values over time.",
+  "example": "Using labeled boxes to track a player's score, high score, and lives in a game.",
+  "programmingConcept": "Variables & Memory Allocation",
+  "conceptId": "intro_variables",
+  "duration": "20-30 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Learn that variables are labeled containers holding information that can change",
+    "Identify how variables store different values: numbers, text strings, and booleans",
+    "Trace variable updates (e.g. score = score + 10)",
+    "Solve a variable tracing challenge to determine final values",
+    "Group variable names into valid and invalid naming categories based on Python rules"
+  ],
+  "successCriteria": [
+    "Can describe a variable as a labeled storage box",
+    "Traces the value of a variable after multiple reassignments",
+    "Identifies valid Python variable naming conventions"
+  ],
+  "hints": [
+    "In Python, variable names cannot start with numbers!",
+    "No spaces are allowed in variable names (use underscores like player_score).",
+    "Tracing variables is like reading a recipe: follow the steps in order from top to bottom."
+  ],
+  "relatedActivities": ["grade6_activity3", "grade6_activity7"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

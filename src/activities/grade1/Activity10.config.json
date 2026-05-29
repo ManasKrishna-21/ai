@@ -1,0 +1,36 @@
+{
+  "id": "grade1_activity10",
+  "grade": 1,
+  "activityNumber": 10,
+  "title": "Maze Runner",
+  "objective": "Guide a character through a maze by giving a sequence of direction commands.",
+  "example": "UP, UP, RIGHT, DOWN to reach the end of the maze.",
+  "programmingConcept": "Sequencing & Navigation",
+  "conceptId": "sequencing",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the maze to find the safe path from the start to the star.",
+    "Click the direction buttons (UP, DOWN, LEFT, RIGHT) to build your sequence.",
+    "Your commands will appear in the list.",
+    "Click 'Run' to see the character follow your commands.",
+    "If you hit a wall, clear your commands and try again!"
+  ],
+  "successCriteria": [
+    "Successfully builds a sequence that navigates around walls to reach the goal."
+  ],
+  "hints": [
+    "Count the squares before you make a turn.",
+    "Don't crash into the dark walls!",
+    "You can use the 'Clear' button to start over if you make a mistake."
+  ],
+  "relatedActivities": ["grade1_activity2", "grade1_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

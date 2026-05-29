@@ -1,0 +1,166 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.workspace {
+  background: var(--bg-secondary);
+  padding: 3rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+@media (max-width: 768px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+.orderPanel {
+  background: var(--bg-primary);
+  border: 2px dashed var(--accent-primary);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.orderTitle {
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.functionCall {
+  background: rgba(99, 102, 241, 0.1);
+  border: 2px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  font-family: 'Inter', monospace;
+  font-weight: bold;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+.parameter {
+  color: var(--accent-primary);
+}
+
+.value {
+  color: var(--accent-success);
+}
+
+.controlsPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.paramRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+}
+
+.toggleBtn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  border: 2px solid var(--border-color);
+  background: var(--bg-primary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.toggleBtn.true { background: rgba(16, 185, 129, 0.1); border-color: var(--accent-success); color: var(--accent-success); }
+.toggleBtn.false { background: rgba(239, 68, 68, 0.1); border-color: var(--accent-danger); color: var(--accent-danger); }
+
+.burgerDisplay {
+  height: 250px;
+  background: rgba(0,0,0,0.05);
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+  border: 2px solid rgba(0,0,0,0.1);
+}
+
+.ingredient {
+  font-size: 4rem;
+  line-height: 0.3;
+  animation: dropIn 0.3s ease-out forwards;
+  opacity: 0;
+  transform: translateY(-50px);
+}
+
+.btn {
+  width: 100%;
+  padding: 1rem;
+  border-radius: var(--radius-full);
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: var(--accent-success);
+  color: white;
+  box-shadow: var(--shadow-sm);
+  margin-top: auto;
+}
+
+.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); filter: brightness(1.1); }
+
+.feedback {
+  text-align: center;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  font-weight: bold;
+  animation: slideUp 0.3s ease;
+  grid-column: 1 / -1;
+}
+
+.feedback.success { background: rgba(16,185,129,0.1); color: var(--accent-success); border: 1px solid rgba(16,185,129,0.2); animation: popIn 0.3s ease; }
+.feedback.error { background: rgba(239,68,68,0.1); color: var(--accent-danger); border: 1px solid rgba(239,68,68,0.2); animation: shake 0.4s ease; }
+
+.celebration {
+  grid-column: 1 / -1;
+  text-align: center;
+  animation: popIn 0.5s ease;
+  padding: 2rem;
+}
+
+.celebration h2 {
+  color: var(--accent-success);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+@keyframes dropIn { to { transform: translateY(0); opacity: 1; } }
+@keyframes shake { 0%,100%{transform:translateX(0);} 25%{transform:translateX(-10px);} 75%{transform:translateX(10px);} }
+@keyframes slideUp { 0%{transform:translateY(20px);opacity:0;} 100%{transform:translateY(0);opacity:1;} }
+@keyframes popIn { 0%{transform:scale(0.8);opacity:0;} 100%{transform:scale(1);opacity:1;} }

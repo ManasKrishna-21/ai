@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity17",
+  "grade": 7,
+  "activityNumber": 17,
+  "title": "ML Ethics & Privacy",
+  "objective": "Explore ethical scenarios in modern machine learning, focus on user consent, data privacy, and model biases, and classify business practices as Ethical or Unethical.",
+  "example": "Using personal messages without user consent to train chat models is an ethical violation.",
+  "programmingConcept": "AI Ethics, Privacy & Consent",
+  "conceptId": "ai_ethics_privacy",
+  "duration": "20-30 minutes",
+  "difficulty": "intermediate",
+  "category": "paper",
+  "propsRequired": [],
+  "procedure": [
+    "Analyze case studies involving AI data usage (consent vs convenience)",
+    "Differentiate between anonymous data collection vs tracking individual identities",
+    "Categorize scenarios: 'Ethical practices' vs 'Privacy violations'",
+    "Match the right mitigation action to the ethics scenario",
+    "Complete the ethics review checklist"
+  ],
+  "successCriteria": [
+    "Correctly classifies all three business cases as either Ethical or Violation",
+    "Matches mitigation strategies to their target ethical risks"
+  ],
+  "hints": [
+    "Using private text messages to train ads without consent is a Violation.",
+    "Removing identifying names and using voluntary data is an Ethical practice."
+  ],
+  "relatedActivities": ["grade7_activity3", "grade7_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

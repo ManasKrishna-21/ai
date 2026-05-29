@@ -1,0 +1,364 @@
+/* ============================================================================
+   WeGuide AI — Responsive Breakpoints & Adaptive Layout
+   ============================================================================
+   Mobile-first media queries that progressively enhance the layout as the
+   viewport widens. Every breakpoint is named and documented so that
+   component authors can reference them consistently.
+
+   Breakpoint Map
+   ──────────────────────────────────────────
+   Token    Width     Typical Devices
+   ──────────────────────────────────────────
+   sm       480px     Large phones (landscape)
+   md       640px     Small tablets
+   lg       768px     Tablets (portrait)
+   xl       1024px    Laptops, tablets (landscape)
+   2xl      1280px    Desktops & wide monitors
+   ──────────────────────────────────────────
+
+   Design philosophy:
+   • Sidebar: hidden by default → overlay on tablets → fixed on desktops.
+   • Grid utilities collapse to single-column on mobile and expand at
+     each breakpoint.
+   • Typography scales up gently so headings remain proportional.
+   ========================================================================= */
+
+/* =========================================================================
+   1. BASE / MOBILE-FIRST (< 480 px)
+   =========================================================================
+   The default styles target the smallest screens. No media query needed —
+   everything below is the starting point.
+   -------------------------------------------------------------------------- */
+
+/* — Container -----------------------------------------------------------
+   Fluid by default with comfortable inline padding.
+   ----------------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--space-md);        /* 16 px gutters on mobile        */
+}
+
+/* — Sidebar (mobile default: hidden off-screen) ------------------------
+   On mobile the sidebar lives off-canvas to the left and is toggled in
+   via a `.sidebar--open` modifier. An overlay dims the content behind it.
+   ----------------------------------------------------------------------- */
+.sidebar {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: var(--sidebar-width);
+  z-index: var(--z-fixed);
+  transform: translateX(-100%);
+  transition: transform var(--transition-normal);
+  background: var(--glass-bg-heavy);
+  backdrop-filter: var(--glass-blur-heavy);
+  -webkit-backdrop-filter: var(--glass-blur-heavy);
+  border-inline-end: 1px solid var(--glass-border);
+  overflow-y: auto;
+}
+
+/* When the sidebar is open on mobile, slide it in */
+.sidebar--open {
+  transform: translateX(0);
+}
+
+/* Overlay behind the sidebar on mobile / tablet */
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--z-fixed) - 1);
+  background: var(--overlay-bg);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity    var(--transition-normal),
+              visibility var(--transition-normal);
+}
+
+.sidebar--open ~ .sidebar-overlay,
+.sidebar-overlay--visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* — Main content area -------------------------------------------------- */
+.shell__content {
+  margin-inline-start: 0;                 /* Full-width on mobile           */
+  padding-block-start: var(--header-height);
+  min-height: 100vh;
+  min-height: 100dvh;
+  transition: margin-inline-start var(--transition-normal);
+}
+
+/* — Grid Utilities (mobile: single column) ----------------------------- */
+.grid {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: 1fr;
+}
+
+.grid-2,
+.grid-3,
+.grid-4 {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: 1fr;             /* Stack on mobile                */
+}
+
+/* — Typography (mobile base sizes) ------------------------------------- */
+.responsive-h1 { font-size: var(--text-3xl);  }   /* 30px on mobile        */
+.responsive-h2 { font-size: var(--text-2xl);  }   /* 24px                  */
+.responsive-h3 { font-size: var(--text-xl);   }   /* 20px                  */
+.responsive-h4 { font-size: var(--text-lg);   }   /* 18px                  */
+
+/* =========================================================================
+   2. SMALL — ≥ 480 px (large phones, landscape)
+   =========================================================================
+   Minor adjustments: slightly more breathing room in containers, two-
+   column grids start appearing.
+   -------------------------------------------------------------------------- */
+@media (min-width: 480px) {
+  .container {
+    max-width: 480px;
+    padding-inline: var(--space-lg);       /* 24 px gutters                  */
+  }
+
+  /* Two-column grids start at "sm" for card-based layouts */
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Slight type bump */
+  .responsive-h1 { font-size: var(--text-4xl); }  /* 36px                  */
+}
+
+/* =========================================================================
+   3. MEDIUM — ≥ 640 px (small tablets)
+   =========================================================================
+   Container widens; three-column grids appear for card grids.
+   -------------------------------------------------------------------------- */
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .responsive-h2 { font-size: var(--text-3xl); }  /* 30px                  */
+}
+
+/* =========================================================================
+   4. LARGE — ≥ 768 px (tablets portrait)
+   =========================================================================
+   Sidebar transitions to an overlay panel that can be toggled but still
+   floats over content. Container and grid continue to widen.
+   -------------------------------------------------------------------------- */
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+    padding-inline: var(--space-xl);       /* 32 px gutters                  */
+  }
+
+  /* Sidebar: still overlays, but now starts visible when toggled */
+  .sidebar {
+    box-shadow: var(--shadow-lg);
+  }
+
+  /* Four-column grids kick in */
+  .grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .responsive-h1 { font-size: var(--text-4xl); }  /* 36px                  */
+  .responsive-h3 { font-size: var(--text-2xl); }  /* 24px                  */
+}
+
+/* =========================================================================
+   5. EXTRA LARGE — ≥ 1024 px (laptops & landscape tablets)
+   =========================================================================
+   This is the "desktop threshold". The sidebar becomes a fixed,
+   always-visible panel, the main content shifts over, and the overlay
+   is no longer needed.
+   -------------------------------------------------------------------------- */
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+
+  /* Sidebar: fixed & always visible — no transform needed */
+  .sidebar {
+    transform: translateX(0);
+    box-shadow: none;
+    border-inline-end: 1px solid var(--border-secondary);
+    transition: width var(--transition-normal);
+    inset-block-start: var(--header-height, 70px);
+  }
+
+  /* Hide the overlay on desktop — sidebar is inline */
+  .sidebar-overlay {
+    display: none;
+  }
+
+  /* Push main content to the right of the sidebar */
+  .shell__content {
+    margin-inline-start: var(--sidebar-width);
+  }
+
+  /* Full four-column grid */
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Desktop type scale */
+  .responsive-h1 { font-size: var(--text-5xl); }  /* 48px                  */
+  .responsive-h2 { font-size: var(--text-4xl); }  /* 36px                  */
+  .responsive-h3 { font-size: var(--text-3xl); }  /* 30px                  */
+  .responsive-h4 { font-size: var(--text-2xl); }  /* 24px                  */
+}
+
+/* =========================================================================
+   6. 2X-LARGE — ≥ 1280 px (desktops & wide monitors)
+   =========================================================================
+   Content area caps at a comfortable reading width. Extra-large grids
+   and generous spacing for high-density layouts.
+   -------------------------------------------------------------------------- */
+@media (min-width: 1280px) {
+  .container {
+    max-width: var(--content-max-width);   /* 1200px from tokens             */
+    padding-inline: var(--space-2xl);      /* 48 px gutters                  */
+  }
+
+  .grid {
+    gap: var(--space-lg);                  /* Wider gaps on big screens       */
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    gap: var(--space-lg);
+  }
+}
+
+/* =========================================================================
+   7. RESPONSIVE UTILITY HELPERS
+   =========================================================================
+   Show/hide utilities keyed to breakpoints. Useful for toggling mobile
+   nav buttons, condensed labels, etc.
+   -------------------------------------------------------------------------- */
+
+/* Hide on mobile, show from a breakpoint upward */
+.hide-mobile          { display: none !important; }
+
+@media (min-width: 480px)  { .show-sm  { display: initial !important; } }
+@media (min-width: 640px)  { .show-md  { display: initial !important; } }
+@media (min-width: 768px)  { .show-lg  { display: initial !important; } }
+@media (min-width: 1024px) { .show-xl  { display: initial !important; } }
+@media (min-width: 1280px) { .show-2xl { display: initial !important; } }
+
+/* Show on mobile, hide from a breakpoint upward */
+@media (min-width: 480px)  { .hide-sm  { display: none !important; } }
+@media (min-width: 640px)  { .hide-md  { display: none !important; } }
+@media (min-width: 768px)  { .hide-lg  { display: none !important; } }
+@media (min-width: 1024px) { .hide-xl  { display: none !important; } }
+@media (min-width: 1280px) { .hide-2xl { display: none !important; } }
+
+/* =========================================================================
+   8. RESPONSIVE SPACING OVERRIDES
+   =========================================================================
+   Tighter padding on mobile, more generous on desktop. Applied to
+   generic layout containers and section wrappers.
+   -------------------------------------------------------------------------- */
+.section-padding {
+  padding-block: var(--space-xl);          /* 32px on mobile                 */
+  padding-inline: var(--space-md);         /* 16px on mobile                 */
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-block: var(--space-2xl);       /* 48px on tablet+                */
+    padding-inline: var(--space-xl);       /* 32px                           */
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding-block: var(--space-3xl);       /* 64px on desktop                */
+    padding-inline: var(--space-2xl);      /* 48px                           */
+  }
+}
+
+/* =========================================================================
+   9. COLLAPSED SIDEBAR (DESKTOP TOGGLE)
+   =========================================================================
+   On desktops, users can collapse the sidebar to an icon-only rail. This
+   adjusts the main content margin accordingly.
+   -------------------------------------------------------------------------- */
+@media (min-width: 1024px) {
+  .sidebar--collapsed {
+    width: var(--sidebar-collapsed);       /* 72px icon rail                 */
+  }
+
+  .sidebar--collapsed ~ .shell__content {
+    margin-inline-start: var(--sidebar-collapsed);
+  }
+
+  .sidebar--collapsed .sidebar__header {
+    justify-content: center;
+    padding-inline: 0;
+    gap: 0;
+  }
+
+  .sidebar--collapsed .sidebar__grade-btn {
+    justify-content: center;
+    padding-inline: 0;
+    gap: 0;
+  }
+
+  /* Hide text labels inside collapsed sidebar */
+  .sidebar--collapsed .sidebar__label {
+    opacity: 0;
+    width: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transition: opacity var(--transition-fast),
+                width   var(--transition-fast);
+  }
+}
+
+/* =========================================================================
+   10. PRINT STYLES
+   =========================================================================
+   Strip decorative layers and fix layout for printing / PDF export.
+   -------------------------------------------------------------------------- */
+@media print {
+  .sidebar,
+  .sidebar-overlay,
+  .header {
+    display: none !important;
+  }
+
+  .shell__content {
+    margin-inline-start: 0 !important;
+    padding-block-start: 0 !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .glass-card {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: #fff;
+    border: 1px solid #ccc;
+    box-shadow: none;
+  }
+}

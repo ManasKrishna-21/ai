@@ -1,0 +1,263 @@
+{
+  "gradeNumber": 9,
+  "gradeName": "Grade 9",
+  "description": "AI in IoT, smart sensors, Web APIs, custom intent classification, chatbot rules, motion sensing, and telemetry graphing",
+  "totalActivities": 20,
+  "modules": [
+    {
+      "moduleId": "iot_smart_sensors",
+      "moduleName": "IoT & Smart Sensors",
+      "description": "How networks of sensors gather temperature, light, and motion measurements",
+      "activities": [
+        {
+          "id": "grade9_activity1",
+          "number": 1,
+          "title": "What is IoT & Sensors?",
+          "componentPath": "./Activity1",
+          "configPath": "./Activity1.config.json",
+          "concept": "Sensors and Actuators",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade9_activity2",
+          "number": 2,
+          "title": "Sensor Data Streams",
+          "componentPath": "./Activity2",
+          "configPath": "./Activity2.config.json",
+          "concept": "Telemetry Streams",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade9_activity3",
+          "number": 3,
+          "title": "Anomaly Detection",
+          "componentPath": "./Activity3",
+          "configPath": "./Activity3.config.json",
+          "concept": "Outlier Detection",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade9_activity4",
+          "number": 4,
+          "title": "Smart Lighting Logic",
+          "componentPath": "./Activity4",
+          "configPath": "./Activity4.config.json",
+          "concept": "Threshold Controls",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "web_apis_json",
+      "moduleName": "Web APIs & JSON Formats",
+      "description": "Exchanging structural database tables and client messages over internet APIs",
+      "activities": [
+        {
+          "id": "grade9_activity5",
+          "number": 5,
+          "title": "Intro to Web APIs",
+          "componentPath": "./Activity5",
+          "configPath": "./Activity5.config.json",
+          "concept": "HTTP Methods",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade9_activity6",
+          "number": 6,
+          "title": "JSON Data Formatting",
+          "componentPath": "./Activity6",
+          "configPath": "./Activity6.config.json",
+          "concept": "Data Parsing",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade9_activity7",
+          "number": 7,
+          "title": "API Status Codes",
+          "componentPath": "./Activity7",
+          "configPath": "./Activity7.config.json",
+          "concept": "Response Status",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "ai_assistants_chatbots",
+      "moduleName": "AI Assistants & Chatbots",
+      "description": "Building NLP speech systems, parsing user intents, and extracting entities",
+      "activities": [
+        {
+          "id": "grade9_activity8",
+          "number": 8,
+          "title": "Personal Assistant Design",
+          "componentPath": "./Activity8",
+          "configPath": "./Activity8.config.json",
+          "concept": "Logic Trees",
+          "duration": "25-30 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade9_activity9",
+          "number": 9,
+          "title": "Intent Recognition",
+          "componentPath": "./Activity9",
+          "configPath": "./Activity9.config.json",
+          "concept": "Intent Classification",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade9_activity10",
+          "number": 10,
+          "title": "Entity Extraction",
+          "componentPath": "./Activity10",
+          "configPath": "./Activity10.config.json",
+          "concept": "Named Entities",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade9_activity11",
+          "number": 11,
+          "title": "Dialogue Act Mapping",
+          "componentPath": "./Activity11",
+          "configPath": "./Activity11.config.json",
+          "concept": "Dialogue State Tracking",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade9_activity12",
+          "number": 12,
+          "title": "Building a Chatbot",
+          "componentPath": "./Activity12",
+          "configPath": "./Activity12.config.json",
+          "concept": "Response Mapping",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade9_activity13",
+          "number": 13,
+          "title": "Feedback Loops",
+          "componentPath": "./Activity13",
+          "configPath": "./Activity13.config.json",
+          "concept": "Model Alignment",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "opencv_image_basics",
+      "moduleName": "OpenCV & Image Basics",
+      "description": "Understanding digital color formats, channel matrices, and spatial filtering kernels",
+      "activities": [
+        {
+          "id": "grade9_activity14",
+          "number": 14,
+          "title": "Pixels & RGB Colors",
+          "componentPath": "./Activity14",
+          "configPath": "./Activity14.config.json",
+          "concept": "Coordinate Grids",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade9_activity15",
+          "number": 15,
+          "title": "Color Detection",
+          "componentPath": "./Activity15",
+          "configPath": "./Activity15.config.json",
+          "concept": "Color Masking",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade9_activity16",
+          "number": 16,
+          "title": "Grayscale Conversion",
+          "componentPath": "./Activity16",
+          "configPath": "./Activity16.config.json",
+          "concept": "Luminance Formula",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade9_activity17",
+          "number": 17,
+          "title": "Real-time Filtering",
+          "componentPath": "./Activity17",
+          "configPath": "./Activity17.config.json",
+          "concept": "Spatial Kernels",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade9_activity18",
+          "number": 18,
+          "title": "Drawing Shapes on Video",
+          "componentPath": "./Activity18",
+          "configPath": "./Activity18.config.json",
+          "concept": "Centroid Plotting",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    },
+    {
+      "moduleId": "motion_video_capture",
+      "moduleName": "Motion & Video Capture",
+      "description": "Spotting changes in frame differences and saving photo buffer files",
+      "activities": [
+        {
+          "id": "grade9_activity19",
+          "number": 19,
+          "title": "Motion Isolation",
+          "componentPath": "./Activity19",
+          "configPath": "./Activity19.config.json",
+          "concept": "Frame Subtraction",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        },
+        {
+          "id": "grade9_activity20",
+          "number": 20,
+          "title": "Webcam Capture",
+          "componentPath": "./Activity20",
+          "configPath": "./Activity20.config.json",
+          "concept": "Frame Snapshot Buffer",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    }
+  ]
+}

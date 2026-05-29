@@ -1,0 +1,38 @@
+{
+  "id": "grade7_activity18",
+  "grade": 7,
+  "activityNumber": 18,
+  "title": "Grade 7 ML Challenge",
+  "objective": "Integrate data loading, cleaning, statistics, and evaluation concepts into a single end-to-end Python script using Pandas.",
+  "example": "Using pd.read_csv(), dropna(), mean(), and evaluating output accuracy.",
+  "programmingConcept": "End-to-End ML Pipeline Review",
+  "conceptId": "grade7_capstone_challenge",
+  "duration": "40-50 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "packagesRequired": ["pandas"],
+  "procedure": [
+    "Load virtual csv file 'capstone_data.csv' containing 'Actual' and 'Predicted' classifications",
+    "Identify rows containing missing (NaN) cells and drop them with dropna()",
+    "Calculate the mean score value from the 'Score' column",
+    "Count how many rows have 'Actual' equal to 'Predicted' to compute classification accuracy",
+    "Print the clean row count, average score, and accuracy percentage"
+  ],
+  "successCriteria": [
+    "Loads and cleans the capstone csv dataset",
+    "Outputs correct row count (4), average score (86.0), and accuracy percent (75.0 or 0.75)"
+  ],
+  "hints": [
+    "Load data: df = pd.read_csv('capstone_data.csv').",
+    "Clean data: clean_df = df.dropna().",
+    "Find mean: avg = clean_df['Score'].mean().",
+    "Accuracy: match_count = (clean_df['Actual'] == clean_df['Predicted']).sum() / len(clean_df)."
+  ],
+  "relatedActivities": ["grade7_activity8", "grade7_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "grade4_activity1",
+  "grade": 4,
+  "activityNumber": 1,
+  "title": "Logical Reasoning Puzzles",
+  "objective": "Understand Boolean Logic operators (AND, OR, NOT) using everyday examples.",
+  "example": "If it is raining AND I have an umbrella, I will stay dry.",
+  "programmingConcept": "Boolean Logic",
+  "conceptId": "boolean_logic",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the scenario carefully.",
+    "Determine whether the conditions are true or false.",
+    "Use AND, OR, NOT to find the final outcome.",
+    "Complete the truth table."
+  ],
+  "successCriteria": [
+    "Successfully solve 3 out of 3 logic puzzles."
+  ],
+  "hints": [
+    "AND means BOTH things must be true.",
+    "OR means AT LEAST ONE thing must be true.",
+    "NOT means the OPPOSITE."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

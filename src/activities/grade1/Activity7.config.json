@@ -1,0 +1,36 @@
+{
+  "id": "grade1_activity7",
+  "grade": 1,
+  "activityNumber": 7,
+  "title": "Debugging the Recipe",
+  "objective": "Learn to find and fix errors (bugs) in an algorithm by correcting a broken sequence.",
+  "example": "If you put your shoes on before your socks, that's a bug! You have to fix the order.",
+  "programmingConcept": "Debugging",
+  "conceptId": "debugging",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the recipe for making Lemonade.",
+    "Notice that the steps are in the wrong order!",
+    "Drag and drop the steps to put them in the correct, logical order.",
+    "Click 'Test Recipe' to see if you fixed the bugs."
+  ],
+  "successCriteria": [
+    "Successfully reorders all the steps into a logical sequence.",
+    "Understands that 'debugging' means fixing mistakes."
+  ],
+  "hints": [
+    "You can't pour the lemonade if you haven't added the water yet!",
+    "Think about what you have to do FIRST before anything else.",
+    "Squeeze the lemons before you stir."
+  ],
+  "relatedActivities": ["grade1_activity4", "grade1_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

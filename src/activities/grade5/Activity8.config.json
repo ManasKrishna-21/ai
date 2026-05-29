@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity8",
+  "grade": 5,
+  "activityNumber": 8,
+  "title": "Spreadsheet Data Explorer",
+  "objective": "Use basic spreadsheet formulas like SUM and AVERAGE to extract statistics and visualize data in charts.",
+  "example": "A student grades tracker: calculating sum of points, class average, and plotting a grade distribution.",
+  "programmingConcept": "Spreadsheet Formulas & Data Analysis",
+  "conceptId": "data_analysis",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet", "Spreadsheet software"],
+  "procedure": [
+    "Learn about spreadsheets, cells, rows, and columns",
+    "Enter a table of data containing student test scores",
+    "Use the =SUM formula to calculate total points for each student",
+    "Use the =AVERAGE formula to calculate the class average score",
+    "Select the data and create a bar chart to visualize student performance"
+  ],
+  "successCriteria": [
+    "Knows how to reference cells (e.g. A1, B4)",
+    "Can correctly write the SUM and AVERAGE formulas",
+    "Understands how formulas dynamically update when cell values change"
+  ],
+  "hints": [
+    "Every spreadsheet formula MUST begin with an equals sign (=).",
+    "Use colons to specify a range of cells, like '=SUM(B2:B6)'.",
+    "Formulas update automatically—try changing a score and watch the average change!"
+  ],
+  "relatedActivities": ["grade5_activity3", "grade5_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

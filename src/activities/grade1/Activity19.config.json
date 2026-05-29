@@ -1,0 +1,34 @@
+{
+  "id": "grade1_activity19",
+  "grade": 1,
+  "activityNumber": 19,
+  "title": "Emoji Math",
+  "objective": "Understand that variables are placeholders for values, represented here by emojis.",
+  "example": "If 🍎 + 🍎 = 4, then 🍎 = 2.",
+  "programmingConcept": "Variables & Values",
+  "conceptId": "variables",
+  "duration": "10-15 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the math equation using emojis.",
+    "Figure out what number the emoji stands for.",
+    "Click the correct number on the keypad.",
+    "Solve 5 equations to complete the activity."
+  ],
+  "successCriteria": [
+    "Correctly assigns numerical values to emoji variables to solve equations."
+  ],
+  "hints": [
+    "If two of the same emoji make 6, what number plus itself is 6?",
+    "A variable is just a box holding a secret number!"
+  ],
+  "relatedActivities": ["grade1_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

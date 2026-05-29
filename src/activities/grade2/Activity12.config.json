@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity12",
+  "grade": 2,
+  "activityNumber": 12,
+  "title": "Math Variables",
+  "objective": "Understand that variables hold values that can be used in arithmetic operations.",
+  "example": "If Score = 10, then Score + 5 = 15.",
+  "programmingConcept": "Variables & Arithmetic",
+  "conceptId": "variables",
+  "duration": "10-15 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the variables and the numbers stored inside them.",
+    "Look at the math equation using those variables.",
+    "Use the keypad to enter the final calculated answer.",
+    "Solve all 5 equations to master math variables."
+  ],
+  "successCriteria": [
+    "Correctly substitutes numerical values for variable names to solve equations."
+  ],
+  "hints": [
+    "Read the variable's value from the top of the screen before doing the math.",
+    "Take it step by step: substitute the numbers first, then add or subtract."
+  ],
+  "relatedActivities": ["grade1_activity19", "grade2_activity7"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

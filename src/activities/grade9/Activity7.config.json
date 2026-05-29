@@ -1,0 +1,33 @@
+{
+  "id": "grade9_activity7",
+  "grade": 9,
+  "activityNumber": 7,
+  "title": "API Status Codes",
+  "objective": "Understand API protocol responses by matching server response status families (2xx, 4xx, 5xx) to operational server events.",
+  "example": "Status 200 OK signals a successful database retrieval; Status 404 Not Found signals a missing webpage URL.",
+  "programmingConcept": "API Status Code Families & Diagnostics",
+  "conceptId": "web_api_status_codes",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read the description of the three server event occurrences",
+    "Identify the status code family (200 OK, 400 Bad Request, 404 Not Found, 500 Internal Server Error)",
+    "Drag or select the correct code to match the appropriate event scenario",
+    "Submit your pairings to test server communication health"
+  ],
+  "successCriteria": [
+    "Successfully matches all four events: 200 to Success, 400 to Bad Syntax/Payload, 404 to Missing Endpoint, 500 to Server Crash"
+  ],
+  "hints": [
+    "200 is for successful GETs and actions. 400 is for invalid input bodies. 404 is for endpoints that don't exist. 500 is for bugs inside the server code."
+  ],
+  "relatedActivities": ["grade9_activity5", "grade9_activity6"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

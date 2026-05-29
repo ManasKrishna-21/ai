@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity21",
+  "grade": 6,
+  "activityNumber": 21,
+  "title": "Analyzing a Dataset",
+  "objective": "Apply math operations on DataFrame columns using Pandas functions like mean() to calculate statistical averages.",
+  "example": "Using df['Score'].mean() to find the class average score.",
+  "programmingConcept": "Pandas Aggregations & Descriptive Stats",
+  "conceptId": "pandas_analysis",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "packagesRequired": ["pandas"],
+  "procedure": [
+    "Learn about common aggregate functions: mean(), sum(), min(), max(), count()",
+    "Identify how to isolate a column Series before applying aggregate functions",
+    "Trace average computations (sum of elements divided by length of series)",
+    "Write a program that takes a student score DataFrame df",
+    "Extract the 'Score' column series and calculate its average using .mean()",
+    "Print the average score value (88.0) to the console"
+  ],
+  "successCriteria": [
+    "Isolates the 'Score' column in df using df['Score']",
+    "Applies the .mean() function correctly",
+    "Outputs '88.0' to stdout"
+  ],
+  "hints": [
+    "Isolate the column series first: scores = df['Score'].",
+    "To calculate the average, use the mean() function: average_score = scores.mean().",
+    "Print the result: print(average_score)."
+  ],
+  "relatedActivities": ["grade6_activity20"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

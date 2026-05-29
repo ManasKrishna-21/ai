@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity5",
+  "grade": 6,
+  "activityNumber": 5,
+  "title": "Algorithm Race",
+  "objective": "Understand algorithm efficiency (Big O notation concepts) by visually racing Linear Search against Binary Search on a larger sorted list.",
+  "example": "Visualizing how a phonebook search cuts search space in half (Binary Search) vs. page-by-page (Linear Search).",
+  "programmingConcept": "Algorithm Complexity (Time Complexity)",
+  "conceptId": "intro_complexity",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Learn about list sorting requirements for fast searches",
+    "Trace a search for the number 37 in a sorted list of 16 numbers",
+    "Simulate the Linear Search path, counting each comparison step-by-step",
+    "Simulate the Binary Search path, dividing the search space by half at each step",
+    "Compare the total number of operations to reach the target number",
+    "Select the correct Big O representations corresponding to linear and binary search bounds"
+  ],
+  "successCriteria": [
+    "Understands why Binary Search requires a pre-sorted list",
+    "Correctly counts search step comparison operations",
+    "Differentiates between O(N) and O(log N) efficiency behaviors"
+  ],
+  "hints": [
+    "Linear Search always checks the elements one by one from left to right.",
+    "Binary Search starts right in the middle, then throws away the half where the target cannot be.",
+    "With a list of 1000 items, Linear Search takes up to 1000 steps, but Binary Search takes at most 10 steps!"
+  ],
+  "relatedActivities": ["grade6_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade1_activity13",
+  "grade": 1,
+  "activityNumber": 13,
+  "title": "Story Sequencing",
+  "objective": "Understand sequencing by putting scrambled events back into the correct chronological order.",
+  "example": "First you wake up, then you get dressed, then you eat breakfast.",
+  "programmingConcept": "Sequencing",
+  "conceptId": "sequencing",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the mixed-up pictures of a story.",
+    "Figure out what happens first, next, and last.",
+    "Drag and drop the pictures into the correct order in the sequence track.",
+    "Click 'Check Story' to see if it makes sense."
+  ],
+  "successCriteria": [
+    "Successfully reorders all panels of the story logically."
+  ],
+  "hints": [
+    "Look for clues like daytime/nighttime or cause/effect.",
+    "Can you eat an apple before you pick it?"
+  ],
+  "relatedActivities": ["grade1_activity2", "grade1_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

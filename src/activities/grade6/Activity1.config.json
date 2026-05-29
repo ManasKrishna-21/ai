@@ -1,0 +1,38 @@
+{
+  "id": "grade6_activity1",
+  "grade": 6,
+  "activityNumber": 1,
+  "title": "What is Python?",
+  "objective": "Understand why Python is one of the world's most popular programming languages, its history, and its readable structure.",
+  "example": "Comparing Python's print('Hello') to complicated C++ boilerplate codes.",
+  "programmingConcept": "Programming Languages & Readability",
+  "conceptId": "intro_languages",
+  "duration": "20-30 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Learn about compiled vs. interpreted languages",
+    "Examine Python's founder Guido van Rossum and the Zen of Python ('Simple is better than complex')",
+    "Compare Python code side-by-side with other languages (Java, C++)",
+    "Identify key Python design principles (using indentation instead of curly braces)",
+    "Complete a matching challenge pairing code snippets to their respective languages"
+  ],
+  "successCriteria": [
+    "Understands that Python is designed to be highly readable",
+    "Can distinguish Python code from Java and C++ syntaxes",
+    "Recognizes that Python uses indentation to group blocks of code"
+  ],
+  "hints": [
+    "Python doesn't require semicolons (;) at the end of lines!",
+    "Look for clean, plain-English keywords like 'print', 'if', and 'in'.",
+    "Curly braces {} are a dead giveaway for C++ or Java!"
+  ],
+  "relatedActivities": ["grade6_activity2", "grade6_activity6"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

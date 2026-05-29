@@ -1,0 +1,36 @@
+{
+  "id": "grade1_activity5",
+  "grade": 1,
+  "activityNumber": 5,
+  "title": "Pattern Recognition",
+  "objective": "Identify and continue patterns by observing sequences of shapes and colors.",
+  "example": "Red, Blue, Red, Blue, __? (Red!)",
+  "programmingConcept": "Pattern Recognition",
+  "conceptId": "pattern_recognition",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the sequence of shapes and colors on the screen.",
+    "Notice the missing shape at the end of the sequence marked with a question mark.",
+    "Look at your choices below.",
+    "Click the shape that correctly continues the pattern.",
+    "Complete 5 levels of increasing difficulty."
+  ],
+  "successCriteria": [
+    "Successfully completes all 5 levels by identifying the correct missing element."
+  ],
+  "hints": [
+    "Say the pattern out loud (e.g., Circle, Square, Circle, Square).",
+    "Look for what repeats.",
+    "Pay attention to both the shape AND the color!"
+  ],
+  "relatedActivities": ["grade1_activity4", "grade1_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade1_activity16",
+  "grade": 1,
+  "activityNumber": 16,
+  "title": "Code Breaker",
+  "objective": "Understand basic encryption by substituting symbols for letters to decode a hidden word.",
+  "example": "If ⭐️ = C, 🍎 = A, and 🐱 = T, then ⭐️🍎🐱 means CAT.",
+  "programmingConcept": "Encryption & Encoding",
+  "conceptId": "encoding",
+  "duration": "10-15 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the Secret Code Key to see which symbol matches which letter.",
+    "Look at the hidden word written in symbols.",
+    "Click the correct letters in order to decode the word.",
+    "Decode 3 secret words to win!"
+  ],
+  "successCriteria": [
+    "Successfully matches symbols to letters to reveal hidden words."
+  ],
+  "hints": [
+    "Look closely at the first symbol. What letter does it point to in the Key?",
+    "Computers use numbers instead of pictures to encode letters!"
+  ],
+  "relatedActivities": ["grade1_activity8"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

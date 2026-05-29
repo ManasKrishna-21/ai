@@ -1,0 +1,132 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.workspace {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  background: var(--bg-secondary);
+  padding: 3rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 900px;
+}
+
+.loopsContainer {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.draggableLoop {
+  background: var(--bg-primary);
+  border: 2px dashed var(--accent-primary);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-lg);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: grab;
+  transition: all 0.2s;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.draggableLoop:hover {
+  transform: translateY(-2px);
+  background: rgba(99, 102, 241, 0.1);
+}
+
+.draggableLoop:active {
+  cursor: grabbing;
+}
+
+.draggableLoop.matched {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: scale(0.95);
+  border-style: solid;
+  border-color: var(--text-secondary);
+  background: var(--bg-secondary);
+}
+
+.targetsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.targetCard {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  text-align: center;
+}
+
+.targetIcon {
+  font-size: 3.5rem;
+  animation: bounce 2s infinite ease-in-out;
+}
+
+.targetTitle {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--text-primary);
+}
+
+.dropZone {
+  width: 100%;
+  min-height: 60px;
+  border: 2px dashed var(--border-color);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.02);
+  transition: all 0.3s ease;
+}
+
+.dropZone.dragOver {
+  border-color: var(--accent-primary);
+  background: rgba(99, 102, 241, 0.05);
+}
+
+.dropZone.filled {
+  border: 2px solid var(--accent-success);
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--accent-success);
+  font-weight: bold;
+}
+
+.dropZone.error {
+  border: 2px solid var(--accent-danger);
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--accent-danger);
+  animation: shake 0.4s ease;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}

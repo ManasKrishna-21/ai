@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity7",
+  "grade": 4,
+  "activityNumber": 7,
+  "title": "Scratch Variables & Scoring",
+  "objective": "Understand how variables store, retrieve, and update numeric game data like scores.",
+  "example": "A scoreboard starts at 0 when the game starts, and adds 1 point every time you catch a golden coin.",
+  "programmingConcept": "Variables & Scoring",
+  "conceptId": "variables_scoring",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the puzzle blocks in the workspace.",
+    "Arrange the score initialization block under the Green Flag event.",
+    "Arrange the score increase block under the Click event.",
+    "Run the script to verify the scoring logic works."
+  ],
+  "successCriteria": [
+    "Sets score to 0 on game initialization and increments score by 1 on item click event."
+  ],
+  "hints": [
+    "You want to reset score to 0 when the game starts (Green Flag).",
+    "You want to add 1 to the score every time the target sprite gets clicked."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

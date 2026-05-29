@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity5",
+  "grade": 4,
+  "activityNumber": 5,
+  "title": "Secret Messages (Encryption Basics)",
+  "objective": "Understand how encryption secures data using a key to scramble text.",
+  "example": "If the key is +1, then 'A' becomes 'B', 'B' becomes 'C', and 'CAT' becomes 'DBU'.",
+  "programmingConcept": "Data Security & Ciphers",
+  "conceptId": "cryptography",
+  "duration": "20-25 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the plain text message to decrypt.",
+    "Look at the key shift value (e.g. +3 or -1).",
+    "Decode the cipher text letter-by-letter to reveal the secret word.",
+    "Enter the decoded word into the response field to verify."
+  ],
+  "successCriteria": [
+    "Successfully decodes secret messages by applying cipher shift rules."
+  ],
+  "hints": [
+    "If the key is +3, count 3 letters forward in the alphabet. A -> B -> C -> D.",
+    "If the key is -1, count 1 letter backward in the alphabet. B -> A."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

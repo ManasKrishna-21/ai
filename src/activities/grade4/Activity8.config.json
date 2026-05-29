@@ -1,0 +1,33 @@
+{
+  "id": "grade4_activity8",
+  "grade": 4,
+  "activityNumber": 8,
+  "title": "Scratch Animation & Timing",
+  "objective": "Understand timing delays and motion sequences in loops to create animation flows.",
+  "example": "To make a sprite wave, you make it raise its hand, wait 0.5 seconds, lower its hand, and wait again.",
+  "programmingConcept": "Motion & Timing",
+  "conceptId": "motion_timing",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Arrange the animation blocks in order to make a running cycle.",
+    "Place the 'Wait 0.2 seconds' block between movement actions to prevent instant jumps.",
+    "Click the green flag to run the animation loops."
+  ],
+  "successCriteria": [
+    "Connects animation cycle blocks with intermediate delay blocks in correct sequence."
+  ],
+  "hints": [
+    "Without a wait block, the sprite will move so fast it looks like it did not move at all!",
+    "Order: Green Flag -> Move Steps -> Wait delay -> Switch costume."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

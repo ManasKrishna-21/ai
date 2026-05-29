@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity6",
+  "grade": 2,
+  "activityNumber": 6,
+  "title": "Grid Navigator",
+  "objective": "Understand how coordinates (X, Y) are used to position and move items on a screen.",
+  "example": "Move the robot to position X:3, Y:2.",
+  "programmingConcept": "Coordinate Systems",
+  "conceptId": "coordinates",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the target coordinates given on the screen.",
+    "Click the arrows to change your X (left/right) and Y (up/down) position.",
+    "Move your character to exactly the target spot.",
+    "Reach all 3 targets to complete the activity."
+  ],
+  "successCriteria": [
+    "Successfully navigates a character to specific (X,Y) coordinates on a 5x5 grid."
+  ],
+  "hints": [
+    "X goes across (horizontal). Y goes up and down (vertical).",
+    "Look at the numbers on the side and bottom of the grid."
+  ],
+  "relatedActivities": ["grade1_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "grade3_activity2",
+  "grade": 3,
+  "activityNumber": 2,
+  "title": "Smart vs Not Smart",
+  "objective": "Understand the difference between traditional devices and 'smart' AI-powered devices.",
+  "example": "A regular watch just tells time. A smart watch can count your steps, measure your heart rate, and give you reminders!",
+  "programmingConcept": "AI vs Traditional",
+  "conceptId": "ai_vs_traditional",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the items at the bottom of the screen.",
+    "Drag the 'Smart' items into the 'Smart (AI)' box.",
+    "Drag the regular items into the 'Not Smart (Traditional)' box.",
+    "See if you can sort them all correctly!"
+  ],
+  "successCriteria": [
+    "Successfully sort all items into their correct categories.",
+    "Identify common characteristics of smart devices."
+  ],
+  "hints": [
+    "Smart devices usually connect to the internet or learn from you.",
+    "If it has the word 'Smart' in its name, it probably belongs in the Smart box!",
+    "Traditional devices usually only do one specific thing and can't change or learn."
+  ],
+  "relatedActivities": ["grade3_activity1", "grade3_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "grade1_activity1",
+  "grade": 1,
+  "activityNumber": 1,
+  "title": "Understanding the Importance of Instructions",
+  "objective": "To understand why clear, complete, and sequenced instructions are necessary — just like how computers follow algorithms.",
+  "example": "Creating the Indian Flag / Making a Sandwich",
+  "programmingConcept": "Algorithm & Precision",
+  "conceptId": "algorithm_precision",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [
+    "Colour papers (Saffron, White, Green, Blue)",
+    "Glue",
+    "Scissors",
+    "Bread slices",
+    "Jam",
+    "Spoon",
+    "Plate"
+  ],
+  "procedure": [
+    "Choose a task: Making a Sandwich or Creating the Indian Flag",
+    "Write step-by-step instructions for completing the task",
+    "A robot (the trainer) follows your instructions EXACTLY as written",
+    "Observe what happens when instructions are missing or unclear",
+    "Refine your instructions until the task is completed correctly",
+    "Discuss: Why do computers need precise instructions?"
+  ],
+  "successCriteria": [
+    "Can list steps in the correct sequential order",
+    "Understands that computers follow commands literally",
+    "Can identify missing or unclear steps in a procedure"
+  ],
+  "hints": [
+    "Think about every tiny action — even picking up the bread!",
+    "A robot doesn't know where things are unless you tell it",
+    "What happens if you forget to open the jam jar first?",
+    "Try reading your instructions to a friend — do they make sense?"
+  ],
+  "relatedActivities": ["grade1_activity2", "grade1_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

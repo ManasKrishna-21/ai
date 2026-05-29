@@ -1,0 +1,39 @@
+{
+  "id": "grade7_activity8",
+  "grade": 7,
+  "activityNumber": 8,
+  "title": "Statistics with Python",
+  "objective": "Perform descriptive statistical computations (mean, min, max, standard deviation) on numeric columns in a Pandas DataFrame.",
+  "example": "Using mean_score = df['Score'].mean() to calculate the average score of a class.",
+  "programmingConcept": "Descriptive Statistics with Pandas",
+  "conceptId": "pandas_statistics",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "packagesRequired": ["pandas"],
+  "procedure": [
+    "Load the cleaned students dataset",
+    "Identify methods like mean(), min(), max(), std() in Pandas",
+    "Select the numeric column 'Score' using df['Score']",
+    "Calculate and print the mean (average) score of the students",
+    "Calculate and print the maximum score of the students"
+  ],
+  "successCriteria": [
+    "Selects numeric column 'Score' from the DataFrame",
+    "Computes column mean (which is 89.33)",
+    "Computes column max (which is 95)",
+    "Outputs '89.33' and '95' to the terminal console"
+  ],
+  "hints": [
+    "To calculate mean: avg = df['Score'].mean().",
+    "To calculate max: highest = df['Score'].max().",
+    "Print both values: print(avg) and print(highest). You can round the mean: print(round(avg, 2)) to match exactly!"
+  ],
+  "relatedActivities": ["grade7_activity7", "grade7_activity9"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

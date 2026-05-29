@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity11",
+  "grade": 3,
+  "activityNumber": 11,
+  "title": "Chatbot States",
+  "objective": "Understand how a chatbot uses states to hold a conversation.",
+  "example": "If the state is 'Greeting', the bot says 'Hello!'. If you reply, the state changes to 'Asking Name'.",
+  "programmingConcept": "State Machines",
+  "conceptId": "state",
+  "duration": "25-30 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the Chatbot State Machine diagram.",
+    "Choose what you want to say to the bot.",
+    "Watch how your message changes the bot's state.",
+    "Reach the 'Goodbye' state to win."
+  ],
+  "successCriteria": [
+    "Navigates a conversational state machine from start to finish."
+  ],
+  "hints": [
+    "The bot can only reply based on its current state.",
+    "If it asks for food, don't say 'Goodbye' yet!"
+  ],
+  "relatedActivities": ["grade2_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

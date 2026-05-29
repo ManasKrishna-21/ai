@@ -1,0 +1,33 @@
+{
+  "id": "grade3_activity18",
+  "grade": 3,
+  "activityNumber": 18,
+  "title": "Grade 3 Review & Assessment",
+  "objective": "Review the core concepts of AI and Machine Learning learned in Grade 3.",
+  "example": "Let's test what you remember about training data, computer vision, and machine learning!",
+  "programmingConcept": "Review & Assessment",
+  "conceptId": "assessment",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read each question about AI carefully.",
+    "Click on the correct answer option.",
+    "Get all 3 questions correct to pass the final assessment!"
+  ],
+  "successCriteria": [
+    "Correctly answers all assessment questions."
+  ],
+  "hints": [
+    "If you get a question wrong, try to remember the activities we played!",
+    "Recall how we trained the Cats vs Dogs AI and recommended movies."
+  ],
+  "relatedActivities": ["grade3_activity3", "grade3_activity12", "grade3_activity14"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

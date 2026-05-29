@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity10",
+  "grade": 5,
+  "activityNumber": 10,
+  "title": "Teachable Machine Simulator",
+  "objective": "Simulate training a neural network model to recognize gestures or postures using a virtual webcam interface.",
+  "example": "Training an AI to distinguish between a thumbs-up gesture and a waving hand.",
+  "programmingConcept": "Neural Network Training & Image Classification",
+  "conceptId": "ml_training",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn how deep learning models extract features from camera images",
+    "Set up two classes: 'Thumbs Up' and 'Waving Hand'",
+    "Add training frames to each class using the virtual webcam feed selector",
+    "Click 'Train Network' and monitor epoch loss and validation accuracy",
+    "Test the live model by changing the virtual feed and observing the class probability scores"
+  ],
+  "successCriteria": [
+    "Understands that deep learning models require many sample frames",
+    "Can describe how class confidence/probability is calculated",
+    "Recognizes how bias is introduced if one class has far more images than another"
+  ],
+  "hints": [
+    "Try to collect at least 5 frames for each class so the model gets a good variety.",
+    "The confidence percentage tells you how sure the model is about its prediction.",
+    "If the virtual camera feed shows something completely new, the model will still try to fit it into one of the trained classes!"
+  ],
+  "relatedActivities": ["grade5_activity9", "grade5_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

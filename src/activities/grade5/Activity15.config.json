@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity15",
+  "grade": 5,
+  "activityNumber": 15,
+  "title": "AI Fairness Explorer",
+  "objective": "Explore how biased training datasets lead to unfair AI predictions, and learn how to audit and retrain the model for fairness.",
+  "example": "An automated hiring tool that only receives resumes from male candidates, causing it to reject female resumes due to dataset bias.",
+  "programmingConcept": "Algorithmic Bias & AI Ethics",
+  "conceptId": "ai_bias",
+  "duration": "25-35 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about machine learning bias and how training data shapes model predictions",
+    "Train a 'Pet Helper AI' using a biased dataset (8 dogs, 2 cats)",
+    "Test the AI with new images of cats to see it repeatedly classify them as dogs or ignore them",
+    "Analyze the training set demographics to identify the class imbalance",
+    "Balance the dataset (5 dogs, 5 cats) and retrain the AI, verifying the correct predictions"
+  ],
+  "successCriteria": [
+    "Defines algorithmic bias as unfairness caused by flawed training data",
+    "Understands that class imbalance causes models to favor majority classes",
+    "Can balance and retrain a dataset to restore classification fairness"
+  ],
+  "hints": [
+    "If a model has never seen a cat, it cannot learn what a cat is!",
+    "Fairness is achieved by ensuring representation and balance in the training dataset.",
+    "Always check your model's accuracy on underrepresented groups before launching it."
+  ],
+  "relatedActivities": ["grade5_activity9", "grade5_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

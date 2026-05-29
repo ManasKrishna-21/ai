@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity10",
+  "grade": 8,
+  "activityNumber": 10,
+  "title": "Machine Translation",
+  "objective": "Understand sequence-to-sequence machine translation and attention layers by aligning English tokens to French translations.",
+  "example": "Aligning 'the red robot' to 'le robot rouge' where 'red' (position 2) maps to 'rouge' (position 3).",
+  "programmingConcept": "Sequence Alignment & Cross-Attention Matrices",
+  "conceptId": "machine_translation_attention",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe the English phrase: 'the red robot'",
+    "Observe the target French translation: 'le robot rouge'",
+    "Examine the 3x3 attention matrix grid connecting the word coordinates",
+    "Select the attention intersections representing: 'the' ➔ 'le', 'red' ➔ 'rouge', and 'robot' ➔ 'robot'",
+    "Submit your alignment matrix to translate the sequence"
+  ],
+  "successCriteria": [
+    "Correctly aligns: 'the' maps to 'le', 'red' maps to 'rouge', and 'robot' maps to 'robot'"
+  ],
+  "hints": [
+    "In French, adjectives like 'rouge' usually come AFTER the noun they describe ('robot rouge').",
+    "Therefore, the word 'red' (English column 2) should align with 'rouge' (French row 3)!"
+  ],
+  "relatedActivities": ["grade8_activity8", "grade8_activity20"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

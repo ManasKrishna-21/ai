@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity12",
+  "grade": 6,
+  "activityNumber": 12,
+  "title": "If/Else Statements",
+  "objective": "Implement conditional branching in Python using if/else statements and comparison operators.",
+  "example": "Using if score >= 50: to test conditions.",
+  "programmingConcept": "Conditionals",
+  "conceptId": "intro_if_else",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about comparison operators: ==, !=, >, <, >=, <=",
+    "Understand how condition checking evaluates to boolean True or False",
+    "Identify block indentation rules following the colon (:) character in Python",
+    "Write a program that takes an integer variable score = 85",
+    "Evaluate if the score is greater than or equal to 50",
+    "Print 'Pass' if true, and 'Fail' otherwise, verifying the output"
+  ],
+  "successCriteria": [
+    "Sets variable score = 85 in the script",
+    "Uses a clean if score >= 50: condition block",
+    "Outputs 'Pass' to the stdout terminal since 85 is greater than 50"
+  ],
+  "hints": [
+    "Make sure your if statement ends with a colon: if score >= 50:.",
+    "Indent the print statements underneath the if and else blocks by 4 spaces.",
+    "Do NOT capitalize if or else! Write them in lowercase."
+  ],
+  "relatedActivities": ["grade6_activity4", "grade6_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

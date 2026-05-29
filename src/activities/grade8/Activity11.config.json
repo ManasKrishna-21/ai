@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity11",
+  "grade": 8,
+  "activityNumber": 11,
+  "title": "Text Tokenization in Python",
+  "objective": "Write a Python script to tokenize a raw sentence and filter out standard grammatical stopwords.",
+  "example": "Splitting a sentence on spaces and filtering out words that are in a list of stopwords.",
+  "programmingConcept": "List Comprehensions & Word Filtering",
+  "conceptId": "python_tokenization_stopwords",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "You are given a raw sentence string: 'the robot is cleaning a desk'",
+    "A list of stopwords is provided: ['the', 'is', 'a']",
+    "Convert the sentence to lowercase, split it into a list of words using '.split()', and filter out words in the stopwords list",
+    "Print the final list of content tokens"
+  ],
+  "successCriteria": [
+    "Correctly filters stopwords and outputs: ['robot', 'cleaning', 'desk']"
+  ],
+  "hints": [
+    "To convert a string to lowercase: sentence.lower().",
+    "To split a string by spaces: sentence.split().",
+    "Use a list comprehension to filter: [w for w in words if w not in stopwords]."
+  ],
+  "relatedActivities": ["grade8_activity5", "grade8_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

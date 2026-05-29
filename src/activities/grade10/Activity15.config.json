@@ -1,0 +1,32 @@
+{
+  "id": "grade10_activity15",
+  "grade": 10,
+  "activityNumber": 15,
+  "title": "Q-Learning Grid World",
+  "objective": "Train a virtual gridworld agent to navigate a 3x3 maze using reinforcement Q-value table policy updates.",
+  "example": "An agent learns to avoid obstacles (Reward: -10) and navigate to the goal state (Reward: +100).",
+  "programmingConcept": "State-Action Q-Tables, Exploration rates (Epsilon), & temporal difference rewards",
+  "conceptId": "rl_qlearning_gridworld",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "procedure": [
+    "Open the gridworld workspace showing a 3x3 layout: Agent start, Obstacle pits, and Goal flag",
+    "Toggle 'Run Q-Learning Epochs' to start simulation steps",
+    "Watch the agent move randomly (Exploration) and then converge on optimal paths (Exploitation) as Q-table numbers update",
+    "Let the simulator complete training cycles until the agent consistently reaches the Goal state with zero pit hazards"
+  ],
+  "successCriteria": [
+    "Successfully completes training loops, updating Q-table cells to guide the agent safely to the Goal coordinate"
+  ],
+  "hints": [
+    "Click the 'Train Agent (100 Epochs)' button. The agent updates its Q-Table table cell matrix and learns the shortest path to the flag!"
+  ],
+  "relatedActivities": ["grade10_activity14", "grade10_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "grade7_activity6",
+  "grade": 7,
+  "activityNumber": 6,
+  "title": "Reading CSV Data",
+  "objective": "Learn how to import the Pandas library, load a tabular CSV dataset from a file path using pd.read_csv(), and display the rows to explore the dataset.",
+  "example": "Using df = pd.read_csv('dataset.csv') to read files.",
+  "programmingConcept": "Pandas CSV File Loading",
+  "conceptId": "pandas_csv_load",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "packagesRequired": ["pandas"],
+  "procedure": [
+    "Import the pandas library with alias name pd",
+    "Identify what comma-separated value (CSV) files look like in plain text",
+    "Use pd.read_csv('students.csv') to load the virtual student roster into a variable named df",
+    "Print the loaded DataFrame to the console using print(df)"
+  ],
+  "successCriteria": [
+    "Correctly imports pandas as pd",
+    "Uses pd.read_csv('students.csv') to open the database file",
+    "Prints the DataFrame, displaying columns 'Name', 'Age', 'Score' in stdout"
+  ],
+  "hints": [
+    "Ensure you import pandas: import pandas as pd.",
+    "Load the file: df = pd.read_csv('students.csv'). Watch quotes and parentheses!",
+    "Print the dataframe: print(df)."
+  ],
+  "relatedActivities": ["grade7_activity5", "grade7_activity7"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

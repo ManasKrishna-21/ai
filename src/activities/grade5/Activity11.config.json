@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity11",
+  "grade": 5,
+  "activityNumber": 11,
+  "title": "Algorithm Efficiency",
+  "objective": "Compare the execution steps of Linear Search versus Binary Search algorithms to understand how efficiency scales with dataset size.",
+  "example": "Finding a name in a phone book by flipping page-by-page versus splitting the book in half repeatedly.",
+  "programmingConcept": "Search Algorithms & Time Complexity",
+  "conceptId": "algorithm_complexity",
+  "duration": "25-35 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about algorithm complexity and operation counters",
+    "Find a target number in an unsorted list of 10 items using Linear Search",
+    "Count the number of comparison checks made",
+    "Sort the list and find a target number using Binary Search",
+    "Compare the steps required: notice how Binary Search is much faster for large lists"
+  ],
+  "successCriteria": [
+    "Understands that Linear Search checks items one by one",
+    "Understands that Binary Search requires a sorted list and cuts search space in half",
+    "Can count execution steps/comparisons for both search types"
+  ],
+  "hints": [
+    "In the worst case, Linear Search takes N steps for N items.",
+    "Binary Search takes log2(N) steps. For 1000 items, that's only 10 steps!",
+    "Binary Search CANNOT work if the list is not sorted."
+  ],
+  "relatedActivities": ["grade5_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

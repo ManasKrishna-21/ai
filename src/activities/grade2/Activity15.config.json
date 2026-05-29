@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity15",
+  "grade": 2,
+  "activityNumber": 15,
+  "title": "Fix the Factory",
+  "objective": "Identify and correct sequencing errors (debugging).",
+  "example": "You can't paint the car before you build the body! Reorder the steps.",
+  "programmingConcept": "Debugging",
+  "conceptId": "debugging",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the car factory assembly line.",
+    "The steps are out of order, so the car is broken.",
+    "Drag the blocks to reorder them logically.",
+    "Click 'Run Conveyor' to test if the car builds correctly."
+  ],
+  "successCriteria": [
+    "Successfully reorders assembly instructions to produce a logical outcome."
+  ],
+  "hints": [
+    "Think about how a real car is built. What needs to go down first?",
+    "You need a chassis (base) before you can attach wheels!"
+  ],
+  "relatedActivities": ["grade2_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

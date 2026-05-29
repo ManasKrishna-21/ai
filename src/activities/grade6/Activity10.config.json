@@ -1,0 +1,40 @@
+{
+  "id": "grade6_activity10",
+  "grade": 6,
+  "activityNumber": 10,
+  "title": "String Operations",
+  "objective": "Manipulate strings in Python using concatenation (+), replication (*), length queries (len()), and indexing.",
+  "example": "Multiplying strings like 'Go! ' * 3 to replicate them.",
+  "programmingConcept": "String Manipulation",
+  "conceptId": "intro_strings",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn standard Python string properties: concatenation and replication",
+    "Trace character extraction using 0-indexed indices (e.g. word[0])",
+    "Identify string length operations using the built-in len() function",
+    "Write a program that takes a text variable word = 'Python'",
+    "Calculate the length of the string and multiply the string by 3",
+    "Print the length and print the replicated string on consecutive lines"
+  ],
+  "successCriteria": [
+    "Sets word = 'Python' in script",
+    "Calculates and prints the length (6)",
+    "Calculates and prints the replicated string ('PythonPythonPython')",
+    "Verify stdout matches requested patterns"
+  ],
+  "hints": [
+    "Define the word at the top: word = 'Python'.",
+    "To get string length, pass it to len(): print(len(word)).",
+    "To replicate the string three times, multiply it by 3: print(word * 3)."
+  ],
+  "relatedActivities": ["grade6_activity8", "grade6_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

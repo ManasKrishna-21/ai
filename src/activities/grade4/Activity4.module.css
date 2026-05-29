@@ -1,0 +1,214 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: center;
+}
+
+.workspace {
+  background: var(--bg-secondary);
+  padding: 2.5rem;
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 800px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 2rem;
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 768px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+.toolbox {
+  background: white;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.toolboxTitle {
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.flowchartNode {
+  padding: 0.8rem 1.2rem;
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  text-align: center;
+  cursor: grab;
+  user-select: none;
+  border: 2px solid var(--border-color);
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.flowchartNode:active {
+  cursor: grabbing;
+}
+
+/* Shapes based on standard Flowcharting symbols */
+.shapeStartEnd {
+  border-radius: var(--radius-full); /* Oval */
+  background: #def7ec;
+  border-color: #31c48d;
+  color: #03543f;
+}
+
+.shapeProcess {
+  border-radius: var(--radius-md); /* Rectangle */
+  background: #e1effe;
+  border-color: #3f83f8;
+  color: #1e429f;
+}
+
+.shapeDecision {
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); /* Diamond */
+  background: #fdf6b2;
+  border-color: #c27803;
+  color: #723b13;
+  width: 140px;
+  height: 90px;
+  padding: 0 1.5rem;
+  margin: 0 auto;
+}
+
+.canvas {
+  background: white;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  min-height: 400px;
+  justify-content: space-around;
+}
+
+.canvasSlot {
+  width: 100%;
+  max-width: 250px;
+  min-height: 80px;
+  border: 2px dashed var(--border-color);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  background: var(--bg-secondary);
+}
+
+.canvasSlot.dragOver {
+  background: rgba(99, 102, 241, 0.08);
+  border-color: var(--accent-primary);
+}
+
+.arrow {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+  grid-column: 1 / -1;
+  justify-content: center;
+}
+
+.btn {
+  padding: 1rem 2.5rem;
+  border-radius: var(--radius-full);
+  font-family: 'Outfit', sans-serif;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btnVerify {
+  background: var(--accent-success);
+  color: white;
+}
+
+.btnVerify:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.btnReset {
+  background: transparent;
+  border: 2px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.feedback {
+  text-align: center;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  font-weight: bold;
+  animation: slideUp 0.3s ease;
+  grid-column: 1 / -1;
+}
+
+.feedback.success {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--accent-success);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.feedback.error {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--accent-danger);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  animation: shake 0.4s ease;
+}
+
+.celebration {
+  text-align: center;
+  animation: popIn 0.5s ease;
+  padding: 2rem;
+  grid-column: 1 / -1;
+}
+
+.celebration h2 {
+  color: var(--accent-success);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(10px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}

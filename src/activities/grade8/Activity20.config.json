@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity20",
+  "grade": 8,
+  "activityNumber": 20,
+  "title": "The Attention Mechanism",
+  "objective": "Explore how the Attention mechanism dynamically prioritizes context words in deep NLP networks to capture word semantics.",
+  "example": "Linking the ambiguous word 'bank' to 'river' (nature context) or 'money' (finance context) based on proximity weights.",
+  "programmingConcept": "Context Vectors & Proximity Attention Weights",
+  "conceptId": "attention_mechanism_unplugged",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the query sentence: 'the bank of the river is muddy'",
+    "Observe the target word: 'bank'",
+    "Assess the surrounding context tokens and their attention weight links",
+    "Identify which context words get assigned higher attention weights to clarify the meaning of 'bank'",
+    "Select the correct contextual definition of 'bank' based on the dominant attention weights"
+  ],
+  "successCriteria": [
+    "Correctly selects 'river' and 'muddy' as the high-attention context keys and maps 'bank' to a river edge"
+  ],
+  "hints": [
+    "The word 'bank' is ambiguous. In this sentence, it is surrounded by 'river' and 'muddy'.",
+    "Therefore, the attention weights connecting 'bank' to 'river' should be high, telling us it refers to land by water rather than a financial institution!"
+  ],
+  "relatedActivities": ["grade8_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

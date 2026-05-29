@@ -1,0 +1,41 @@
+{
+  "id": "grade5_activity2",
+  "grade": 5,
+  "activityNumber": 2,
+  "title": "Rule-Based System",
+  "objective": "Create IF-THEN rules for a diagnostic expert system and test them against different symptoms to understand how expert systems work.",
+  "example": "A doctor's diagnostic system: IF fever AND cough THEN possibly flu",
+  "programmingConcept": "Expert Systems",
+  "conceptId": "expert_systems",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": ["Paper", "Markers", "Symptom cards"],
+  "procedure": [
+    "Learn what an expert system is and how it uses rules",
+    "Create IF-THEN rules connecting symptoms to diagnoses",
+    "Add conditions using AND/OR operators",
+    "Test rules by selecting different symptom combinations",
+    "Observe which diagnosis the system produces",
+    "Discuss how expert systems are used in real-world AI"
+  ],
+  "successCriteria": [
+    "Can create at least 4 IF-THEN rules",
+    "Understands AND/OR logic in conditions",
+    "Can test rules against symptom sets",
+    "Recognizes expert systems as a type of AI"
+  ],
+  "hints": [
+    "Think about what symptoms go together for each illness",
+    "Use AND when ALL conditions must be true",
+    "Use OR when ANY condition can be true",
+    "Real expert systems can have hundreds of rules!"
+  ],
+  "relatedActivities": ["grade5_activity1", "grade5_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

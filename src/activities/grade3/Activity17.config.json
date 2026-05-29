@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity17",
+  "grade": 3,
+  "activityNumber": 17,
+  "title": "Trend Predictor (Regression)",
+  "objective": "Understand how AI uses historical patterns to predict future numbers.",
+  "example": "If a plant grows 2 cm every day, the AI can predict it will grow 14 cm in one week!",
+  "programmingConcept": "Prediction & Regression",
+  "conceptId": "regression",
+  "duration": "20-25 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the sequence of numbers on the trend graph.",
+    "Calculate the pattern of increase or decrease.",
+    "Input or select the predicted next value to complete the trend line.",
+    "Solve all rounds to complete the training."
+  ],
+  "successCriteria": [
+    "Correctly predicts the next value in a linear numerical regression sequence."
+  ],
+  "hints": [
+    "Look at how much the value increases between each step.",
+    "If the sequence is 3, 6, 9, 12, each step adds 3!"
+  ],
+  "relatedActivities": ["grade3_activity7"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity6",
+  "grade": 8,
+  "activityNumber": 6,
+  "title": "Sentiment Analysis",
+  "objective": "Understand lexicon-based sentiment classification by assigning weights to words and computing final polarity scores for user feedback.",
+  "example": "'The camera is great (+2) but the battery is bad (-2).' Final Sentiment = 0 (Neutral).",
+  "programmingConcept": "Lexicon Polarity & Classification Thresholds",
+  "conceptId": "sentiment_analysis_basics",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Review a test set of user product reviews",
+    "Identify polarity words like 'love' (+2), 'good' (+1), 'slow' (-1), and 'broken' (-2)",
+    "Calculate the total sentiment score for three specific feedback sentences",
+    "Categorize each sentence as Positive, Negative, or Neutral based on its score",
+    "Submit your calculations to test the lexicon classifier model"
+  ],
+  "successCriteria": [
+    "Correctly classifies all three product reviews: Review 1 = Positive, Review 2 = Negative, Review 3 = Neutral"
+  ],
+  "hints": [
+    "Review 1: 'I love (+2) this fast (+1) tablet!' Total = +3 (Positive).",
+    "Review 3: 'The keyboard is good (+1) but the mouse is slow (-1).' Total = 0 (Neutral)."
+  ],
+  "relatedActivities": ["grade8_activity5", "grade8_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

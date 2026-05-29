@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity2",
+  "grade": 7,
+  "activityNumber": 2,
+  "title": "Training Data Importance",
+  "objective": "Understand how the quality, size, and balance of training datasets directly impact the accuracy and performance of a machine learning classifier.",
+  "example": "Simulating fruit sorting accuracy with a 2-sample training set vs a 20-sample training set.",
+  "programmingConcept": "Training Datasets & Classifier Accuracy",
+  "conceptId": "training_data_importance",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Train a classifier by dropping item cards into Apple or Orange category columns",
+    "Stage 1: Train on a tiny dataset (1 Apple, 1 Orange) and run a test test (observe errors)",
+    "Stage 2: Train on a larger, balanced dataset (6 Apples, 6 Oranges) and run a test (observe high accuracy)",
+    "Stage 3: Train on an imbalanced dataset (9 Apples, 1 Orange) and run a test (observe bias towards predicting Apple)",
+    "Observe and note how size and balance are crucial features of training data"
+  ],
+  "successCriteria": [
+    "Completes all three dataset training configurations",
+    "Understands the concept of imbalanced datasets and class representation"
+  ],
+  "hints": [
+    "In Stage 3, since the classifier mostly saw apples, it will assume unknown items or even oranges are apples!",
+    "Balanced datasets ensure the machine learning classifier learns the unique characteristics of both classes equally."
+  ],
+  "relatedActivities": ["grade7_activity1", "grade7_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

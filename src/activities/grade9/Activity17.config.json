@@ -1,0 +1,33 @@
+{
+  "id": "grade9_activity17",
+  "grade": 9,
+  "activityNumber": 17,
+  "title": "Real-time Filtering",
+  "objective": "Apply linear convolution filters (Blur, Sharpen, Edge Detect) on a real-time webcam video stream matrix.",
+  "example": "Applying a Sobel Edge Detect kernel to see the outlines of objects in front of the camera.",
+  "programmingConcept": "Convolution Kernels & Spatial Image Filtering",
+  "conceptId": "image_spatial_kernels",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Activate the webcam view panel",
+    "Select the target convolution kernel filter option (Sobel Edge, Sharpen, Blur)",
+    "Observe the resulting spatial change in pixel neighborhood values on the canvas",
+    "Toggle the edge strength slider to highlight contours and verify detection"
+  ],
+  "successCriteria": [
+    "Toggles and verifies the edge detector filter state with an active video render"
+  ],
+  "hints": [
+    "Applying Sobel Edge filter highlights regions with sudden brightness differences (sharp transitions) in neon green or white!"
+  ],
+  "relatedActivities": ["grade9_activity14", "grade9_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

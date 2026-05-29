@@ -1,0 +1,37 @@
+{
+  "id": "grade1_activity2",
+  "grade": 1,
+  "activityNumber": 2,
+  "title": "Understanding Scratch Jr",
+  "objective": "Learn how sequences of commands control characters in Scratch Jr by building a simple path.",
+  "example": "Giving directions to a friend: walk straight, turn right, jump over the puddle.",
+  "programmingConcept": "Sequencing",
+  "conceptId": "sequencing",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe the grid showing the starting position and the target destination.",
+    "Look at the available command blocks (Right, Down, Jump).",
+    "Drag the blocks into the program sequence in the correct order to reach the target.",
+    "Click 'Run' to see the character execute your sequence.",
+    "If the character doesn't reach the target, adjust your sequence and try again."
+  ],
+  "successCriteria": [
+    "Creates a sequence of blocks that successfully navigates the character to the target.",
+    "Understands that blocks are executed in order from left to right."
+  ],
+  "hints": [
+    "Count how many squares to the right you need to go.",
+    "Count how many squares down you need to go.",
+    "Did you put the 'Down' block before or after the 'Right' block?"
+  ],
+  "relatedActivities": ["grade1_activity1", "grade1_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

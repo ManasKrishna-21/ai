@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity20",
+  "grade": 6,
+  "activityNumber": 20,
+  "title": "Selecting Columns & Rows",
+  "objective": "Select specific column Series or filter row subsets from a Pandas DataFrame using indexing syntax.",
+  "example": "Using df['Age'] to fetch a single column series.",
+  "programmingConcept": "Pandas Indexing & Selection",
+  "conceptId": "pandas_indexing",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "packagesRequired": ["pandas"],
+  "procedure": [
+    "Learn indexing notation used to request column slices from a DataFrame",
+    "Identify difference between single column selection df['Column'] vs multi-column df[['Col1', 'Col2']]",
+    "Understand row retrieval techniques using index references",
+    "Write a program that takes the student registry DataFrame df",
+    "Select the 'Name' column series specifically from df",
+    "Print the selected 'Name' column to stdout and verify the results"
+  ],
+  "successCriteria": [
+    "Retrieves the 'Name' column series from df using df['Name']",
+    "Prints the retrieved Series to stdout",
+    "Outputs 'Alice', 'Bob', 'Charlie' in the Name series structure"
+  ],
+  "hints": [
+    "To select a column from a DataFrame named df, use square brackets: name_col = df['Name'].",
+    "Ensure you write the column name exactly as defined (with a capital N: 'Name').",
+    "Print the column: print(name_col)."
+  ],
+  "relatedActivities": ["grade6_activity19", "grade6_activity21"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

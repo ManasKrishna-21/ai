@@ -1,0 +1,33 @@
+{
+  "id": "grade9_activity19",
+  "grade": 9,
+  "activityNumber": 19,
+  "title": "Motion Isolation",
+  "objective": "Design an absolute difference change detector that compares consecutive webcam video frames to isolate and highlight movement.",
+  "example": "Subtracting frame A from frame B to spot where a person is moving in a security video stream.",
+  "programmingConcept": "Frame Subtraction & Pixel Delta Triggers",
+  "conceptId": "image_motion_subtraction",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Open the webcam stream change visualizer",
+    "Toggle 'Frame Subtraction' mode on",
+    "Wave your hands or move the simulated shape to create dynamic pixel differences",
+    "Verify that only the moving edges are rendered in bright neon blue"
+  ],
+  "successCriteria": [
+    "Successfully engages Frame Subtraction mode and detects pixel delta variance above threshold criteria"
+  ],
+  "hints": [
+    "Hold completely still to watch the canvas go dark. Any movement triggers pixel differences, painting moving objects in bright blue outlines!"
+  ],
+  "relatedActivities": ["grade9_activity15", "grade9_activity17"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

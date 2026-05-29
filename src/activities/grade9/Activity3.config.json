@@ -1,0 +1,34 @@
+{
+  "id": "grade9_activity3",
+  "grade": 9,
+  "activityNumber": 3,
+  "title": "Anomaly Detection",
+  "objective": "Design an outlier detection filter by adjusting upper and lower boundary thresholds to flag spikes in industrial motor temperatures.",
+  "example": "Setting the threshold to 85°C to trigger an alert if a motor overheats.",
+  "programmingConcept": "Threshold Boundary Verification & Outlier Filtering",
+  "conceptId": "iot_anomaly_boundaries",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Observe the motor temperature stream on the dashboard plotter",
+    "Slide the 'Upper Alarm Limit' slider down to set an appropriate cutoff threshold (around 80°C to 85°C)",
+    "Trigger an engine 'Failure Burst' to inject temperature spikes into the stream",
+    "Confirm the anomaly detection model successfully catches and highlights the overheating spikes in red"
+  ],
+  "successCriteria": [
+    "Correctly sets the Upper Alarm Limit between 75°C and 90°C and successfully captures a motor temperature anomaly"
+  ],
+  "hints": [
+    "If your alarm threshold is set too high (e.g. 100°C), the spikes will pass through undetected.",
+    "If your alarm threshold is too low (e.g. 30°C), normal operations will trigger false alarms constantly!"
+  ],
+  "relatedActivities": ["grade9_activity2", "grade9_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "grade1_activity18",
+  "grade": 1,
+  "activityNumber": 18,
+  "title": "Sound Board",
+  "objective": "Understand events and triggers by creating a reaction when a button is clicked.",
+  "example": "WHEN the green button is clicked, THEN play a jumping sound.",
+  "programmingConcept": "Events & Triggers",
+  "conceptId": "events",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the sound board with different buttons.",
+    "Click the buttons to trigger different sounds and animations.",
+    "Try clicking them in a sequence to make a simple beat.",
+    "Match the sequence played by the computer to complete the activity."
+  ],
+  "successCriteria": [
+    "Understands that their action (a click event) triggers a specific output."
+  ],
+  "hints": [
+    "Listen carefully and watch the colors light up."
+  ],
+  "relatedActivities": ["grade1_activity3"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

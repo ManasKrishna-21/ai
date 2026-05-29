@@ -1,0 +1,308 @@
+/* ============================================
+   GradeContainer Styles
+   ============================================ */
+
+/* ---------- Empty / Loading States ---------- */
+
+.grade-container__empty,
+.grade-container__coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-secondary);
+  gap: 1rem;
+}
+
+.grade-container__empty h2,
+.grade-container__coming-soon h3 {
+  color: var(--text-primary);
+  font-family: 'Outfit', sans-serif;
+}
+
+.grade-container__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+  gap: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.grade-container__spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--accent-primary);
+  border-radius: 50%;
+  animation: gc-spin 0.7s linear infinite;
+}
+
+@keyframes gc-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- Grade Hero ---------- */
+
+.grade-hero {
+  position: relative;
+  padding: 2rem 2.25rem;
+  border-radius: var(--radius-xl, 16px);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.grade-hero__content {
+  position: relative;
+  z-index: 1;
+}
+
+.grade-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-full, 9999px);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.grade-hero__title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 0.5rem;
+}
+
+.grade-hero__desc {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  max-width: 600px;
+  margin: 0 0 1.25rem;
+}
+
+.grade-hero__stats {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.grade-hero__stat {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.grade-hero__level {
+  padding: 0.2rem 0.6rem;
+  background: rgba(99, 102, 241, 0.1);
+  border-radius: var(--radius-sm, 6px);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.grade-hero__progress {
+  height: 6px;
+  background: var(--bg-primary);
+  border-radius: 3px;
+  overflow: hidden;
+  max-width: 400px;
+}
+
+.grade-hero__progress-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.grade-hero__glow {
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  opacity: 0.06;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* ---------- Module Section ---------- */
+
+.grade-module {
+  margin-bottom: 2rem;
+}
+
+.grade-module__title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 0.35rem;
+}
+
+.grade-module__desc {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  margin: 0 0 1.25rem;
+}
+
+/* ---------- Activity Cards Grid ---------- */
+
+.grade-activities-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .grade-activities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .grade-activities-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Activity Card ---------- */
+
+.activity-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg, 12px);
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  color: var(--text-primary);
+}
+
+.activity-card:hover {
+  border-color: var(--grade-accent, var(--accent-primary));
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.activity-card--completed {
+  border-color: rgba(16, 185, 129, 0.3);
+  background: rgba(16, 185, 129, 0.04);
+}
+
+.activity-card__number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md, 8px);
+  color: white;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.activity-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.activity-card__title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  margin: 0 0 0.4rem;
+  line-height: 1.35;
+}
+
+.activity-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.activity-card__concept,
+.activity-card__duration {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.activity-card__tags {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.activity-card__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--radius-sm, 6px);
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  text-transform: capitalize;
+}
+
+.activity-card__tag--unplugged {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--accent-warning, #f59e0b);
+}
+
+.activity-card__tag--computer {
+  background: rgba(14, 165, 233, 0.1);
+  color: var(--accent-info, #0ea5e9);
+}
+
+.activity-card__arrow {
+  display: flex;
+  align-items: center;
+  color: var(--text-secondary);
+  opacity: 0.4;
+  flex-shrink: 0;
+  margin-top: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.activity-card:hover .activity-card__arrow {
+  opacity: 1;
+  color: var(--grade-accent, var(--accent-primary));
+  transform: translateX(3px);
+}
+
+.activity-card__check {
+  color: var(--accent-success, #10b981);
+  opacity: 1 !important;
+}

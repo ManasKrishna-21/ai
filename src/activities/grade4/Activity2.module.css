@@ -1,0 +1,206 @@
+.container {
+  padding: 24px;
+  background-color: #faf5ff;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  color: #44337a;
+  margin: 0 0 8px 0;
+}
+
+.levelIndicator {
+  display: inline-block;
+  background: #d6bcfa;
+  color: #44337a;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.mainLayout {
+  display: flex;
+  gap: 32px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.gameArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  grid-template-rows: repeat(5, 60px);
+  gap: 4px;
+  background-color: #e9d8fd;
+  padding: 8px;
+  border-radius: 12px;
+  border: 4px solid #b794f4;
+}
+
+.cell {
+  background-color: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.robot {
+  transition: transform 0.3s, all 0.3s ease;
+}
+
+.target {
+  animation: pulse 1.5s infinite;
+}
+
+.obstacle {
+  font-size: 32px;
+}
+
+.statusArea {
+  height: 40px;
+  margin-top: 16px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.success { color: #38a169; animation: bounce 0.5s; }
+.fail { color: #e53e3e; }
+.running { color: #3182ce; }
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.controls button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: opacity 0.2s;
+}
+
+.controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.runBtn { background-color: #48bb78; color: white; }
+.resetBtn { background-color: #a0aec0; color: white; }
+.nextBtn { background-color: #805ad5; color: white; }
+
+.instructionArea {
+  width: 300px;
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.instructionArea h3 {
+  color: #44337a;
+  margin-top: 0;
+  border-bottom: 2px solid #e9d8fd;
+  padding-bottom: 8px;
+}
+
+.commandBtns {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.commandBtns button {
+  background-color: #ebf4ff;
+  border: 1px solid #bee3f8;
+  color: #2b6cb0;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s;
+}
+
+.commandBtns button:hover:not(:disabled) {
+  background-color: #bee3f8;
+}
+
+.programList {
+  min-height: 200px;
+  background: #f7fafc;
+  border: 2px dashed #cbd5e0;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.emptyProgram {
+  color: #a0aec0;
+  text-align: center;
+  margin: auto;
+}
+
+.programItem {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.programItem:hover {
+  background: #fed7d7;
+  border-color: #feb2b2;
+}
+
+.removeIcon {
+  color: #e53e3e;
+  font-size: 0.8rem;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@media (max-width: 768px) {
+  .mainLayout {
+    flex-direction: column;
+  }
+  .instructionArea {
+    width: 100%;
+  }
+}

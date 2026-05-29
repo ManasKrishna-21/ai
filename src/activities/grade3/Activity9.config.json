@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity9",
+  "grade": 3,
+  "activityNumber": 9,
+  "title": "Game AI: Tic-Tac-Toe",
+  "objective": "Play against an AI to understand how computers use rules and strategy to play games.",
+  "example": "If the AI sees you have two X's in a row, its rule says: 'Block the player!'",
+  "programmingConcept": "Game AI & Strategy",
+  "conceptId": "game_ai",
+  "duration": "25-30 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "You are X, the AI is O.",
+    "Click a square to place your X.",
+    "Watch the AI use its logic rules to make a move.",
+    "Try to get 3 in a row, or force a draw!"
+  ],
+  "successCriteria": [
+    "Successfully completes a game against the AI, demonstrating an understanding of adversarial logic."
+  ],
+  "hints": [
+    "The AI isn't magic, it just follows rules. Try to trap it by setting up two ways to win!",
+    "The center square is usually a strong first move."
+  ],
+  "relatedActivities": ["grade2_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

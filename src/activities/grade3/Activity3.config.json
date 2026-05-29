@@ -1,0 +1,35 @@
+{
+  "id": "grade3_activity3",
+  "grade": 3,
+  "activityNumber": 3,
+  "title": "Training Data: Cats vs Dogs",
+  "objective": "Understand that AI learns from examples called training data.",
+  "example": "To teach an AI to recognize a cat, you have to show it many pictures of cats.",
+  "programmingConcept": "Training Data",
+  "conceptId": "training_data",
+  "duration": "20-25 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the images appearing on the screen.",
+    "Sort them into the 'Cat Data' box or 'Dog Data' box.",
+    "Watch the AI's accuracy meter go up as you provide more correct data.",
+    "Train the AI to 100% to win!"
+  ],
+  "successCriteria": [
+    "Successfully sorts a dataset of images into correct categories.",
+    "Understands the relationship between dataset size/accuracy and AI performance."
+  ],
+  "hints": [
+    "The AI needs good examples. Don't put a dog in the cat box, or the AI will get confused!",
+    "More data = smarter AI."
+  ],
+  "relatedActivities": ["grade3_activity2", "grade3_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

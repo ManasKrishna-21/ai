@@ -1,0 +1,35 @@
+{
+  "id": "grade1_activity11",
+  "grade": 1,
+  "activityNumber": 11,
+  "title": "Sorting Hat",
+  "objective": "Learn how to classify and sort data by grouping items with similar features.",
+  "example": "Putting all the red blocks in one box and blue blocks in another.",
+  "programmingConcept": "Classification & Sorting",
+  "conceptId": "classification",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the items scattered in the middle.",
+    "Read the labels on the sorting bins.",
+    "Drag each item into the correct bin based on its type or color.",
+    "Sort all items correctly to win the round!"
+  ],
+  "successCriteria": [
+    "Successfully categorizes items by their defining features.",
+    "Completes the sorting challenge without errors."
+  ],
+  "hints": [
+    "Is it an animal or food?",
+    "Does it belong in the water or on land?"
+  ],
+  "relatedActivities": ["grade1_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

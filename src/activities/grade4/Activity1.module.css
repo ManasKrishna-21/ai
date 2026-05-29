@@ -1,0 +1,182 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  background-color: #f0f7ff;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  color: #1a365d;
+  margin: 0 0 8px 0;
+}
+
+.objective {
+  color: #4a5568;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.progress {
+  display: inline-block;
+  background-color: #ebf4ff;
+  color: #3182ce;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-weight: bold;
+}
+
+.puzzleCard {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 600px;
+}
+
+.puzzleCard h2 {
+  color: #2b6cb0;
+  margin-top: 0;
+}
+
+.description {
+  font-size: 1.2rem;
+  color: #2d3748;
+  background-color: #edf2f7;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  border-left: 4px solid #3182ce;
+}
+
+.truthTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.truthTable th {
+  background-color: #f7fafc;
+  color: #4a5568;
+  text-align: left;
+  padding: 12px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.truthTable td {
+  padding: 12px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.trueCell {
+  color: #38a169;
+  font-weight: 500;
+}
+
+.falseCell {
+  color: #e53e3e;
+  font-weight: 500;
+}
+
+.toggleButton {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s;
+  font-size: 1rem;
+}
+
+.btnTrue {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.btnFalse {
+  background-color: #fed7d7;
+  color: #742a2a;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.checkButton {
+  background-color: #3182ce;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.checkButton:hover {
+  background-color: #2b6cb0;
+}
+
+.feedback {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 500;
+  animation: slideDown 0.3s ease-out;
+}
+
+.correct {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.incorrect {
+  background-color: #fed7d7;
+  color: #742a2a;
+  animation: shake 0.4s;
+}
+
+.nextButton {
+  margin-top: 12px;
+  background-color: #22543d;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+@media (max-width: 600px) {
+  .puzzleCard {
+    padding: 16px;
+  }
+  .truthTable th, .truthTable td {
+    padding: 8px;
+  }
+}

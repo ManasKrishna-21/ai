@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity14",
+  "grade": 2,
+  "activityNumber": 14,
+  "title": "Keyboard Shortcuts",
+  "objective": "Understand how physical inputs (key presses) trigger digital events.",
+  "example": "WHEN the 'W' key is pressed, THEN move the character UP.",
+  "programmingConcept": "Events & Inputs",
+  "conceptId": "events",
+  "duration": "10-15 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the action requested by the game (e.g., Move Up).",
+    "Identify which keyboard key is typically mapped to that action.",
+    "Drag a line from the Action to the correct Key.",
+    "Map all 4 directions correctly to pass."
+  ],
+  "successCriteria": [
+    "Correctly matches input keys (WASD/Arrows) to their corresponding directional outputs."
+  ],
+  "hints": [
+    "W, A, S, and D form an invisible directional pad on your keyboard.",
+    "W is at the top, S is at the bottom!"
+  ],
+  "relatedActivities": ["grade1_activity18"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

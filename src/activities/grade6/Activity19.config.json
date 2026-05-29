@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity19",
+  "grade": 6,
+  "activityNumber": 19,
+  "title": "Series & DataFrames",
+  "objective": "Distinguish between Pandas Series (1D) and DataFrames (2D), and learn how to construct a DataFrame from a Python dictionary.",
+  "example": "Using pd.DataFrame(data) to convert dictionaries into table grids.",
+  "programmingConcept": "Pandas Data Structures",
+  "conceptId": "pandas_structures",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "packagesRequired": ["pandas"],
+  "procedure": [
+    "Learn about 1D Pandas Series (labeled lists) and 2D DataFrames (data tables)",
+    "Understand how key-value dictionaries map column titles to row sequences",
+    "Identify methods to initialize DataFrames from structured dictionaries",
+    "Write a program that defines a dictionary mapping names to scores",
+    "Construct a Pandas DataFrame named df using pd.DataFrame(data)",
+    "Print the constructed DataFrame to stdout and examine the formatted grid"
+  ],
+  "successCriteria": [
+    "Defines the correct key-value data dictionary",
+    "Creates a DataFrame using pd.DataFrame(data)",
+    "Prints the DataFrame, yielding column headers and values in stdout"
+  ],
+  "hints": [
+    "Create the dictionary: data = {'Name': ['Alice', 'Bob'], 'Score': [85, 90]}.",
+    "Construct the DataFrame: df = pd.DataFrame(data). Double-check the capitalization of DataFrame!",
+    "Print it: print(df)."
+  ],
+  "relatedActivities": ["grade6_activity18", "grade6_activity20"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

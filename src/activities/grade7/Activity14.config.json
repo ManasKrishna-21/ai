@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity14",
+  "grade": 7,
+  "activityNumber": 14,
+  "title": "Feature Engineering",
+  "objective": "Understand how to construct new descriptive attributes (features) from raw data columns to improve machine learning predictive capabilities.",
+  "example": "Calculating price per square foot (Price / Size) or combining Date fields into a single Age feature.",
+  "programmingConcept": "Feature Extraction & Transformation",
+  "conceptId": "feature_engineering",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Load raw student grades dataset containing 'PointsObtained' and 'PointsPossible'",
+    "Add a new computed feature 'PercentageScore' by dividing Obtained / Possible and multiplying by 100",
+    "Identify which feature is more generalizable for comparing student performance across tests of different sizes",
+    "Match raw inputs to their engineered results in the matching matrix",
+    "Verify solutions to complete the feature engineering basics"
+  ],
+  "successCriteria": [
+    "Successfully maps engineered features to their mathematical formulas",
+    "Correctly identifies why engineered features help models scale better than raw inputs"
+  ],
+  "hints": [
+    "A raw score of 18/20 is hard for a model to compare to 45/50 directly.",
+    "Converting both to percentages (90.0% and 90.0%) provides a standardized, normalized feature!"
+  ],
+  "relatedActivities": ["grade7_activity7", "grade7_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

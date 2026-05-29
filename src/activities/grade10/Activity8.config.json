@@ -1,0 +1,32 @@
+{
+  "id": "grade10_activity8",
+  "grade": 10,
+  "activityNumber": 8,
+  "title": "Image Generator Simulator",
+  "objective": "Simulate adversarial training loops by tuning the Generator output (reducing image noise) until the Discriminator scores it as highly realistic.",
+  "example": "Driving image noise parameters from 100% (raw static) down to under 5% to synthesize a clear cat face.",
+  "programmingConcept": "Latent Vectors, Noise Reduction, & GAN Loss Balance",
+  "conceptId": "genai_image_generation",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "procedure": [
+    "Observe the raw pixel noise container (Static Noise)",
+    "Adjust the 'Noise Level' slider downward to filter and structure pixel arrays",
+    "Watch the Discriminator validation score increase as the picture clears up",
+    "Bring the Noise Level under 5% (rendering a clear item) to verify model accuracy"
+  ],
+  "successCriteria": [
+    "Successfully drives the noise level parameter under 5%, raising the Discriminator rating above 95%"
+  ],
+  "hints": [
+    "Slide the 'Noise Level' indicator down to 0% to completely filter raw random noise and synthesize a clear shape!"
+  ],
+  "relatedActivities": ["grade10_activity7", "grade10_activity19"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

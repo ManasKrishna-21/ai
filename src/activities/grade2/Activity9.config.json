@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity9",
+  "grade": 2,
+  "activityNumber": 9,
+  "title": "Drawing with Code",
+  "objective": "Understand that functions are blocks of reusable code.",
+  "example": "Combine 'Draw Line' and 'Turn' into a 'Draw Square' function.",
+  "programmingConcept": "Functions & Procedures",
+  "conceptId": "functions",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the 'Draw Square' function definition block.",
+    "Fill the function block with the correct basic commands.",
+    "Use your newly created 'Draw Square' function block to draw a house.",
+    "Click 'Run' to execute your code."
+  ],
+  "successCriteria": [
+    "Successfully builds a function and then calls it to create a complex shape."
+  ],
+  "hints": [
+    "A square has 4 sides and 4 corners.",
+    "You can use a Loop inside your Function to save space!"
+  ],
+  "relatedActivities": ["grade1_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

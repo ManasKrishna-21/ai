@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity11",
+  "grade": 2,
+  "activityNumber": 11,
+  "title": "Sprite Animation",
+  "objective": "Use loops and sequencing to create a continuous animation.",
+  "example": "Order the frames 1, 2, 3, 4, then put them in a repeat loop to make a character run forever.",
+  "programmingConcept": "Sequencing & Loops",
+  "conceptId": "loops",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Drag the animation frames into the correct sequential order.",
+    "Place the entire sequence inside the Repeat Loop block.",
+    "Set the loop to repeat multiple times.",
+    "Click 'Play Animation' to watch your character move!"
+  ],
+  "successCriteria": [
+    "Successfully orders frames and applies a loop to generate a fluid animation."
+  ],
+  "hints": [
+    "Think of a flipbook. Which picture comes first, second, and third?",
+    "If it looks jerky, check the order of your frames!"
+  ],
+  "relatedActivities": ["grade2_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

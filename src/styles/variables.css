@@ -1,0 +1,270 @@
+/* ============================================================================
+   WeGuide AI — Design Tokens & CSS Custom Properties
+   ============================================================================
+   Central source-of-truth for every visual token in the application.
+   Organized into logical groups so that any component can reference a
+   consistent, themeable value rather than a hard-coded one.
+
+   Theme switching is handled by swapping the `data-theme` attribute on
+   <html>. The default (no attribute) is the **dark** theme.
+   ========================================================================= */
+
+/* ---------------------------------------------------------------------------
+   1. DEFAULT THEME — DARK
+   ---------------------------------------------------------------------------
+   Rich dark-blue palette inspired by deep-space UI. Every surface colour
+   graduates from the darkest canvas (#0a0e1a) up to elevated cards (#334155).
+   --------------------------------------------------------------------------- */
+:root {
+  /* — 1a. Surface / Background Colours ----------------------------------- */
+  --bg-primary:       #0f172a;   /* Main canvas                             */
+  --bg-secondary:     #1e293b;   /* Elevated surfaces, sidebars             */
+  --bg-tertiary:      #334155;   /* Cards, wells, subtle containers         */
+  --bg-elevated:      #475569;   /* Tooltips, popovers                      */
+  --bg-canvas:        #0a0e1a;   /* Deepest layer behind everything         */
+
+  /* — 1b. Text Colours --------------------------------------------------- */
+  --text-primary:     #f1f5f9;   /* High-emphasis body copy                 */
+  --text-secondary:   #94a3b8;   /* Medium-emphasis labels, captions        */
+  --text-tertiary:    #64748b;   /* Low-emphasis placeholders, hints        */
+  --text-inverse:     #0f172a;   /* Text on light / accent backgrounds      */
+  --text-on-accent:   #ffffff;   /* Text on any accent-coloured surface     */
+
+  /* — 1c. Border Colours ------------------------------------------------- */
+  --border-primary:   #334155;   /* Default borders                         */
+  --border-secondary: #1e293b;   /* Subtle dividers                         */
+  --border-accent:    rgba(99, 102, 241, 0.40);  /* Accent-tinted borders   */
+
+  /* — 1d. Glassmorphism -------------------------------------------------- */
+  --glass-bg:         rgba(15, 23, 42, 0.60);
+  --glass-bg-heavy:   rgba(15, 23, 42, 0.80);
+  --glass-border:     rgba(148, 163, 184, 0.12);
+  --glass-blur:       blur(12px);
+  --glass-blur-heavy: blur(24px);
+  --glass-shadow:     0 8px 32px rgba(0, 0, 0, 0.35);
+
+  /* — 1e. Overlay -------------------------------------------------------- */
+  --overlay-bg:       rgba(0, 0, 0, 0.55);
+
+  /* -----------------------------------------------------------------------
+     2. ACCENT PALETTE
+     -----------------------------------------------------------------------
+     Five semantic accent colours used for actions, feedback, and status.
+     Each accent ships with a lighter "hover" tint.
+     --------------------------------------------------------------------- */
+  --accent-primary:       #6366f1;   /* Indigo — brand actions              */
+  --accent-primary-hover: #818cf8;
+  --accent-primary-rgb:   99, 102, 241;
+
+  --accent-success:       #10b981;   /* Emerald — positive / complete       */
+  --accent-success-hover: #34d399;
+  --accent-success-rgb:   16, 185, 129;
+
+  --accent-warning:       #f59e0b;   /* Amber — caution / pending           */
+  --accent-warning-hover: #fbbf24;
+  --accent-warning-rgb:   245, 158, 11;
+
+  --accent-danger:        #ef4444;   /* Rose — destructive / error          */
+  --accent-danger-hover:  #f87171;
+  --accent-danger-rgb:    239, 68, 68;
+
+  --accent-info:          #0ea5e9;   /* Sky — informational / neutral       */
+  --accent-info-hover:    #38bdf8;
+  --accent-info-rgb:      14, 165, 233;
+
+  /* -----------------------------------------------------------------------
+     3. GRADE ACCENT COLOURS
+     -----------------------------------------------------------------------
+     Ten unique hues mapped to grades 1–10 so that every grade level gets
+     its own immediately-recognisable colour identity. Chosen for maximum
+     perceptual distance across the colour wheel.
+     --------------------------------------------------------------------- */
+  --grade-1:  #f472b6;  /* Pink        — playful & inviting for youngest   */
+  --grade-2:  #fb923c;  /* Orange      — warm & energetic                  */
+  --grade-3:  #facc15;  /* Yellow      — bright & cheerful                 */
+  --grade-4:  #4ade80;  /* Green       — growth & discovery                */
+  --grade-5:  #2dd4bf;  /* Teal        — calm & focused                    */
+  --grade-6:  #38bdf8;  /* Sky Blue    — curiosity & exploration           */
+  --grade-7:  #818cf8;  /* Indigo      — deeper thinking                   */
+  --grade-8:  #a78bfa;  /* Violet      — creativity & abstraction          */
+  --grade-9:  #e879f9;  /* Fuchsia     — advanced & dynamic                */
+  --grade-10: #f43f5e;  /* Rose Red    — mastery & challenge               */
+
+  /* Softer tints for grade-coloured backgrounds (cards, badges, etc.) */
+  --grade-1-soft:  rgba(244, 114, 182, 0.15);
+  --grade-2-soft:  rgba(251, 146,  60, 0.15);
+  --grade-3-soft:  rgba(250, 204,  21, 0.15);
+  --grade-4-soft:  rgba( 74, 222, 128, 0.15);
+  --grade-5-soft:  rgba( 45, 212, 191, 0.15);
+  --grade-6-soft:  rgba( 56, 189, 248, 0.15);
+  --grade-7-soft:  rgba(129, 140, 248, 0.15);
+  --grade-8-soft:  rgba(167, 139, 250, 0.15);
+  --grade-9-soft:  rgba(232, 121, 249, 0.15);
+  --grade-10-soft: rgba(244,  63,  94, 0.15);
+
+  /* -----------------------------------------------------------------------
+     4. TYPOGRAPHY
+     -----------------------------------------------------------------------
+     Two-font system: geometric sans "Outfit" for headings, humanist sans
+     "Inter" for body text. Together they create visual hierarchy while
+     maintaining excellent readability at all sizes.
+     --------------------------------------------------------------------- */
+  --font-heading:  'Outfit', 'Segoe UI', system-ui, sans-serif;
+  --font-body:     'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono:     'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+
+  /* Modular type scale (base 16 px, ratio ≈ 1.25 — "major third") */
+  --text-xs:    0.75rem;    /* 12px */
+  --text-sm:    0.875rem;   /* 14px */
+  --text-base:  1rem;       /* 16px */
+  --text-lg:    1.125rem;   /* 18px */
+  --text-xl:    1.25rem;    /* 20px */
+  --text-2xl:   1.5rem;     /* 24px */
+  --text-3xl:   1.875rem;   /* 30px */
+  --text-4xl:   2.25rem;    /* 36px */
+  --text-5xl:   3rem;       /* 48px */
+
+  /* Line heights */
+  --leading-tight:  1.25;
+  --leading-snug:   1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed:1.625;
+
+  /* Font weights */
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* -----------------------------------------------------------------------
+     5. SPACING SCALE
+     -----------------------------------------------------------------------
+     Consistent spatial rhythm using a 4 px base unit. Every padding,
+     margin, and gap references one of these tokens.
+     --------------------------------------------------------------------- */
+  --space-xs:   0.25rem;  /*  4px */
+  --space-sm:   0.5rem;   /*  8px */
+  --space-md:   1rem;     /* 16px */
+  --space-lg:   1.5rem;   /* 24px */
+  --space-xl:   2rem;     /* 32px */
+  --space-2xl:  3rem;     /* 48px */
+  --space-3xl:  4rem;     /* 64px */
+
+  /* -----------------------------------------------------------------------
+     6. BORDER RADIUS
+     -----------------------------------------------------------------------
+     From subtle rounding to fully circular / pill-shaped elements.
+     --------------------------------------------------------------------- */
+  --radius-sm:   0.25rem;   /*  4px  — inputs, badges                     */
+  --radius-md:   0.5rem;    /*  8px  — buttons, small cards                */
+  --radius-lg:   0.75rem;   /* 12px  — cards, modals                       */
+  --radius-xl:   1rem;      /* 16px  — large containers                    */
+  --radius-2xl:  1.5rem;    /* 24px  — hero sections, featured cards       */
+  --radius-full: 9999px;    /* Pill / circle                               */
+
+  /* -----------------------------------------------------------------------
+     7. SHADOW TOKENS
+     -----------------------------------------------------------------------
+     Multi-layer shadows that give depth without overwhelming dark UIs.
+     "Glow" is an accent-tinted shadow used for interactive highlights.
+     --------------------------------------------------------------------- */
+  --shadow-sm:   0 1px 2px  rgba(0, 0, 0, 0.20),
+                 0 1px 3px  rgba(0, 0, 0, 0.15);
+  --shadow-md:   0 4px 6px  rgba(0, 0, 0, 0.25),
+                 0 2px 4px  rgba(0, 0, 0, 0.20);
+  --shadow-lg:   0 10px 15px rgba(0, 0, 0, 0.30),
+                 0 4px  6px  rgba(0, 0, 0, 0.20);
+  --shadow-glow: 0 0 20px rgba(var(--accent-primary-rgb), 0.35),
+                 0 0 40px rgba(var(--accent-primary-rgb), 0.15);
+
+  /* -----------------------------------------------------------------------
+     8. TRANSITIONS
+     -----------------------------------------------------------------------
+     Three speed tiers plus a shared easing curve. Components pick the
+     tier that matches their interaction cadence.
+     --------------------------------------------------------------------- */
+  --ease-default:    cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast:   150ms var(--ease-default);
+  --transition-normal: 300ms var(--ease-default);
+  --transition-slow:   500ms var(--ease-default);
+
+  /* -----------------------------------------------------------------------
+     9. LAYOUT CONSTANTS
+     -----------------------------------------------------------------------
+     Fixed dimensions that define the structural skeleton of the app.
+     --------------------------------------------------------------------- */
+  --sidebar-width:     280px;
+  --sidebar-collapsed:  72px;
+  --header-height:      70px;
+  --content-max-width: 1200px;
+
+  /* -----------------------------------------------------------------------
+     10. Z-INDEX SCALE
+     -----------------------------------------------------------------------
+     Named layers prevent z-index wars. Every positioned element should
+     reference one of these tokens instead of using magic numbers.
+     --------------------------------------------------------------------- */
+  --z-dropdown:  100;
+  --z-sticky:    200;
+  --z-fixed:     300;
+  --z-modal:     400;
+  --z-tooltip:   500;
+}
+
+/* ---------------------------------------------------------------------------
+   11. LIGHT THEME OVERRIDES
+   ---------------------------------------------------------------------------
+   When `data-theme="light"` is set on <html>, the entire palette flips.
+   Accent colours remain unchanged for brand consistency; only surfaces,
+   text, borders, and glass layers are adjusted.
+   --------------------------------------------------------------------------- */
+[data-theme='light'] {
+  /* Surfaces */
+  --bg-primary:       #f8fafc;
+  --bg-secondary:     #f1f5f9;
+  --bg-tertiary:      #e2e8f0;
+  --bg-elevated:      #ffffff;
+  --bg-canvas:        #ffffff;
+
+  /* Text */
+  --text-primary:     #0f172a;
+  --text-secondary:   #475569;
+  --text-tertiary:    #94a3b8;
+  --text-inverse:     #f1f5f9;
+
+  /* Borders */
+  --border-primary:   #cbd5e1;
+  --border-secondary: #e2e8f0;
+  --border-accent:    rgba(99, 102, 241, 0.30);
+
+  /* Glassmorphism — lighter for legibility on white */
+  --glass-bg:         rgba(255, 255, 255, 0.65);
+  --glass-bg-heavy:   rgba(255, 255, 255, 0.85);
+  --glass-border:     rgba(0, 0, 0, 0.08);
+  --glass-shadow:     0 8px 32px rgba(0, 0, 0, 0.08);
+
+  /* Overlay */
+  --overlay-bg:       rgba(0, 0, 0, 0.30);
+
+  /* Shadows — softer on light backgrounds */
+  --shadow-sm:   0 1px 2px  rgba(0, 0, 0, 0.06),
+                 0 1px 3px  rgba(0, 0, 0, 0.04);
+  --shadow-md:   0 4px 6px  rgba(0, 0, 0, 0.08),
+                 0 2px 4px  rgba(0, 0, 0, 0.05);
+  --shadow-lg:   0 10px 15px rgba(0, 0, 0, 0.10),
+                 0 4px  6px  rgba(0, 0, 0, 0.06);
+  --shadow-glow: 0 0 20px rgba(var(--accent-primary-rgb), 0.20),
+                 0 0 40px rgba(var(--accent-primary-rgb), 0.08);
+
+  /* Grade tints — slightly more opaque for readability on light surfaces */
+  --grade-1-soft:  rgba(244, 114, 182, 0.12);
+  --grade-2-soft:  rgba(251, 146,  60, 0.12);
+  --grade-3-soft:  rgba(250, 204,  21, 0.12);
+  --grade-4-soft:  rgba( 74, 222, 128, 0.12);
+  --grade-5-soft:  rgba( 45, 212, 191, 0.12);
+  --grade-6-soft:  rgba( 56, 189, 248, 0.12);
+  --grade-7-soft:  rgba(129, 140, 248, 0.12);
+  --grade-8-soft:  rgba(167, 139, 250, 0.12);
+  --grade-9-soft:  rgba(232, 121, 249, 0.12);
+  --grade-10-soft: rgba(244,  63,  94, 0.12);
+}

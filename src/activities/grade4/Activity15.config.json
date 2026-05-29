@@ -1,0 +1,33 @@
+{
+  "id": "grade4_activity15",
+  "grade": 4,
+  "activityNumber": 15,
+  "title": "Grade 4 Concept Challenge",
+  "objective": "Review the core computer science and logical thinking concepts learned in Grade 4.",
+  "example": "Let's review flowcharts, shift ciphers, variable score counters, and functions!",
+  "programmingConcept": "Review & Integration",
+  "conceptId": "assessment",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read each challenge question carefully.",
+    "Click the correct option that answers the question.",
+    "Complete all questions to pass the Grade 4 final challenge!"
+  ],
+  "successCriteria": [
+    "Correctly answers all concept review questions."
+  ],
+  "hints": [
+    "A decision diamond checks a condition and branches (Yes/No).",
+    "A function groups instructions so you don't repeat them."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "grade10_activity13",
+  "grade": 10,
+  "activityNumber": 13,
+  "title": "Simple RNN Simulator",
+  "objective": "Write a Python loop to update the recurrent hidden state of an RNN cell across a sequence of inputs.",
+  "example": "Hidden state: `h_t = max(0, input_val * w_in + h_prev * w_rec + bias)`.",
+  "programmingConcept": "Recurrent Hidden States & Sequential Time Loops",
+  "conceptId": "nn_python_rnn_sequence",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "procedure": [
+    "Open the Pyodide Python workspace panel",
+    "Define a function `run_rnn(inputs, h_init, w_in, w_rec, bias)` in the editor",
+    "Set the initial hidden state to `h_init`",
+    "Iterate through the `inputs` list, computing `h_t = max(0, x * w_in + h_prev * w_rec + bias)` at each step",
+    "Return the final hidden state value once the sequence is complete",
+    "Click 'Run Python Code' to evaluate validation tests"
+  ],
+  "successCriteria": [
+    "Function `run_rnn([1.0, 2.0], 0.0, 0.5, 0.2, -0.1)` successfully returns `0.98`"
+  ],
+  "hints": [
+    "Your loop should update the hidden state step-by-step:",
+    "```python",
+    "def run_rnn(inputs, h_init, w_in, w_rec, bias):",
+    "    h = h_init",
+    "    for x in inputs:",
+    "        h = max(0, x * w_in + h * w_rec + bias)",
+    "    return h",
+    "```"
+  ],
+  "relatedActivities": ["grade10_activity11", "grade10_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade1_activity12",
+  "grade": 1,
+  "activityNumber": 12,
+  "title": "Robot Painter",
+  "objective": "Learn to use precise commands and parameters to draw a picture.",
+  "example": "COLOR red, MOVE right 2, COLOR blue.",
+  "programmingConcept": "Functions & Commands",
+  "conceptId": "functions",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the target pattern you need to paint.",
+    "Click the command blocks (COLOR, MOVE) to add them to your program.",
+    "For the MOVE block, click the arrow to change direction.",
+    "Click 'Run' to watch the Robot Painter execute your commands on the canvas."
+  ],
+  "successCriteria": [
+    "Successfully matches the target painted pattern by combining COLOR and MOVE commands."
+  ],
+  "hints": [
+    "You have to change the color BEFORE you move to paint that color.",
+    "The robot starts at the top left square."
+  ],
+  "relatedActivities": ["grade1_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

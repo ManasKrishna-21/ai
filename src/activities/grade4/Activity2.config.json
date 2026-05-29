@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity2",
+  "grade": 4,
+  "activityNumber": 2,
+  "title": "Human Robot Challenge",
+  "objective": "Understand that computers need precise, step-by-step instructions.",
+  "example": "Telling a robot 'move forward 3 steps, then turn right'.",
+  "programmingConcept": "Precise Instructions",
+  "conceptId": "precise_instructions",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the robot's starting position and the target goal.",
+    "Click the instruction buttons to build a sequence of commands.",
+    "Run the sequence to see if the robot reaches the goal.",
+    "Debug and try again if it fails."
+  ],
+  "successCriteria": [
+    "Navigate the robot to the star without hitting obstacles."
+  ],
+  "hints": [
+    "Count the grid squares carefully.",
+    "Remember that 'Turn Right' changes direction, but doesn't move forward."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

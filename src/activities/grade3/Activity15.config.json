@@ -1,0 +1,35 @@
+{
+  "id": "grade3_activity15",
+  "grade": 3,
+  "activityNumber": 15,
+  "title": "Group Finder (Unsupervised Learning)",
+  "objective": "Understand that unsupervised learning groups or clusters similar items together without pre-labeled categories.",
+  "example": "If a robot gets a box of mixed lego blocks, it might group them by color or shape on its own, without anyone telling it what a 'square' is.",
+  "programmingConcept": "Unsupervised Learning",
+  "conceptId": "unsupervised_learning",
+  "duration": "20-25 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the mixed shapes in the middle pool.",
+    "Group similar items together into Cluster A and Cluster B.",
+    "Decide whether you want to cluster them by color or by shape.",
+    "Ensure both clusters match the grouping rule perfectly to win."
+  ],
+  "successCriteria": [
+    "Successfully clusters all items into two distinct groups based on a consistent feature (shape or color)."
+  ],
+  "hints": [
+    "You can group all circles in Cluster A and all squares in Cluster B.",
+    "Or, you can group all red shapes in Cluster A and all blue shapes in Cluster B.",
+    "The AI doesn't know the names 'red' or 'circle', it just groups them by similarity!"
+  ],
+  "relatedActivities": ["grade3_activity13", "grade3_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

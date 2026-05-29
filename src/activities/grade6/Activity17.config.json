@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity17",
+  "grade": 6,
+  "activityNumber": 17,
+  "title": "Looping through Lists",
+  "objective": "Iterate directly over list elements using Python for loops to process sequential collections.",
+  "example": "Using for fruit in fruits: to access list items sequentially.",
+  "programmingConcept": "List Iteration",
+  "conceptId": "intro_list_loops",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about list data structures representing items inside square brackets []",
+    "Identify how standard loops iterate directly over each element of a list",
+    "Trace character or string operations during list iteration",
+    "Write a program that takes a list variable names = ['Alice', 'Bob', 'Charlie']",
+    "Write a for loop that iterates directly through this names list",
+    "Print each name to the console during iteration"
+  ],
+  "successCriteria": [
+    "Defines the list names = ['Alice', 'Bob', 'Charlie']",
+    "Iterates directly over the list using a for name in names: loop structure",
+    "Outputs 'Alice', 'Bob', and 'Charlie' on consecutive lines to stdout"
+  ],
+  "hints": [
+    "Write: names = ['Alice', 'Bob', 'Charlie'].",
+    "Loop directly over the elements: for name in names:.",
+    "Inside the loop body, print each item: print(name)."
+  ],
+  "relatedActivities": ["grade6_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity2",
+  "grade": 2,
+  "activityNumber": 2,
+  "title": "Algorithm Assembly",
+  "objective": "Build a multi-step algorithm in the correct logical order.",
+  "example": "To make a sandwich, you must get bread, then spread peanut butter, then add jelly, then put bread on top.",
+  "programmingConcept": "Algorithms",
+  "conceptId": "algorithms",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the goal (e.g., Make a PB&J Sandwich).",
+    "Drag the instruction blocks from the toolbox into the assembly area.",
+    "Order the blocks from top to bottom.",
+    "Click 'Run Algorithm' to see if your steps create the right result."
+  ],
+  "successCriteria": [
+    "Successfully builds a sequential algorithm without skipping or misordering steps."
+  ],
+  "hints": [
+    "Think about what HAS to happen first. You can't spread jelly if the bread is still in the bag!",
+    "Read your code from top to bottom before running it."
+  ],
+  "relatedActivities": ["grade1_activity7", "grade2_activity1"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

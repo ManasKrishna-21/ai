@@ -1,0 +1,36 @@
+{
+  "id": "grade8_activity13",
+  "grade": 8,
+  "activityNumber": 13,
+  "title": "Feature Vectors in Python",
+  "objective": "Build a frequency list vector (Bag of Words) in Python that counts occurrence flags for vocab terms inside user tokens.",
+  "example": "Representing present words as 1s and absent words as 0s inside a list vector.",
+  "programmingConcept": "Nested Iterations & Boolean Vectorization",
+  "conceptId": "python_bow_vectors",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "You are given a fixed vocabulary list: `['robot', 'clean', 'desk']`",
+    "You are given a list of input document tokens: `['clean', 'robot', 'clean']`",
+    "Write a loop to count the occurrences of each vocabulary word in the document tokens list",
+    "Store the counts in a list in the same order as the vocabulary, and print the resulting frequency vector"
+  ],
+  "successCriteria": [
+    "Correctly generates the frequency vector and prints the output: [1, 2, 0]"
+  ],
+  "hints": [
+    "Initialize an empty list for the vector: `vector = []`.",
+    "Loop over the vocab terms: `for word in vocab:`.",
+    "Count how many times `word` appears in the document: `count = tokens.count(word)`.",
+    "Append the count to the vector list, and print the final vector: `print(vector)`."
+  ],
+  "relatedActivities": ["grade8_activity7", "grade8_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

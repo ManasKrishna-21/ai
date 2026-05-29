@@ -1,0 +1,33 @@
+{
+  "id": "grade10_activity6",
+  "grade": 10,
+  "activityNumber": 6,
+  "title": "Learning Rates Visualizer",
+  "objective": "Understand how the size of gradient steps (learning rate) affects model convergence speed and stability.",
+  "example": "A learning rate that is too high causes divergence (overshooting); too low crawls slowly; just right converges quickly.",
+  "programmingConcept": "Optimization step multipliers & Gradient overshoot",
+  "conceptId": "nn_learning_rates",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Select the learning rate category: Too Low, Just Right, or Too High",
+    "Run the local optimizer simulator steps to find the global minimum basin",
+    "Watch the step markers jump along the parabolic cost curve",
+    "Verify the 'Just Right' category model parameter to pass diagnostic validation"
+  ],
+  "successCriteria": [
+    "Successfully selects and runs convergence verification using a 'Just Right' learning rate"
+  ],
+  "hints": [
+    "Choose 'Just Right (Moderate)' learning rate slider, then click 'Run Optimization' to let the ball drop smoothly into the bottom bowl center!"
+  ],
+  "relatedActivities": ["grade10_activity5", "grade10_activity12"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

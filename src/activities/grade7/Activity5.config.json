@@ -1,0 +1,38 @@
+{
+  "id": "grade7_activity5",
+  "grade": 7,
+  "activityNumber": 5,
+  "title": "Python Review: Lists & Dicts",
+  "objective": "Review nested Python dictionaries mapping string keys to list elements, and extract target elements using double indexing brackets.",
+  "example": "Using dataset['scores'][1] to reference the second element inside a dictionary list value.",
+  "programmingConcept": "Nested Data Structures & Indexing",
+  "conceptId": "intro_lists_dicts_review",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "procedure": [
+    "Recall how dictionaries use curly braces {} with key:value pairs",
+    "Recall how lists store elements inside square brackets [] indexed from 0",
+    "Identify how to chain index commands: dictionary['key'][list_index]",
+    "Write a program that takes a nested data structure mapping students to score lists",
+    "Select and print the second score of 'Bob' from the dictionary",
+    "Verify that the print output returns exactly 92"
+  ],
+  "successCriteria": [
+    "Defines the correct student grades nested dictionary structure",
+    "Uses double bracket index reference database['Bob'][1]",
+    "Outputs '92' to the terminal console"
+  ],
+  "hints": [
+    "To access Bob's list, write: bob_scores = grades['Bob'].",
+    "To get the second score from that list, remember lists are 0-indexed, so the second item is index 1: print(bob_scores[1]).",
+    "Combined, this is written as: print(grades['Bob'][1])."
+  ],
+  "relatedActivities": ["grade6_activity17", "grade7_activity6"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

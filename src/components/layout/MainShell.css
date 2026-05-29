@@ -1,0 +1,42 @@
+/* ============================================
+   MainShell Layout Styles
+   ============================================ */
+
+.shell {
+  min-height: 100vh;
+}
+
+.shell__content {
+  margin-top: var(--header-height, 70px);
+  margin-inline-start: 0;
+  transition: margin-inline-start 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: calc(100vh - var(--header-height, 70px));
+}
+
+.shell__content--shifted {
+  margin-inline-start: var(--sidebar-width, 280px);
+}
+
+.shell__inner {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 768px) {
+  .shell__content--shifted {
+    margin-left: 0;
+  }
+
+  .shell__inner {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .shell__inner {
+    padding: 1rem;
+  }
+}

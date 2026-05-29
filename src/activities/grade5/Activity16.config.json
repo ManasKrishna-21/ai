@@ -1,0 +1,38 @@
+{
+  "id": "grade5_activity16",
+  "grade": 5,
+  "activityNumber": 16,
+  "title": "Database Basics",
+  "objective": "Understand how relational databases store data in tables and practice querying data using simple SELECT statements.",
+  "example": "Querying a books table: SELECT title FROM books WHERE year > 2020.",
+  "programmingConcept": "Databases & SQL Queries",
+  "conceptId": "databases",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about tables, columns, rows, primary keys, and query statements",
+    "View a table of student information with columns: ID, Name, Age, Grade",
+    "Write a query: SELECT Name FROM Students WHERE Age > 10",
+    "Run the query and observe the matching filtered row results",
+    "Write a second query: SELECT Name FROM Students WHERE Grade == 'A' to find high-performing students"
+  ],
+  "successCriteria": [
+    "Identifies key database components: table, row, column, field",
+    "Can construct a basic SELECT query with a WHERE filtering condition",
+    "Understands that queries filter and retrieve specific subsegments of datasets"
+  ],
+  "hints": [
+    "SELECT specifies which COLUMNS to display (use '*' to show all columns).",
+    "FROM specifies which TABLE to fetch data from.",
+    "WHERE acts as a filter to only return rows matching a specific criteria."
+  ],
+  "relatedActivities": ["grade5_activity3", "grade5_activity8"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

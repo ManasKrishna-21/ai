@@ -1,0 +1,34 @@
+{
+  "id": "grade2_activity1",
+  "grade": 2,
+  "activityNumber": 1,
+  "title": "Pattern Builder",
+  "objective": "Identify and extend complex repeating patterns.",
+  "example": "Circle, Square, Triangle, Circle, Square, __? (Triangle)",
+  "programmingConcept": "Sequencing & Patterns",
+  "conceptId": "sequencing",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the sequence of shapes on the screen.",
+    "Figure out what the repeating pattern is.",
+    "Select the correct shape to place in the empty slot at the end.",
+    "Complete all 4 levels to master advanced patterns."
+  ],
+  "successCriteria": [
+    "Successfully completes 4 sequences of increasing complexity."
+  ],
+  "hints": [
+    "Say the shapes out loud to hear the rhythm of the pattern.",
+    "Look for where the pattern starts repeating."
+  ],
+  "relatedActivities": ["grade1_activity5"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

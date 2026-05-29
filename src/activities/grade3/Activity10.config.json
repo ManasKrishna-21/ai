@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity10",
+  "grade": 3,
+  "activityNumber": 10,
+  "title": "Story Generator",
+  "objective": "Understand how Generative AI uses patterns to fill in missing words and create content.",
+  "example": "If you write 'Once upon a ___', the AI knows the next word is usually 'time'.",
+  "programmingConcept": "Generative AI",
+  "conceptId": "generative",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read the start of the story.",
+    "The AI needs your help to choose the best pattern to fill the blanks.",
+    "Select the words that make the most sense for the story.",
+    "Generate a complete, logical story to win."
+  ],
+  "successCriteria": [
+    "Selects logically consistent vocabulary to complete a narrative pattern."
+  ],
+  "hints": [
+    "Think about what usually happens in a story.",
+    "If the story is about a spaceship, pick space words, not farm words!"
+  ],
+  "relatedActivities": ["grade3_activity7"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "grade8_activity1",
+  "grade": 8,
+  "activityNumber": 1,
+  "title": "What is Computer Vision?",
+  "objective": "Understand how computers represent digital images as 2D numerical grids (pixels) of light intensity or color channels.",
+  "example": "A black-and-white smiley face represented as a grid of 0s (black) and 1s (white).",
+  "programmingConcept": "Pixel Representation & Image Matrices",
+  "conceptId": "computer_vision_intro",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Analyze how computers see images differently than humans",
+    "Examine an 8x8 pixel smiley face image next to its 0/1 binary matrix representation",
+    "Match grid coordinates to binary states: black (0) or white (1)",
+    "Complete the pixel coordinates puzzle to form a shape"
+  ],
+  "successCriteria": [
+    "Correctly matches coordinate pixels (2,2), (2,5), (5,1), (5,6) to form the binary smiley profile"
+  ],
+  "hints": [
+    "Look at the coordinate grid: rows are numbered 0 to 7, columns 0 to 7.",
+    "For eyes, the coordinates are at row 2, column 2 and row 2, column 5. These should be 1s!"
+  ],
+  "relatedActivities": ["grade8_activity2", "grade8_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

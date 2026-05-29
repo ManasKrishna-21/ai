@@ -1,0 +1,39 @@
+{
+  "id": "grade5_activity6",
+  "grade": 5,
+  "activityNumber": 6,
+  "title": "Scratch: Cloning & Lists",
+  "objective": "Build a simulated Scratch project that uses cloning to create multiple moving objects and list variables to track data.",
+  "example": "Spawning falling apples and adding their positions to a list for a catcher basket.",
+  "programmingConcept": "Cloning & Lists (Data Structures)",
+  "conceptId": "cloning_data_structures",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet", "Scratch account"],
+  "procedure": [
+    "Learn how cloning dynamically duplicates sprites in memory",
+    "Create a 'when green flag clicked' block to start a loop",
+    "Use 'create clone of myself' to spawn falling target items",
+    "Create a List variable named 'TargetPositions'",
+    "Add each clone's X/Y coordinates to the List when it spawns",
+    "Remove items from the list when clones are caught or hit the ground"
+  ],
+  "successCriteria": [
+    "Understands the difference between a single sprite and its clones",
+    "Can define and populate a List structure in block coding",
+    "Can spawn clones continuously inside a loop structure"
+  ],
+  "hints": [
+    "Don't forget to use the 'when I start as a clone' block to specify what clones do!",
+    "Remember to delete clones using 'delete this clone' to avoid hitting Scratch's 300-clone limit.",
+    "Lists are great for tracking multiple coordinates or values dynamically."
+  ],
+  "relatedActivities": ["grade5_activity7"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

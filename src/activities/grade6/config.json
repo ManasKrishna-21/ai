@@ -1,0 +1,267 @@
+{
+  "gradeNumber": 6,
+  "gradeName": "Grade 6",
+  "description": "Introduction to Python programming, covering variables, data types, control flow, loops, functions, and debugging for ages 11-12",
+  "totalActivities": 21,
+  "modules": [
+    {
+      "moduleId": "unplugged",
+      "moduleName": "Unplugged Activities",
+      "description": "Hands-on activities introducing programming concepts without a computer",
+      "activities": [
+        {
+          "id": "grade6_activity1",
+          "number": 1,
+          "title": "What is Python?",
+          "componentPath": "./Activity1",
+          "configPath": "./Activity1.config.json",
+          "concept": "Programming Languages",
+          "duration": "20-30 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade6_activity2",
+          "number": 2,
+          "title": "Variables in Real Life",
+          "componentPath": "./Activity2",
+          "configPath": "./Activity2.config.json",
+          "concept": "Variables",
+          "duration": "20-30 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade6_activity3",
+          "number": 3,
+          "title": "Data Types Explorer",
+          "componentPath": "./Activity3",
+          "configPath": "./Activity3.config.json",
+          "concept": "Data Types",
+          "duration": "20-30 minutes",
+          "category": "unplugged",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade6_activity4",
+          "number": 4,
+          "title": "Flowchart to Code",
+          "componentPath": "./Activity4",
+          "configPath": "./Activity4.config.json",
+          "concept": "Control Flow",
+          "duration": "25-35 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity5",
+          "number": 5,
+          "title": "Algorithm Race",
+          "componentPath": "./Activity5",
+          "configPath": "./Activity5.config.json",
+          "concept": "Algorithm Efficiency",
+          "duration": "25-35 minutes",
+          "category": "unplugged",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "python_basics",
+      "moduleName": "Python Basics",
+      "description": "Introduction to Python programming with interactive code editors",
+      "activities": [
+        {
+          "id": "grade6_activity6",
+          "number": 6,
+          "title": "Hello World & Print",
+          "componentPath": "./Activity6",
+          "configPath": "./Activity6.config.json",
+          "concept": "Output",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade6_activity7",
+          "number": 7,
+          "title": "Variables & Assignment",
+          "componentPath": "./Activity7",
+          "configPath": "./Activity7.config.json",
+          "concept": "Variables",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade6_activity8",
+          "number": 8,
+          "title": "Input & Output",
+          "componentPath": "./Activity8",
+          "configPath": "./Activity8.config.json",
+          "concept": "I/O Operations",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade6_activity9",
+          "number": 9,
+          "title": "Arithmetic Operations",
+          "componentPath": "./Activity9",
+          "configPath": "./Activity9.config.json",
+          "concept": "Operators",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade6_activity10",
+          "number": 10,
+          "title": "String Operations",
+          "componentPath": "./Activity10",
+          "configPath": "./Activity10.config.json",
+          "concept": "Strings",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity11",
+          "number": 11,
+          "title": "Type Conversion",
+          "componentPath": "./Activity11",
+          "configPath": "./Activity11.config.json",
+          "concept": "Type Casting",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "loops_conditions",
+      "moduleName": "Loops & Conditions",
+      "description": "Control flow with conditionals, loops, and logical connectors",
+      "activities": [
+        {
+          "id": "grade6_activity12",
+          "number": 12,
+          "title": "If/Else Statements",
+          "componentPath": "./Activity12",
+          "configPath": "./Activity12.config.json",
+          "concept": "Conditionals",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity13",
+          "number": 13,
+          "title": "Nested Conditions",
+          "componentPath": "./Activity13",
+          "configPath": "./Activity13.config.json",
+          "concept": "Nested If",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity14",
+          "number": 14,
+          "title": "Logical Operators",
+          "componentPath": "./Activity14",
+          "configPath": "./Activity14.config.json",
+          "concept": "Logical Operators",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity15",
+          "number": 15,
+          "title": "While Loops",
+          "componentPath": "./Activity15",
+          "configPath": "./Activity15.config.json",
+          "concept": "While Loops",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity16",
+          "number": 16,
+          "title": "For Loops & Range",
+          "componentPath": "./Activity16",
+          "configPath": "./Activity16.config.json",
+          "concept": "For Loops",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity17",
+          "number": 17,
+          "title": "Looping through Lists",
+          "componentPath": "./Activity17",
+          "configPath": "./Activity17.config.json",
+          "concept": "List Iteration",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "moduleId": "intro_pandas",
+      "moduleName": "Intro to Pandas",
+      "description": "Structured data analysis and aggregation using Pandas",
+      "activities": [
+        {
+          "id": "grade6_activity18",
+          "number": 18,
+          "title": "What is Pandas?",
+          "componentPath": "./Activity18",
+          "configPath": "./Activity18.config.json",
+          "concept": "Pandas Setup",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "beginner"
+        },
+        {
+          "id": "grade6_activity19",
+          "number": 19,
+          "title": "Series & DataFrames",
+          "componentPath": "./Activity19",
+          "configPath": "./Activity19.config.json",
+          "concept": "Pandas Data Structures",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity20",
+          "number": 20,
+          "title": "Selecting Columns & Rows",
+          "componentPath": "./Activity20",
+          "configPath": "./Activity20.config.json",
+          "concept": "Pandas Selection",
+          "duration": "25-35 minutes",
+          "category": "computer",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "grade6_activity21",
+          "number": 21,
+          "title": "Analyzing a Dataset",
+          "componentPath": "./Activity21",
+          "configPath": "./Activity21.config.json",
+          "concept": "Pandas Aggregations",
+          "duration": "30-40 minutes",
+          "category": "computer",
+          "difficulty": "advanced"
+        }
+      ]
+    }
+  ]
+}

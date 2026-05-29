@@ -1,0 +1,36 @@
+{
+  "id": "grade7_activity9",
+  "grade": 7,
+  "activityNumber": 9,
+  "title": "Bar Charts & Pie Charts",
+  "objective": "Understand when to use bar charts vs pie charts, and interactively build charts representing categorized survey results.",
+  "example": "Visualizing students' favorite subjects using a bar chart (for counts) or a pie chart (for proportions).",
+  "programmingConcept": "Data Visualization & Proportions",
+  "conceptId": "data_viz_charts",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Review survey dataset containing favorite programming language preferences (Python: 15, JavaScript: 10, Scratch: 25)",
+    "Toggle between Bar Chart and Pie Chart styles to compare readability",
+    "Identify which chart shows absolute differences vs part-to-whole fractions",
+    "Match the visualization to answers regarding the data distribution",
+    "Complete the interactive charts puzzle to verify success"
+  ],
+  "successCriteria": [
+    "Successfully toggles and inspects both chart styles",
+    "Correctly answers the questions identifying proportions and highest values from the charts"
+  ],
+  "hints": [
+    "Use Bar Charts when comparing discrete counts side-by-side.",
+    "Use Pie Charts when evaluating percentage slices making up a 100% total."
+  ],
+  "relatedActivities": ["grade7_activity8", "grade7_activity10"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

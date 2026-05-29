@@ -1,0 +1,34 @@
+{
+  "id": "grade3_activity8",
+  "grade": 3,
+  "activityNumber": 8,
+  "title": "How AI Reads (NLP)",
+  "objective": "Understand that AI looks for 'Keywords' to understand what humans are saying.",
+  "example": "If you say 'Play my favorite happy song', the AI looks for 'Play', 'happy', and 'song'.",
+  "programmingConcept": "Natural Language Processing (NLP)",
+  "conceptId": "nlp",
+  "duration": "15-20 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Read the sentence spoken to the Voice Assistant.",
+    "Click on the 2 or 3 most important keywords that the AI needs to understand the command.",
+    "Click 'Submit' to see if the AI understood you.",
+    "Complete 3 sentences correctly."
+  ],
+  "successCriteria": [
+    "Identifies the core semantic keywords in a natural language sentence."
+  ],
+  "hints": [
+    "Small words like 'the', 'a', and 'please' are polite, but the AI doesn't need them to do the job.",
+    "Focus on Action words (Verbs) and Object words (Nouns)."
+  ],
+  "relatedActivities": ["grade3_activity4"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

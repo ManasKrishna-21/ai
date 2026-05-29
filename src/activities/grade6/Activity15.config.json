@@ -1,0 +1,40 @@
+{
+  "id": "grade6_activity15",
+  "grade": 6,
+  "activityNumber": 15,
+  "title": "While Loops",
+  "objective": "Build loop constructs in Python using while loops to repeat execution blocks while conditions remain satisfied.",
+  "example": "Using while count < 5: to iterate actions.",
+  "programmingConcept": "While Loops & Iterations",
+  "conceptId": "intro_while",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn about loop structures and repetitive logic operations",
+    "Understand the structure of a while loop: keyword, condition, block",
+    "Identify why an increment statement (e.g. count += 1) is vital to prevent infinite loops",
+    "Write a program that initializes an integer count = 1",
+    "Write a while loop that runs while count is less than or equal to 5",
+    "Print the value of count inside the loop, and increment count by 1 at each step"
+  ],
+  "successCriteria": [
+    "Initializes count = 1",
+    "Uses while count <= 5: syntax",
+    "Increments count by 1 in the loop body",
+    "Outputs numbers 1, 2, 3, 4, 5 on consecutive lines to stdout"
+  ],
+  "hints": [
+    "Set count = 1 before the loop starts.",
+    "The loop condition is while count <= 5:.",
+    "Inside the loop, print the count and increment it: count = count + 1 (or count += 1). If you forget this, the loop will run forever!"
+  ],
+  "relatedActivities": ["grade6_activity12", "grade6_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

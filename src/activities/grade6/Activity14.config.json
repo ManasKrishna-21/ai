@@ -1,0 +1,39 @@
+{
+  "id": "grade6_activity14",
+  "grade": 6,
+  "activityNumber": 14,
+  "title": "Logical Operators",
+  "objective": "Combine multiple conditional checks in Python using boolean logical operators: and, or, and not.",
+  "example": "Using if age >= 10 and parent_permission == True: to evaluate combined conditions.",
+  "programmingConcept": "Logical Operators",
+  "conceptId": "intro_logical_ops",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["Computer with internet"],
+  "procedure": [
+    "Learn the three core logical operators: and, or, not",
+    "Identify truth tables: 'and' requires both true, 'or' requires at least one true, 'not' inverts booleans",
+    "Trace evaluation flows combining comparison and logical structures",
+    "Write a program that takes two variables: age = 12 and height = 135",
+    "Check if age is greater than or equal to 10 AND height is greater than or equal to 130",
+    "Print 'Can Ride' if true, and 'Cannot Ride' otherwise, verifying the output"
+  ],
+  "successCriteria": [
+    "Sets age = 12 and height = 135 in script",
+    "Uses logical 'and' operator to verify both conditions together",
+    "Outputs 'Can Ride' to stdout based on logic evaluation"
+  ],
+  "hints": [
+    "To check if both are true, combine them with and: if age >= 10 and height >= 130:.",
+    "Make sure both variables are correctly named and initialized.",
+    "The logical operator and is written in all lowercase in Python!"
+  ],
+  "relatedActivities": ["grade6_activity12", "grade6_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

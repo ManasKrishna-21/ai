@@ -1,0 +1,33 @@
+{
+  "id": "grade9_activity20",
+  "grade": 9,
+  "activityNumber": 20,
+  "title": "Webcam Capture",
+  "objective": "Design a trigger function that captures frame buffers from a video stream and saves the resulting image to file directory logs.",
+  "example": "Clicking 'Capture Photo' captures the current frame matrix and writes a JPG file payload.",
+  "programmingConcept": "Frame Buffer Extraction & Image Compression",
+  "conceptId": "image_webcam_buffer_saving",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Ensure webcam permission is allowed",
+    "Point your webcam at a clear target scene",
+    "Click the 'Capture Photo' trigger button on the workspace console",
+    "Verify the captured photo is logged and displayed in the system storage card"
+  ],
+  "successCriteria": [
+    "Successfully triggers photo capture, converting active stream frames to image buffer snapshots"
+  ],
+  "hints": [
+    "Click the 'Capture Frame Snapshot' button. This captures the exact array of pixels currently drawn on the screen and exports it to a JPEG data URI!"
+  ],
+  "relatedActivities": ["grade9_activity14", "grade9_activity19"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

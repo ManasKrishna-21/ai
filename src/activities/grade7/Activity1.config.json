@@ -1,0 +1,35 @@
+{
+  "id": "grade7_activity1",
+  "grade": 7,
+  "activityNumber": 1,
+  "title": "What is Machine Learning?",
+  "objective": "Understand the conceptual shift from Rule-Based Programming to Machine Learning, and classify scenarios into their correct programming paradigm.",
+  "example": "Contrasting 'If spam keyword is present, flag as email spam' (rules) with 'Learn from 10,000 flagged spam emails' (ML).",
+  "programmingConcept": "Traditional Programming vs Machine Learning",
+  "conceptId": "intro_ml_diff",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Read the difference: Rule-Based (Rules + Data -> Answers) vs Machine Learning (Data + Answers -> Rules)",
+    "Inspect four everyday technology scenarios",
+    "Categorize each scenario into either Rule-Based Programming or Machine Learning Bins",
+    "Verify the categorizations to finish the unplugged introduction"
+  ],
+  "successCriteria": [
+    "Categorizes all four scenario cards correctly",
+    "Articulates why training on data is different from writing hardcoded if-else statements"
+  ],
+  "hints": [
+    "If a developer writes the precise guidelines (like 'if button is clicked, change color'), it is Rule-Based.",
+    "If the program improves over time by analyzing past files or user logs, it is Machine Learning!"
+  ],
+  "relatedActivities": ["grade6_activity1", "grade7_activity2"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

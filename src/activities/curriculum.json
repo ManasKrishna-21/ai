@@ -1,0 +1,109 @@
+{
+  "curriculumName": "WeGuide AI Activities Curriculum",
+  "version": "1.0.0",
+  "lastUpdated": "2026-05-20",
+  "totalGrades": 10,
+  "totalActivities": 189,
+  "grades": {
+    "1": {
+      "gradeName": "Grade 1",
+      "level": "Beginner",
+      "ageGroup": "6-7 years",
+      "totalActivities": 20,
+      "description": "Foundation concepts in algorithms, sequencing, loops, conditionals, and debugging",
+      "color": "#ec4899",
+      "icon": "Blocks",
+      "configPath": "./grade1/config.json"
+    },
+    "2": {
+      "gradeName": "Grade 2",
+      "level": "Beginner",
+      "ageGroup": "7-8 years",
+      "totalActivities": 20,
+      "description": "Binary code, patterns, AI sorting, Code.org, Scratch Jr, and Teachable Machine",
+      "color": "#8b5cf6",
+      "icon": "Binary",
+      "configPath": "./grade2/config.json"
+    },
+    "3": {
+      "gradeName": "Grade 3",
+      "level": "Beginner",
+      "ageGroup": "8-9 years",
+      "totalActivities": 18,
+      "description": "What is AI, AI in stories and games, learning from patterns",
+      "color": "#3b82f6",
+      "icon": "Bot",
+      "configPath": "./grade3/config.json"
+    },
+    "4": {
+      "gradeName": "Grade 4",
+      "level": "Intermediate",
+      "ageGroup": "9-10 years",
+      "totalActivities": 15,
+      "description": "Logical reasoning, robots and instructions, sensors",
+      "color": "#06b6d4",
+      "icon": "Cpu",
+      "configPath": "./grade4/config.json"
+    },
+    "5": {
+      "gradeName": "Grade 5",
+      "level": "Intermediate",
+      "ageGroup": "10-11 years",
+      "totalActivities": 17,
+      "description": "Rule-based systems, visual classification, data representation",
+      "color": "#14b8a6",
+      "icon": "TreePine",
+      "configPath": "./grade5/config.json"
+    },
+    "6": {
+      "gradeName": "Grade 6",
+      "level": "Intermediate",
+      "ageGroup": "11-12 years",
+      "totalActivities": 21,
+      "description": "Python basics, loops & conditions, flowchart to code",
+      "color": "#10b981",
+      "icon": "Code",
+      "configPath": "./grade6/config.json"
+    },
+    "7": {
+      "gradeName": "Grade 7",
+      "level": "Advanced",
+      "ageGroup": "12-13 years",
+      "totalActivities": 18,
+      "description": "Machine learning, dataset handling, data visualization",
+      "color": "#84cc16",
+      "icon": "BarChart3",
+      "configPath": "./grade7/config.json"
+    },
+    "8": {
+      "gradeName": "Grade 8",
+      "level": "Advanced",
+      "ageGroup": "13-14 years",
+      "totalActivities": 20,
+      "description": "NLP, computer vision, pre-trained models",
+      "color": "#eab308",
+      "icon": "Eye",
+      "configPath": "./grade8/config.json"
+    },
+    "9": {
+      "gradeName": "Grade 9",
+      "level": "Advanced",
+      "ageGroup": "14-15 years",
+      "totalActivities": 20,
+      "description": "AI in IoT, web-based AI apps, personal AI assistant",
+      "color": "#f97316",
+      "icon": "Wifi",
+      "configPath": "./grade9/config.json"
+    },
+    "10": {
+      "gradeName": "Grade 10",
+      "level": "Expert",
+      "ageGroup": "15-16 years",
+      "totalActivities": 20,
+      "description": "Deep learning, generative AI, reinforcement learning",
+      "color": "#ef4444",
+      "icon": "Brain",
+      "configPath": "./grade10/config.json"
+    }
+  }
+}

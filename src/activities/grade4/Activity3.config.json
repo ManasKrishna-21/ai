@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity3",
+  "grade": 4,
+  "activityNumber": 3,
+  "title": "Sensor Simulation",
+  "objective": "Understand Input and Output using real-world sensor examples.",
+  "example": "A light sensor detects darkness (input) and turns on a streetlamp (output).",
+  "programmingConcept": "Input/Output",
+  "conceptId": "input_output",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Select a sensor simulation from the tabs.",
+    "Adjust the input slider (brightness, temperature).",
+    "Observe how the system responds (lamp turning on, fan spinning).",
+    "Set the threshold to define when the output should activate."
+  ],
+  "successCriteria": [
+    "Successfully test all sensor simulations."
+  ],
+  "hints": [
+    "Input is the information the sensor gathers from the environment.",
+    "Output is what the machine does in response."
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

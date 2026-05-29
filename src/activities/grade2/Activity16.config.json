@@ -1,0 +1,33 @@
+{
+  "id": "grade2_activity16",
+  "grade": 2,
+  "activityNumber": 16,
+  "title": "Binary Bracelets",
+  "objective": "Understand that computers represent data using binary (0s and 1s).",
+  "example": "In binary, 'A' might be 01000001. We can use white beads for 0 and black beads for 1.",
+  "programmingConcept": "Data Representation (Binary)",
+  "conceptId": "data",
+  "duration": "15-20 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the target letter and its binary code (e.g., 01010).",
+    "Drag White beads (0) and Black beads (1) onto the string in the correct order.",
+    "Complete the bracelet to send the digital message."
+  ],
+  "successCriteria": [
+    "Correctly translates a binary sequence into a physical representation (bead sequence)."
+  ],
+  "hints": [
+    "0 = White Bead (Off), 1 = Black Bead (On).",
+    "Read the binary number from left to right."
+  ],
+  "relatedActivities": ["grade1_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

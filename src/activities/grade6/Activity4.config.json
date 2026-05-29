@@ -1,0 +1,38 @@
+{
+  "id": "grade6_activity4",
+  "grade": 6,
+  "activityNumber": 4,
+  "title": "Flowchart to Code",
+  "objective": "Understand control flow concepts by translating logic from a visual flowchart to structured Python if/else conditional blocks.",
+  "example": "Converting a 'Temperature check' decision diamond into an if/else block in code.",
+  "programmingConcept": "Conditional Statements & Flowcharts",
+  "conceptId": "intro_flowchart",
+  "duration": "25-35 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "propsRequired": [],
+  "procedure": [
+    "Study flowchart symbols: ovals for start/end, rectangles for processes, diamonds for decisions",
+    "Trace a 'Should I go outside?' flowchart based on rain and temperature parameters",
+    "Examine an empty Python code structure representing the same decision tree",
+    "Drag and drop Python code blocks (if, else, indentations) into the correct execution sequence",
+    "Validate that your code outputs match the flowchart results under various parameter combinations"
+  ],
+  "successCriteria": [
+    "Correlates decision diamond nodes to 'if' statements in code",
+    "Preserves indentation levels representing inner block logic",
+    "Traces the logic paths for true/false branching conditions"
+  ],
+  "hints": [
+    "Diamonds represent decisions, which correspond to 'if' and 'elif' statements.",
+    "Rectangles represent actions, which correspond to statements like print().",
+    "Make sure statements inside an if block are indented (shifted right) by 4 spaces!"
+  ],
+  "relatedActivities": ["grade6_activity12", "grade6_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

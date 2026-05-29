@@ -1,0 +1,34 @@
+{
+  "id": "grade4_activity11",
+  "grade": 4,
+  "activityNumber": 11,
+  "title": "Robot Path Planner (Algorithms)",
+  "objective": "Understand pathfinding algorithms and sequence optimization to find the shortest route.",
+  "example": "GPS routing maps find the shortest path from home to school while avoiding traffic or blocked roads.",
+  "programmingConcept": "Algorithms & Optimization",
+  "conceptId": "path_planning",
+  "duration": "20-25 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the grid: the Robot 🤖 is at the top-left and the Battery 🔋 is at the bottom-right.",
+    "Avoid the gray barrier blocks.",
+    "Click the arrows to construct a path of directions: Up, Down, Left, Right.",
+    "Click 'Run Algorithm' to verify your sequence is the shortest path."
+  ],
+  "successCriteria": [
+    "Finds the optimal path (6 steps total) to the battery avoiding all obstacles."
+  ],
+  "hints": [
+    "The shortest path is exactly 6 movements long.",
+    "Going Right, Down, Right, Down, Right, Down is one correct sequence!"
+  ],
+  "relatedActivities": [],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

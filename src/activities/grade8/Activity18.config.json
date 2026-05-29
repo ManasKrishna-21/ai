@@ -1,0 +1,35 @@
+{
+  "id": "grade8_activity18",
+  "grade": 8,
+  "activityNumber": 18,
+  "title": "Audio FFT Visualizer",
+  "objective": "Understand Fast Fourier Transform (FFT) frequency bin parsing by mapping sound waves to low, mid, and high frequency decibel charts.",
+  "example": "Visualizing heavy bass as peaks in the 20Hz-250Hz frequency bins.",
+  "programmingConcept": "Fast Fourier Transform (FFT) & Frequency Bins",
+  "conceptId": "audio_fft_bins",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": ["microphone"],
+  "procedure": [
+    "Enable microphone access or turn on simulated audio waves",
+    "Observe the raw time-domain waveform osculating in real time",
+    "View the FFT frequency bars divided into: Bass (Low), Vocal (Mid), and Treble (High)",
+    "Perform three audio tests (e.g. clap/whistle) to register decibel peaks",
+    "Verify the frequency bin distribution metrics"
+  ],
+  "successCriteria": [
+    "Observe all three frequency bins register decibel changes and verify clean FFT readings"
+  ],
+  "hints": [
+    "Bass frequencies occupy the far-left bins (low frequency), while whistle sounds appear in the mid-to-high bins.",
+    "If microphone permissions are blocked, the simulation console will inject test signals representing standard pitch waves!"
+  ],
+  "relatedActivities": ["grade8_activity9"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

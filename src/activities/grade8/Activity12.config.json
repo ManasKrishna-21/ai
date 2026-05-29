@@ -1,0 +1,36 @@
+{
+  "id": "grade8_activity12",
+  "grade": 8,
+  "activityNumber": 12,
+  "title": "Sentiment Classifier in Python",
+  "objective": "Build a lexicon-based sentiment scorer in Python that sums up word values from a polarity dictionary to label user text.",
+  "example": "Tallying positive word points (+1) vs. negative points (-1) in a loop over token list.",
+  "programmingConcept": "Dictionary Lookup & Tally Accumulators",
+  "conceptId": "python_sentiment_lexicon",
+  "duration": "30-40 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "You are given a dictionary of word scores named `lexicon`",
+    "You are given a list of input tokens: `['love', 'fast', 'useless']`",
+    "Write a loop to iterate through the tokens, look up each word in the dictionary, and add its score to a total sum",
+    "Print the final aggregated sentiment score"
+  ],
+  "successCriteria": [
+    "Correctly tallies word weights and prints the output: 0"
+  ],
+  "hints": [
+    "Initialize a counter variable: `score = 0`.",
+    "Loop over the words: `for w in tokens:`.",
+    "Lookup value: `score += lexicon.get(w, 0)`. The `.get()` method returns 0 if the word isn't in the lexicon.",
+    "Print the total score: `print(score)`."
+  ],
+  "relatedActivities": ["grade8_activity6", "grade8_activity11", "grade8_activity13"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

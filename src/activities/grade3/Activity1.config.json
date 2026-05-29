@@ -1,0 +1,36 @@
+{
+  "id": "grade3_activity1",
+  "grade": 3,
+  "activityNumber": 1,
+  "title": "What is Artificial Intelligence?",
+  "objective": "Learn to identify which everyday objects use Artificial Intelligence and which do not.",
+  "example": "A toaster just heats bread when you push a button, but a self-driving car looks at the road and makes decisions. The car uses AI!",
+  "programmingConcept": "AI Fundamentals",
+  "conceptId": "ai_fundamentals",
+  "duration": "15-20 minutes",
+  "difficulty": "beginner",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the object shown on the screen.",
+    "Decide if it uses AI (Artificial Intelligence) to think and learn, or if it is just a regular machine.",
+    "Click 'AI' if you think it's an AI, or 'Not AI' if it is a regular machine.",
+    "Complete all questions to see your score!"
+  ],
+  "successCriteria": [
+    "Correctly classify at least 4 out of 5 objects as AI or Not AI",
+    "Understand that AI helps machines make decisions and learn"
+  ],
+  "hints": [
+    "Does the machine make its own decisions?",
+    "Does the machine learn from what you do?",
+    "If it just follows a simple rule (like turning on when a switch is flipped), it's probably not AI."
+  ],
+  "relatedActivities": ["grade3_activity2"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

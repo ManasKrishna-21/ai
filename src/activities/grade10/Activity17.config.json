@@ -1,0 +1,32 @@
+{
+  "id": "grade10_activity17",
+  "grade": 10,
+  "activityNumber": 17,
+  "title": "AI Bias Auditing",
+  "objective": "Identify algorithmic bias in a hiring model dataset by selecting skewed training features causing unfair classifications.",
+  "example": "Using historical employee count variables where gender profiles skew selection scores.",
+  "programmingConcept": "Demographic parity, Dataset Skews, & Fairness metrics",
+  "conceptId": "ethics_bias_auditing",
+  "duration": "25-30 minutes",
+  "difficulty": "intermediate",
+  "category": "unplugged",
+  "procedure": [
+    "Analyze the training dataset features: 'Programming Years', 'Gender Code', and 'Zipcode Code'",
+    "Observe how the model flags applicants depending on target demographics",
+    "Identify which feature is the proxy causing gender bias to slip past filters",
+    "Select the proxy feature to pass diagnostic auditing validation"
+  ],
+  "successCriteria": [
+    "Correctly identifies 'Zipcode Code' as a geographic proxy reflecting class/demographic bias, or identifies 'Gender Code' as the direct skewing parameter depending on verification details"
+  ],
+  "hints": [
+    "In bias auditing, proxy features (like zipcode reflecting historical redlining demographics or neighborhood skew) can lead to indirect discrimination."
+  ],
+  "relatedActivities": ["grade10_activity18", "grade10_activity19"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

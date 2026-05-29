@@ -1,0 +1,39 @@
+{
+  "id": "grade10_activity12",
+  "grade": 10,
+  "activityNumber": 12,
+  "title": "Gradient Descent Python",
+  "objective": "Write a Python loop that updates a single weight parameter over multiple training epochs using calculated cost gradients.",
+  "example": "Adjusting parameter weights: `weight = weight - learning_rate * gradient` over 10 epochs.",
+  "programmingConcept": "Optimization gradient step iterations & Epoch updates",
+  "conceptId": "nn_python_gradient_descent",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "procedure": [
+    "Open the Pyodide Python workspace panel",
+    "Define a function `train_weight(weight, gradient, lr, epochs)` in the editor",
+    "Run a loops for the specified number of epochs, subtracting `lr * gradient` from the weight at each step",
+    "Return the optimized final weight value",
+    "Click 'Run Python Code' to trigger test conditions validation"
+  ],
+  "successCriteria": [
+    "Function `train_weight(1.0, 0.5, 0.1, 10)` successfully returns `0.5`"
+  ],
+  "hints": [
+    "Your loop should update the weight repeatedly:",
+    "```python",
+    "def train_weight(weight, gradient, lr, epochs):",
+    "    for _ in range(epochs):",
+    "        weight = weight - lr * gradient",
+    "    return weight",
+    "```"
+  ],
+  "relatedActivities": ["grade10_activity6", "grade10_activity11"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

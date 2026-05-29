@@ -1,0 +1,33 @@
+{
+  "id": "grade9_activity14",
+  "grade": 9,
+  "activityNumber": 14,
+  "title": "Pixels & RGB Colors",
+  "objective": "Understand digital image structures by accessing real-time webcam video arrays and parsing individual pixel RGB color values.",
+  "example": "Hovering over a pixel in the video canvas shows color components Red=255, Green=120, Blue=50.",
+  "programmingConcept": "Digital Image Coordinate Grids & RGB Matrices",
+  "conceptId": "image_rgb_pixel_matrices",
+  "duration": "30-40 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": ["webcam"],
+  "procedure": [
+    "Grant permission to activate the device webcam video stream",
+    "Inspect the interactive color grid overlaying the live capture frame",
+    "Hover or tap anywhere inside the canvas coordinate boundary to read its exact R, G, B channels",
+    "Find and hover over a strongly red item/pixel (R > 180, G < 100, B < 100) to verify color detection"
+  ],
+  "successCriteria": [
+    "Successfully captures a pixel with a strong Red saturation component (Red > 180, Green < 100, Blue < 100) from the user hover action"
+  ],
+  "hints": [
+    "Hold up something red (like a pen, fruit, or shirt) to your camera, or use a red digital color block, then hover over it on the canvas screen!"
+  ],
+  "relatedActivities": ["grade9_activity15", "grade9_activity17"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

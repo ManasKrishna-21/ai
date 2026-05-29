@@ -1,0 +1,35 @@
+{
+  "id": "grade3_activity13",
+  "grade": 3,
+  "activityNumber": 13,
+  "title": "Data Labeling (Supervised Learning)",
+  "objective": "Understand that supervised learning requires humans to tag or label data first.",
+  "example": "To teach an AI to recognize healthy food, you must label apples as 'Healthy' and candy as 'Not Healthy'.",
+  "programmingConcept": "Supervised Learning",
+  "conceptId": "supervised_learning",
+  "duration": "20-25 minutes",
+  "difficulty": "intermediate",
+  "category": "computer",
+  "propsRequired": [],
+  "procedure": [
+    "Look at the food items displayed on the screen.",
+    "Drag the correct tag ('Healthy' or 'Junk Food') onto each food item.",
+    "Click 'Submit Dataset' to let the AI learn from your labeled data.",
+    "Correctly label all items to pass."
+  ],
+  "successCriteria": [
+    "Correctly labels all elements in the dataset to build a supervised classifier."
+  ],
+  "hints": [
+    "Fruits and vegetables get the 'Healthy' label.",
+    "Sweets, sodas, and donuts get the 'Junk Food' label.",
+    "If you label incorrectly, the AI will make bad predictions!"
+  ],
+  "relatedActivities": ["grade3_activity3", "grade3_activity15"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}

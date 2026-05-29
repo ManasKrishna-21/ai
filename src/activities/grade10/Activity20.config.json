@@ -1,0 +1,32 @@
+{
+  "id": "grade10_activity20",
+  "grade": 10,
+  "activityNumber": 20,
+  "title": "Self-Driving Car Simulation",
+  "objective": "Integrate neural network sensor perception and motor controls by guiding a self-driving car safely along a winding racetrack.",
+  "example": "Using lidar distance sensors to generate steering vectors to avoid track walls.",
+  "programmingConcept": "Closed-loop feedback control loops, sensory array mappings, & collision avoidance",
+  "conceptId": "ethics_self_driving_car",
+  "duration": "35-45 minutes",
+  "difficulty": "advanced",
+  "category": "computer",
+  "procedure": [
+    "Observe the self-driving car positioned at the racetrack start line",
+    "Toggle 'Sensor Overlay' to visualize the five-directional lidar distance beams",
+    "Click 'Run Autonomous Drive' to trigger the neural steering controller loop",
+    "Watch the vehicle steer automatically through the circuit path to complete the lap safely"
+  ],
+  "successCriteria": [
+    "Successfully completes a full autonomous racetrack lap without collisons with track boundaries"
+  ],
+  "hints": [
+    "Click 'Run Autonomous Drive' to let the car read Lidar sensor signals and steer around bends automatically!"
+  ],
+  "relatedActivities": ["grade10_activity15", "grade10_activity16"],
+  "metadata": {
+    "createdDate": "2026-05-20",
+    "version": "1.0",
+    "status": "active",
+    "author": "SAR Eduventures"
+  }
+}
